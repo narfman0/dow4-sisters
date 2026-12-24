@@ -1,0 +1,36 @@
+{
+  "id": "sob",
+  "name": "Sisters of Battle",
+  "value": 11,
+  "donor": "SpaceMarine",
+  "heroes": [
+    {
+      "id": "unit_sob_canoness",
+      "donor": "unit_spm_phoboscptuniq_default",
+      "name": "Canoness",
+      "card": "canoness",
+      "blurb": "Commander of the order (Phobos Captain rules)."
+    },
+    {
+      "id": "unit_sob_confessor",
+      "donor": "unit_spm_chaplainuniq_default",
+      "name": "Confessor",
+      "card": "confessor",
+      "blurb": "Preacher who drives the faithful on (Chaplain rules)."
+    },
+    {
+      "id": "unit_sob_saint",
+      "donor": "unit_spm_chflibruniq_default",
+      "name": "Living Saint",
+      "card": "saint",
+      "blurb": "Miracle of the battlefield (Chief Librarian rules)."
+    },
+    {
+      "id": "unit_sob_palatine",
+      "donor": "unit_spm_termcptuniq_default",
+      "name": "Palatine",
+      "card": "palatine",
+      "blurb": "Veteran field commander (Terminator Captain rules)."
+    }
+  ]
+}

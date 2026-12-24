@@ -1,0 +1,20 @@
+{
+  "units": [
+    {
+      "id": "unit_sob_canoness",
+      "donor": "unit_spm_phoboscptuniq_default"
+    },
+    {
+      "id": "unit_sob_confessor",
+      "donor": "unit_spm_chaplainuniq_default"
+    },
+    {
+      "id": "unit_sob_saint",
+      "donor": "unit_spm_chflibruniq_default"
+    },
+    {
+      "id": "unit_sob_palatine",
+      "donor": "unit_spm_termcptuniq_default"
+    }
+  ]
+}
