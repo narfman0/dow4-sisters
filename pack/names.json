@@ -5,5 +5,42 @@
     "unit_sob_saint_name": "Living Saint",
     "unit_sob_palatine_name": "Palatine"
   },
-  "words": []
+  "prefixes": {
+    "unit_sob_infiltrat": "Dominion Squad",
+    "unit_sob_intercessor": "Battle Sister Squad",
+    "unit_sob_infernus": "Celestian Flamers",
+    "unit_sob_asintercessor": "Sisters Repentia",
+    "unit_sob_asintjumppack": "Seraphim Squad",
+    "unit_sob_bladeguard": "Celestian Squad",
+    "unit_sob_eliminator": "Heavy Bolter Retributors",
+    "unit_sob_eradic": "Melta Retributors",
+    "unit_sob_terminator": "Paragon Warsuits",
+    "unit_sob_outrider": "Arco-flagellants",
+    "unit_sob_dreadnoughtrdm": "Penitent Engine",
+    "unit_sob_invictor": "Mortifier",
+    "unit_sob_gladiator_reaper": "Immolator",
+    "unit_sob_gladiator_valiant": "Exorcist",
+    "unit_sob_repulsorexec": "Castigator",
+    "unit_sob_primarch": "Arch-Confessor",
+    "unit_sob_phoboscptuniq": "Canoness",
+    "unit_sob_chaplainuniq": "Confessor",
+    "unit_sob_chflibruniq": "Living Saint",
+    "unit_sob_termcptuniq": "Palatine",
+    "bdg_sob_hq": "Ecclesiarchal Chapel",
+    "bdg_sob_production1": "Sororitas Convent",
+    "bdg_sob_production2": "Mechanised Bay",
+    "bdg_sob_production3": "Holy Reliquary",
+    "bdg_sob_researchcenter": "Sanctuary",
+    "bdg_sob_redeployment": "Shrine to the Emperor",
+    "bdg_sob_listeningpost": "Listening Post",
+    "bdg_sob_powergenerator": "Plasma Generator",
+    "bdg_sob_powernode": "Power Node",
+    "bdg_sob_turretsmall": "Heavy Bolter Turret",
+    "bdg_sob_turretlarge": "Inferno Turret"
+  },
+  "words": [
+    ["Space Marines", "Sisters of Battle"],
+    ["Space Marine", "Sister of Battle"],
+    ["Chapter", "Order"]
+  ]
 }
