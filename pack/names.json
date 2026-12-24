@@ -39,8 +39,125 @@
     "bdg_sob_turretlarge": "Inferno Turret"
   },
   "words": [
-    ["Space Marines", "Sisters of Battle"],
-    ["Space Marine", "Sister of Battle"],
-    ["Chapter", "Order"]
+    [
+      "Invictor Tactical Warsuit Squad",
+      "Mortifier"
+    ],
+    [
+      "Redemptor Dreadnought Squad",
+      "Penitent Engine"
+    ],
+    [
+      "Assault Intercessor Squad",
+      "Sisters Repentia"
+    ],
+    [
+      "Invictor Tactical Warsuit",
+      "Mortifier"
+    ],
+    [
+      "Bladeguard Veteran Squad",
+      "Celestian Squad"
+    ],
+    [
+      "Redemptor Dreadnought",
+      "Penitent Engine"
+    ],
+    [
+      "Assault Intercessor",
+      "Sisters Repentia"
+    ],
+    [
+      "Bladeguard Veteran",
+      "Celestian Squad"
+    ],
+    [
+      "Infiltrator Squad",
+      "Dominion Squad"
+    ],
+    [
+      "Intercessor Squad",
+      "Battle Sister Squad"
+    ],
+    [
+      "Thunderhawk Relay",
+      "Shrine to the Emperor"
+    ],
+    [
+      "Hammerfall Bunker",
+      "Inferno Turret"
+    ],
+    [
+      "Eliminator Squad",
+      "Heavy Bolter Retributors"
+    ],
+    [
+      "Eradicator Squad",
+      "Melta Retributors"
+    ],
+    [
+      "Terminator Squad",
+      "Paragon Warsuits"
+    ],
+    [
+      "Tarantula Turret",
+      "Heavy Bolter Turret"
+    ],
+    [
+      "Chapel Barracks",
+      "Sororitas Convent"
+    ],
+    [
+      "Space Marines",
+      "Sisters of Battle"
+    ],
+    [
+      "Auspex Shrine",
+      "Listening Post"
+    ],
+    [
+      "Space Marine",
+      "Sister of Battle"
+    ],
+    [
+      "Chapter Keep",
+      "Ecclesiarchal Chapel"
+    ],
+    [
+      "Infiltrator",
+      "Dominion Squad"
+    ],
+    [
+      "Intercessor",
+      "Battle Sister Squad"
+    ],
+    [
+      "Eliminator",
+      "Heavy Bolter Retributors"
+    ],
+    [
+      "Eradicator",
+      "Melta Retributors"
+    ],
+    [
+      "Terminator",
+      "Paragon Warsuits"
+    ],
+    [
+      "Strategium",
+      "Sanctuary"
+    ],
+    [
+      "Chapter",
+      "Order"
+    ],
+    [
+      "Armoury",
+      "Mechanised Bay"
+    ],
+    [
+      "Sanctum",
+      "Holy Reliquary"
+    ]
   ]
 }

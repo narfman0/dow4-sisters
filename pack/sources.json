@@ -1,0 +1,30 @@
+{
+  "race": "sisters",
+  "teamcolour": "sisters_race/sacredrose.teamcolour",
+  "models": {
+    "dominion": { "source": "battle_sister_rt2", "donor": ["infiltrat"] },
+    "battle_sister": { "source": "battle_sister_rt2", "donor": ["intercessor", "eliminator", "eradic"] },
+    "celestian": { "source": "celestian", "donor": ["infernus", "bladeguard"] },
+    "repentia": { "source": "sister_repentia_rt2", "donor": ["asintercessor"] },
+    "seraphim": { "source": "seraphim_inferno", "donor": ["asintjumppack"] },
+    "arcoflagellant": { "source": "arcoflagellant", "donor": ["outrider"] },
+    "penitent_engine": { "source": "penitent_engine", "donor": ["dreadnoughtrdm", "invictor"] },
+    "immolator": { "source": "immolator_tank", "donor": ["gladiator_reaper"] },
+    "exorcist": { "source": "exorcist_tank", "donor": ["gladiator_valiant"] },
+    "rhino": { "source": "rhino_tank", "donor": ["repulsorexec"] },
+    "canoness": { "source": "canoness", "donor": ["phoboscptuniq"] },
+    "confessor": { "source": "confessor", "donor": ["chaplainuniq"] },
+    "living_saint": { "source": "living_saint", "donor": ["chflibruniq"] },
+    "palatine": { "source": "legatine_superior", "donor": ["termcptuniq"] },
+    "bld_hq": { "source": "ecclesiarchal_chapel", "donor": ["hq"], "building": true },
+    "bld_convent": { "source": "adepta_sororitas_convent", "donor": ["production1"], "building": true },
+    "bld_mechanised_bay": { "source": "adeptus_mechanicus_workshop", "donor": ["production2"], "building": true },
+    "bld_reliquary": { "source": "holy_reliquary", "donor": ["production3"], "building": true },
+    "bld_sanctuary": { "source": "pristine_sanctuary", "donor": ["researchcenter"], "building": true },
+    "bld_shrine": { "source": "shrine_of_st_celestine", "donor": ["redeployment"], "building": true },
+    "bld_listening_post": { "source": "listening_post", "donor": ["listeningpost"], "building": true },
+    "bld_generator": { "source": "plasma_generator", "donor": ["powergenerator"], "building": true },
+    "bld_turret_small": { "source": "tourelle", "donor": ["turretsmall"], "building": true },
+    "bld_turret_large": { "source": "inferno_turret", "donor": ["turretlarge"], "building": true }
+  }
+}
