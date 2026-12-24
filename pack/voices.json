@@ -1,0 +1,68 @@
+{
+  "ids": {
+    "_infiltrat": [
+      "battle_sister"
+    ],
+    "_intercessor": [
+      "battle_sister"
+    ],
+    "_eliminator": [
+      "battle_sister"
+    ],
+    "_eradic": [
+      "battle_sister"
+    ],
+    "_infernus": [
+      "celestian"
+    ],
+    "_bladeguard": [
+      "celestian"
+    ],
+    "_asintercessor": [
+      "sister_repentia"
+    ],
+    "_asintjumppack": [
+      "seraphim"
+    ],
+    "_outrider": [
+      "death_cult_assassin"
+    ],
+    "_dreadnoughtrdm": [
+      "penitent_engine"
+    ],
+    "_invictor": [
+      "penitent_engine"
+    ],
+    "_gladiator_reaper": [
+      "immolator_tank"
+    ],
+    "_gladiator_valiant": [
+      "exorcist_tank"
+    ],
+    "_repulsorexec": [
+      "rhino_transport"
+    ],
+    "_primarch": [
+      "living_saint"
+    ],
+    "_phoboscptuniq": [
+      "canoness"
+    ],
+    "_chaplainuniq": [
+      "confessor"
+    ],
+    "_chflibruniq": [
+      "living_saint"
+    ],
+    "_termcptuniq": [
+      "canoness"
+    ]
+  },
+  "default": [
+    "battle_sister"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
