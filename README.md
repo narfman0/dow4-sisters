@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Sisters of Battle** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Tables for every unit, commander and building are drafted (models, loadouts, clips, names, numbers, voices) and pass the dry-run input check. No art has been built from them and nothing here has been seen in the game yet, so the faction still looks and sounds like its donor.
 
 ## Commanders
 

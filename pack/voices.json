@@ -43,6 +43,7 @@
       "rhino_transport"
     ],
     "_primarch": [
+      "arch_angel",
       "living_saint"
     ],
     "_phoboscptuniq": [
@@ -55,6 +56,32 @@
       "living_saint"
     ],
     "_termcptuniq": [
+      "nunciate",
+      "canoness"
+    ],
+    "_terminator": [
+      "celestian"
+    ],
+    "_gladiator": [
+      "immolator_tank"
+    ],
+    "_asint_jumppack": [
+      "seraphim"
+    ],
+    "_asint_": [
+      "sister_repentia"
+    ],
+    "_canoness": [
+      "canoness"
+    ],
+    "_confessor": [
+      "confessor"
+    ],
+    "_saint": [
+      "living_saint"
+    ],
+    "_palatine": [
+      "nunciate",
       "canoness"
     ]
   },
