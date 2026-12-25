@@ -8,20 +8,20 @@
   "prefixes": {
     "unit_sob_infiltrat": "Dominion Squad",
     "unit_sob_intercessor": "Battle Sister Squad",
-    "unit_sob_infernus": "Celestian Flamers",
+    "unit_sob_infernus": "Flamer Sisters",
     "unit_sob_asintercessor": "Sisters Repentia",
     "unit_sob_asintjumppack": "Seraphim Squad",
     "unit_sob_bladeguard": "Celestian Squad",
     "unit_sob_eliminator": "Heavy Bolter Retributors",
     "unit_sob_eradic": "Melta Retributors",
-    "unit_sob_terminator": "Paragon Warsuits",
+    "unit_sob_terminator": "Legatines",
     "unit_sob_outrider": "Arco-flagellants",
     "unit_sob_dreadnoughtrdm": "Penitent Engine",
-    "unit_sob_invictor": "Mortifier",
+    "unit_sob_invictor": "Vanguard Penitent Engine",
     "unit_sob_gladiator_reaper": "Immolator",
     "unit_sob_gladiator_valiant": "Exorcist",
-    "unit_sob_repulsorexec": "Castigator",
-    "unit_sob_primarch": "Arch-Confessor",
+    "unit_sob_repulsorexec": "Incarcerator",
+    "unit_sob_primarch": "Archangel",
     "unit_sob_phoboscptuniq": "Canoness",
     "unit_sob_chaplainuniq": "Confessor",
     "unit_sob_chflibruniq": "Living Saint",
@@ -31,12 +31,12 @@
     "bdg_sob_production2": "Mechanised Bay",
     "bdg_sob_production3": "Holy Reliquary",
     "bdg_sob_researchcenter": "Sanctuary",
-    "bdg_sob_redeployment": "Shrine to the Emperor",
+    "bdg_sob_redeployment": "Shrine of the Saint",
     "bdg_sob_listeningpost": "Listening Post",
     "bdg_sob_powergenerator": "Plasma Generator",
     "bdg_sob_powernode": "Power Node",
-    "bdg_sob_turretsmall": "Heavy Bolter Turret",
-    "bdg_sob_turretlarge": "Inferno Turret",
+    "bdg_sob_turretsmall": "Inferno Turret",
+    "bdg_sob_turretlarge": "Heavy Flamer Emplacement",
     "strat_sob_attack_bombingrun": "Lightning Strike",
     "strat_sob_attack_orbitalbeam": "Divine Wrath",
     "strat_sob_buff_veterancy": "Acts of Faith",
@@ -60,7 +60,7 @@
     "abi_sob_lion_charge": "Crusader's Charge",
     "strat_sob_reinforce_eliminator": "Heavy Bolter Retributors Reinforcements",
     "strat_sob_reinforce_outrider": "Arco-flagellants Reinforcements",
-    "strat_sob_reinforce_terminator": "Paragon Warsuits Reinforcements",
+    "strat_sob_reinforce_terminator": "Legatines Reinforcements",
     "upg_sob_asintercessorsgt_chainswdplasma": "Mistress: Chainsword and Plasma Pistol",
     "upg_sob_asintercessorsgt_hmrbolt": "Mistress: Power Maul and Bolt Pistol",
     "upg_sob_asintercessorsgt_hmrplasma": "Mistress: Power Maul and Plasma Pistol",
@@ -156,11 +156,11 @@
     "res_sob_power_income_1": "Power Tithe I",
     "res_sob_power_income_2": "Power Tithe II",
     "res_sob_power_income_3": "Power Tithe III",
-    "res_sob_production2_productionspeed_terminator": "Paragon Muster",
+    "res_sob_production2_productionspeed_terminator": "Legatine Muster",
     "res_sob_production3_xp_buff_1": "Reliquary Blessings",
     "res_sob_productionspeed_prod1": "Convent Muster",
     "res_sob_redeployment_slots_1": "Shrine Capacity",
-    "res_sob_repulsor": "Castigator",
+    "res_sob_repulsor": "Incarcerator",
     "res_sob_reserve_slots_1": "Reserve Capacity",
     "res_sob_reservespeed_1": "Swift Reserves",
     "res_sob_resistance_meleedamage_1": "Blessed Vestments",
@@ -175,7 +175,7 @@
   "words": [
     [
       "Invictor Tactical Warsuit Squad",
-      "Mortifier"
+      "Vanguard Penitent Engine"
     ],
     [
       "Redemptor Dreadnought Squad",
@@ -187,7 +187,7 @@
     ],
     [
       "Invictor Tactical Warsuit",
-      "Mortifier"
+      "Vanguard Penitent Engine"
     ],
     [
       "Bladeguard Veteran Squad",
@@ -215,11 +215,11 @@
     ],
     [
       "Thunderhawk Relay",
-      "Shrine to the Emperor"
+      "Shrine of the Saint"
     ],
     [
       "Hammerfall Bunker",
-      "Inferno Turret"
+      "Heavy Flamer Emplacement"
     ],
     [
       "Eliminator Squad",
@@ -231,11 +231,11 @@
     ],
     [
       "Terminator Squad",
-      "Paragon Warsuits"
+      "Legatines"
     ],
     [
       "Tarantula Turret",
-      "Heavy Bolter Turret"
+      "Inferno Turret"
     ],
     [
       "Chapel Barracks",
@@ -275,7 +275,7 @@
     ],
     [
       "Terminator",
-      "Paragon Warsuits"
+      "Legatines"
     ],
     [
       "Strategium",

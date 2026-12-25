@@ -2,7 +2,6 @@
   "models": {
     "battle_sister": {
       "source": "battle_sister",
-      "height": 2.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -22,11 +21,11 @@
       ],
       "fire": [
         "idle_aim_fire"
-      ]
+      ],
+      "height": 2.0
     },
     "flamer_sister": {
       "source": "flamer_sister",
-      "height": 2.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -46,11 +45,11 @@
       ],
       "fire": [
         "idle_aim_fire_flamer"
-      ]
+      ],
+      "height": 2.0
     },
     "retributor": {
       "source": "retributor",
-      "height": 2.0,
       "idle": [
         "idle_heavy_bolter_1"
       ],
@@ -67,11 +66,11 @@
       ],
       "fire": [
         "idle_aim_fire_heavy_bolter"
-      ]
+      ],
+      "height": 2.0
     },
     "melta_retributor": {
       "source": "melta_retributor",
-      "height": 2.0,
       "idle": [
         "idle_1_melta"
       ],
@@ -89,11 +88,11 @@
       ],
       "fire": [
         "idle_aim_fire_melta_loop"
-      ]
+      ],
+      "height": 2.0
     },
     "multimelta_retributor": {
       "source": "multimelta_retributor",
-      "height": 2.0,
       "idle": [
         "idle_1_multi_melta"
       ],
@@ -111,11 +110,11 @@
       ],
       "fire": [
         "idle_aim_fire_multi_melta_loop"
-      ]
+      ],
+      "height": 2.0
     },
     "superior": {
       "source": "superior",
-      "height": 2.05,
       "idle": [
         "idle_1",
         "idle_2",
@@ -136,11 +135,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.65
     },
     "dominion": {
       "source": "dominion",
-      "height": 2.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -160,11 +159,11 @@
       ],
       "fire": [
         "idle_aim_fire"
-      ]
+      ],
+      "height": 2.0
     },
     "celestian": {
       "source": "celestian",
-      "height": 2.05,
       "idle": [
         "idle_1",
         "idle_2",
@@ -185,11 +184,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.7
     },
     "repentia": {
       "source": "repentia",
-      "height": 2.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -206,12 +205,12 @@
       "die": [
         "die_normal_1",
         "die_normal_2"
-      ]
+      ],
+      "height": 2.75
     },
     "mistress": {
       "source": "mistress",
-      "_note": "clips and height set by hand: the survey drafted none for this source name",
-      "height": 2.1,
+      "height": 2.85,
       "idle": [
         "idle_1",
         "idle_2",
@@ -229,11 +228,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "_note": "clips and height set by hand: the survey drafted none for this source name"
     },
     "seraphim": {
       "source": "seraphim",
-      "height": 2.1,
       "idle": [
         "idle_1",
         "idle_2",
@@ -253,11 +252,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.1
     },
     "seraphim_superior": {
       "source": "seraphim_superior",
-      "height": 2.15,
       "idle": [
         "idle_1",
         "idle_2",
@@ -278,11 +277,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.45
     },
     "legatine": {
       "source": "legatine",
-      "height": 2.25,
       "melee": [
         "melee_1",
         "melee_2",
@@ -292,17 +291,17 @@
         "die_1",
         "die_2"
       ],
-      "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair",
+      "height": 2.8,
       "idle": [
         "melee_idle"
       ],
       "move": [
         "move_melee"
-      ]
+      ],
+      "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair"
     },
     "arcoflagellant": {
       "source": "arcoflagellant",
-      "height": 2.0,
       "idle": [
         "idle0_fried",
         "idle01_fried",
@@ -317,11 +316,11 @@
       ],
       "die": [
         "die_01"
-      ]
+      ],
+      "height": 2.3
     },
     "penitent_engine": {
       "source": "penitent_engine",
-      "height": 4.2,
       "idle": [
         "idle",
         "idle_2",
@@ -342,11 +341,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 4.7
     },
     "immolator": {
       "source": "immolator",
-      "height": 5.0,
       "idle": [
         "idle_1"
       ],
@@ -359,11 +358,11 @@
       "die": [
         "death_1",
         "death_2"
-      ]
+      ],
+      "height": 5.0
     },
     "exorcist": {
       "source": "exorcist",
-      "height": 5.0,
       "idle": [
         "idle_1"
       ],
@@ -376,11 +375,11 @@
       "die": [
         "death_1",
         "death_2"
-      ]
+      ],
+      "height": 5.0
     },
     "incarcerator": {
       "source": "incarcerator",
-      "height": 5.8,
       "idle": [
         "idle_hull_01",
         "idle_anneau_up"
@@ -391,11 +390,11 @@
       "die": [
         "die_01"
       ],
+      "height": 5.8,
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "canoness": {
       "source": "canoness",
-      "height": 2.4,
       "idle": [
         "idle_1",
         "idle_2",
@@ -416,11 +415,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.8
     },
     "palatine": {
       "source": "palatine",
-      "height": 2.4,
       "idle": [
         "idle_1",
         "idle_2",
@@ -441,11 +440,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.8
     },
     "confessor": {
       "source": "confessor",
-      "height": 3.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -464,11 +463,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.6
     },
     "living_saint": {
       "source": "living_saint",
-      "height": 5.0,
       "idle": [
         "idle_01",
         "idle_02"
@@ -482,11 +481,11 @@
       ],
       "die": [
         "die_01"
-      ]
+      ],
+      "height": 6.3
     },
     "arch_angel": {
       "source": "arch_angel",
-      "height": 6.0,
       "idle": [
         "idle_1",
         "idle_2"
@@ -501,92 +500,93 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 6.0
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 22,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 22
     },
     "bld_convent": {
       "source": "bld_convent",
-      "height": 12,
-      "idle": []
+      "height": 15
     },
     "bld_mechanised_bay": {
       "source": "bld_mechanised_bay",
-      "height": 12,
-      "idle": []
+      "height": 10,
+      "_note": "asm_landing_pad left out: both of its materials baked black, and it sits under the closed roof doors"
     },
     "bld_reliquary": {
       "source": "bld_reliquary",
-      "height": 12,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 15
     },
     "bld_sanctuary": {
       "source": "bld_sanctuary",
-      "height": 12,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 12
     },
     "bld_shrine": {
       "source": "bld_shrine",
-      "height": 12,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 12,
+      "_note": "--alpha ignore is a try at the black wings (material sisters_shrine_living_saint_02 baked 100 % black); look at the rebuilt model"
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 8,
-      "idle": []
+      "height": 8
     },
     "bld_listening_post_2": {
       "source": "bld_listening_post_2",
-      "height": 8,
       "idle": [
         "main_idle"
-      ]
+      ],
+      "height": 8
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
-      "height": 8,
       "idle": [
         "main_idle"
-      ]
+      ],
+      "height": 8
     },
     "bld_generator": {
       "source": "bld_generator",
-      "height": 8,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 8
     },
     "bld_power_node": {
       "source": "bld_power_node",
-      "height": 8,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 8
     },
     "bld_turret_small": {
       "source": "bld_turret_small",
-      "height": 4.5,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 2.0
     },
     "bld_turret_large": {
       "source": "bld_turret_large",
-      "height": 7,
       "idle": [
         "idle_01"
-      ]
+      ],
+      "height": 2.4,
+      "_note": "the carrying handles and gas bottles (tf_poignee_*, tf_bonbonnes) are off in the model's own idle and are left out. Still untextured until the converter skips the model's four faceless meshes (lf_02..lf_05) when baking"
     }
   },
   "units": {
@@ -596,9 +596,6 @@
     "spm_intercessor_pyreblaster*": "flamer_sister",
     "mod_spm_intercessor_pyreblaster*": "flamer_sister",
     "sob_intercessor_pyreblaster*": "flamer_sister",
-    "spm_infernus*": "flamer_sister",
-    "mod_spm_infernus*": "flamer_sister",
-    "sob_infernus*": "flamer_sister",
     "spm_eliminator*": "retributor",
     "mod_spm_eliminator*": "retributor",
     "sob_eliminator*": "retributor",

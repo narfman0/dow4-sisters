@@ -1,6 +1,7 @@
 {
   "race": "sisters",
   "teamcolour": "sisters_race/sacredrose.teamcolour",
+  "_note": "The three drop pods (bdg_*_droppod_*) keep the donor look on purpose: the source art has no drop pod of its own.",
   "models": {
     "battle_sister": {
       "source": "battle_sister_rt2", "donor": ["intercessor"],
@@ -8,7 +9,7 @@
       "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_aim_fire"], "die": ["die_1", "die_2"], "height": 2.0}
     },
     "flamer_sister": {
-      "source": "battle_sister_rt2", "donor": ["intercessor_pyreblaster", "infernus"],
+      "source": "battle_sister_rt2", "donor": ["intercessor_pyreblaster"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_backpack,sb_obj_helmet,flamer --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_aim_fire_flamer,die_1,die_2",
       "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_aim_fire_flamer"], "die": ["die_1", "die_2"], "height": 2.0}
     },
@@ -30,7 +31,7 @@
     "superior": {
       "source": "battle_sister_veteran_superior", "donor": ["intercessorsgt", "eliminatorsgt", "eradicsgt", "infiltratsgt"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth.001,sb_obj_rosarius,sb_obj_scrap,sb_obj_backpack,sb_obj_helmet_veteran,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.05}
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.65}
     },
     "dominion": {
       "source": "celestian", "donor": ["infiltrat"],
@@ -40,17 +41,17 @@
     "celestian": {
       "source": "celestian_veteran_superior", "donor": ["bladeguard"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_pouches,sb_obj_rosarius,sb_obj_scrap,sb_obj_scrap_chest,sb_obj_scrap_lowerleg_l,sb_obj_scrap_lowerleg_r,sb_obj_backpack,sb_obj_cloth1,celestian_helmet,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.05}
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.7}
     },
     "repentia": {
       "source": "sister_repentia_rt2", "donor": ["asintercessor"],
       "args": "--show objsister_repentia,objeviscerator,objmarine_chainsword_teeth03,skirt_back,skirt_front --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,die_normal_1,die_normal_2",
-      "mapping": {"height": 2.0, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_normal_1", "die_normal_2"]}
+      "mapping": {"height": 2.75, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_normal_1", "die_normal_2"]}
     },
     "mistress": {
       "source": "troops_sister_repentia_mistress", "donor": ["asintercessorsgt"],
       "args": "--hide sb_obj_banner,sb_obj_flagpole --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,die_1,die_2,die_3",
-      "mapping": {"height": 2.1, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_1", "die_2", "die_3"], "_note": "clips and height set by hand: the survey drafted none for this source name"}
+      "mapping": {"height": 2.85, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_1", "die_2", "die_3"], "_note": "clips and height set by hand: the survey drafted none for this source name"}
     },
     "seraphim": {
       "source": "seraphim_inferno", "donor": ["asintjumppack"],
@@ -60,22 +61,22 @@
     "seraphim_superior": {
       "source": "seraphim_veteran_superior", "donor": ["asintjumppacksgt"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,boltpistol,powersword --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.15}
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.45}
     },
     "legatine": {
       "source": "legatine_superior", "donor": ["terminator"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_angel_sword,sb_obj_scrap,sb_obj_rosarius,sb_obj_head --clips melee_idle,move_melee,melee_1,melee_2,melee_3,die_1,die_2",
-      "mapping": {"height": 2.25, "idle": ["melee_idle"], "move": ["move_melee"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2"], "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair"}
+      "mapping": {"height": 2.8, "idle": ["melee_idle"], "move": ["move_melee"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2"], "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair"}
     },
     "arcoflagellant": {
       "source": "arcoflagellant", "donor": ["outrider"],
       "args": "--show arcoflagellant_torso,arcoflagellant_head_01,arcoflagellant_electro_flails_l,arcoflagellant_electro_flails_r --clips idle0_fried,idle01_fried,idle02_fried,run1_fried,melee_attack_01,melee_attack_02,die_01",
-      "mapping": {"height": 2.0, "idle": ["idle0_fried", "idle01_fried", "idle02_fried"], "move": ["run1_fried"], "melee": ["melee_attack_01", "melee_attack_02"], "die": ["die_01"]}
+      "mapping": {"height": 2.3, "idle": ["idle0_fried", "idle01_fried", "idle02_fried"], "move": ["run1_fried"], "melee": ["melee_attack_01", "melee_attack_02"], "die": ["die_01"]}
     },
     "penitent_engine": {
       "source": "penitent_engine", "donor": ["dreadnoughtrdm", "invictor"],
       "args": "--clips idle,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_left,idle_fire_right,die_1,die_2",
-      "mapping": {"height": 4.2, "idle": ["idle", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_left", "idle_fire_right"], "die": ["die_1", "die_2"]}
+      "mapping": {"height": 4.7, "idle": ["idle", "idle_2", "idle_3"], "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_left", "idle_fire_right"], "die": ["die_1", "die_2"]}
     },
     "immolator": {
       "source": "immolator_tank", "donor": ["gladiator_reaper"],
@@ -89,28 +90,28 @@
     },
     "incarcerator": {
       "source": "incarcerator", "donor": ["repulsorexec"],
-      "args": "--clips idle_hull_01,idle_anneau_up,fire_inqui_01,die_01",
+      "hide": [],
       "mapping": {"height": 5.8, "idle": ["idle_hull_01", "idle_anneau_up"], "fire": ["fire_inqui_01"], "die": ["die_01"]}
     },
     "canoness": {
       "source": "canoness", "donor": ["phoboscptuniq"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head,canoness_teeth,canoness_cloak,canoness_l_boot,canoness_r_boot,canoness_l_gauntlet,canoness_r_gauntlet,boltpistol,powersword --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.4, "fire": ["idle_fire_boltpistol"]}
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_boltpistol"]}
     },
     "palatine": {
       "source": "canoness", "donor": ["termcptuniq"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head_helmed,sabat_helmet,canoness_cloakofstaspira,canoness_l_boot_crusader,canoness_r_boot_crusader,canoness_l_gauntlet_crusader,canoness_r_gauntlet_crusader,rosarius,rosarius_dangly_bit,infernopistol,powersword --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_inferno_pistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.4, "fire": ["idle_fire_inferno_pistol"]}
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_inferno_pistol"]}
     },
     "confessor": {
       "source": "confessor", "donor": ["chaplainuniq"],
       "args": "--show confessor,hat,staff,bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,fire_idle_boltpistol,die_1,die_2",
-      "mapping": {"height": 3.0, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_1"], "melee": ["melee_1", "melee_2"], "fire": ["fire_idle_boltpistol"], "die": ["die_1", "die_2"]}
+      "mapping": {"height": 2.6, "idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_1"], "melee": ["melee_1", "melee_2"], "fire": ["fire_idle_boltpistol"], "die": ["die_1", "die_2"]}
     },
     "living_saint": {
       "source": "living_saint", "donor": ["chflibruniq"],
       "args": "--clips idle_01,idle_02,move_01,melee_01,melee_02,die_01",
-      "mapping": {"height": 5.0, "idle": ["idle_01", "idle_02"], "move": ["move_01"], "melee": ["melee_01", "melee_02"], "die": ["die_01"]}
+      "mapping": {"height": 6.3, "idle": ["idle_01", "idle_02"], "move": ["move_01"], "melee": ["melee_01", "melee_02"], "die": ["die_01"]}
     },
     "arch_angel": {
       "source": "st_angelicse", "donor": ["primarch"],
@@ -124,18 +125,20 @@
     },
     "bld_convent": {
       "source": "adepta_sororitas_convent", "donor": ["production1"], "building": true,
-      "args": "--hide mech_arm_base_r_01,railing_r_01,fuel_tank_r_01,turbine_r_01,crate_c_01,crate_b_01,crate_a_01,attachment_l_01,mech_arm_base_l_01,railing_l_01,fuel_tank_l_01,turbine_l_01,mech_arm_ext_r_01,mech_arm_head_r_01,mech_arm_lower_r_01,mech_arm_upper_r_01,mech_arm_head_l_01,mech_arm_ext_l_01,mech_arm_lower_l_01,mech_arm_upper_l_01,scaffolding_02,attachment_r_02,mech_arm_base_r_02,railing_r_02,fuel_tank_r_02,turbine_r_02,crate_c_02,crate_b_02,crate_a_02,attachment_l_02,mech_arm_base_l_02,railing_l_02,fuel_tank_l_02,turbine_l_02,mech_arm_ext_r_02,mech_arm_head_r_02,mech_arm_lower_r_02,mech_arm_upper_r_02,mech_arm_head_l_02,mech_arm_ext_l_02,mech_arm_lower_l_02,mech_arm_upper_l_02,scaffolding_01,attachment_r_01,laud_hailers --clips none",
-      "mapping": {"height": 12, "idle": []}
+      "show": ["adeptas soritas convent", "backdoor_l", "backdoor_r"],
+      "clips": [],
+      "mapping": {"height": 15}
     },
     "bld_mechanised_bay": {
       "source": "adeptus_mechanicus_workshop", "donor": ["production2"], "building": true,
-      "args": "--hide mech_arm_head_r_03,mech_arm_ext_r_03,crate_d_03,crate_c_03,crate_b_03,crate_a_03,turbine_l_03,fuel_tank_l_03,railing_l_03,mech_arm_base_l_03,attachment_l_03,turbine_r_03,fuel_tank_r_03,railing_r_03,mech_arm_base_r_03,attachment_r_03,scaffolding_03,mech_arm_upper_l_02,mech_arm_lower_l_02,mech_arm_ext_l_02,mech_arm_head_l_02,mech_arm_upper_l_03,mech_arm_lower_l_03,mech_arm_ext_l_03,mech_arm_head_l_03,mech_arm_upper_r_03,mech_arm_lower_r_03,mech_arm_ext_l_01,mech_arm_head_l_01,mech_arm_upper_r_01,mech_arm_lower_r_01,mech_arm_head_r_01,mech_arm_ext_r_01,crate_d_01,crate_c_01,crate_b_01,crate_a_01,turbine_l_01,fuel_tank_l_01,railing_l_01,mech_arm_base_l_01,attachment_l_01,turbine_r_01,fuel_tank_r_01,railing_r_01,mech_arm_base_r_01,attachment_r_01,scaffolding_01,mech_arm_upper_r_02,mech_arm_lower_r_02,mech_arm_head_r_02,mech_arm_ext_r_02,crate_d_02,crate_c_02,crate_b_02,crate_a_02,turbine_l_02,fuel_tank_l_02,railing_l_02,mech_arm_base_l_02,attachment_l_02,turbine_r_02,fuel_tank_r_02,railing_r_02,mech_arm_base_r_02,attachment_r_02,scaffolding_02,mech_arm_upper_l_01,mech_arm_lower_l_01,laud_hailers,valkyrie,valkyrie_crateq,valkyrie_reactor_l,valkyrie_reactor_r,valkyrie_clamp_01,valkyrie_clamp_02,valkyrie_clamp_03,valkyrie_clamp_04 --clips none",
-      "mapping": {"height": 12, "idle": []}
+      "show": ["adepta sororitas manufactorum", "roofdoor_left", "roofdoor_right", "maindoor_front", "maindoor_back"],
+      "clips": [],
+      "mapping": {"height": 10, "_note": "asm_landing_pad left out: both of its materials baked black, and it sits under the closed roof doors"}
     },
     "bld_reliquary": {
       "source": "holy_reliquary", "donor": ["production3"], "building": true,
-      "args": "--hide turbine_r_02,scaffolding_03,crate_d_03,crate_c_03,crate_b_03,crate_a_03,mech_arm_ext_r_03,mech_arm_head_r_03,mech_arm_lower_r_03,mech_arm_upper_r_03,mech_arm_head_l_03,mech_arm_ext_l_03,mech_arm_lower_l_03,mech_arm_upper_l_03,attachment_l_03,mech_arm_base_l_03,railing_l_03,fuel_tank_l_03,turbine_l_03,attachment_r_03,mech_arm_base_r_03,railing_r_03,fuel_tank_r_03,turbine_r_03,scaffolding_02,crate_d_02,crate_c_02,crate_b_02,crate_a_02,mech_arm_ext_r_02,mech_arm_head_r_02,mech_arm_lower_r_02,mech_arm_upper_r_02,mech_arm_head_l_02,mech_arm_ext_l_02,mech_arm_lower_l_02,mech_arm_upper_l_02,attachment_l_02,mech_arm_base_l_02,railing_l_02,fuel_tank_l_02,turbine_l_02,attachment_r_02,mech_arm_base_r_02,railing_r_02,fuel_tank_r_02,laud_hailers --clips idle",
-      "mapping": {"height": 12, "idle": ["idle"]}
+      "show": ["holy reliquary"],
+      "mapping": {"height": 15, "idle": ["idle"]}
     },
     "bld_sanctuary": {
       "source": "pristine_sanctuary", "donor": ["researchcenter"], "building": true,
@@ -144,13 +147,15 @@
     },
     "bld_shrine": {
       "source": "shrine_of_st_celestine", "donor": ["redeployment"], "building": true,
-      "args": "--show shrine_base,shrine_living_saint,shrine_living_saint_wingl,shrine_living_saint_wingr --clips idle",
-      "mapping": {"height": 12, "idle": ["idle"]}
+      "show": ["shrine_base", "shrine_living_saint", "shrine_living_saint_wingl", "shrine_living_saint_wingr"],
+      "args": "--alpha ignore",
+      "mapping": {"height": 12, "idle": ["idle"], "_note": "--alpha ignore is a try at the black wings (material sisters_shrine_living_saint_02 baked 100 % black); look at the rebuilt model"}
     },
     "bld_listening_post": {
       "source": "listening_post", "donor": ["listeningpost"], "building": true,
-      "args": "--show listening_post,flag --clips none",
-      "mapping": {"height": 8, "idle": []}
+      "show": ["listening_post", "flag"],
+      "clips": [],
+      "mapping": {"height": 8}
     },
     "bld_listening_post_2": {
       "source": "listening_post", "donor": ["listeningpost_s2"], "building": true,
@@ -175,12 +180,12 @@
     "bld_turret_small": {
       "source": "inferno_turret", "donor": ["turretsmall"], "building": true,
       "args": "--show turret_base,turret_pivot,turret_barrel --clips idle_1",
-      "mapping": {"height": 4.5, "idle": ["idle_1"]}
+      "mapping": {"height": 2.0, "idle": ["idle_1"]}
     },
     "bld_turret_large": {
       "source": "tourelle", "donor": ["turretlarge"], "building": true,
-      "args": "--show tf_top,tf_bonbonnes,tf_poignee_l,tf_poignee_r,tf_clapet_01,tf_clapet_02,tf_socle,tf_pied_01,tf_pied_02,tf_pied_03,tf_pied_04,tf_pied_05,tf_pied_06,tf_pied_07,tf_pied_08,lf_armature_02,lf_armature_03,lf_armature_04,lf_armature_05,heavy_flamers_01,heavy_flamers_02,heavy_flamers_03,heavy_flamers_04 --clips idle_01",
-      "mapping": {"height": 7, "idle": ["idle_01"]}
+      "show": ["tf_top", "tf_clapet_01", "tf_clapet_02", "tf_socle", "tf_pied_01", "tf_pied_02", "tf_pied_03", "tf_pied_04", "tf_pied_05", "tf_pied_06", "tf_pied_07", "tf_pied_08", "lf_armature_02", "lf_armature_03", "lf_armature_04", "lf_armature_05", "heavy_flamers_01", "heavy_flamers_02", "heavy_flamers_03", "heavy_flamers_04"],
+      "mapping": {"height": 2.4, "idle": ["idle_01"], "_note": "the carrying handles and gas bottles (tf_poignee_*, tf_bonbonnes) are off in the model's own idle and are left out. Still untextured until the converter skips the model's four faceless meshes (lf_02..lf_05) when baking"}
     }
   }
 }
