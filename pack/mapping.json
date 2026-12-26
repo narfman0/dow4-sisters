@@ -550,14 +550,32 @@
       "idle": [
         "main_idle"
       ],
-      "height": 8
+      "height": 8,
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "front": 180,
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
       "idle": [
         "main_idle"
       ],
-      "height": 8
+      "height": 8,
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "front": 180,
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
     },
     "bld_generator": {
       "source": "bld_generator",
@@ -578,7 +596,16 @@
       "idle": [
         "idle_1"
       ],
-      "height": 2.0
+      "height": 2.0,
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "front": 180,
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ]
     },
     "bld_turret_large": {
       "source": "bld_turret_large",

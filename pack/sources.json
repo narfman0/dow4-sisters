@@ -160,12 +160,12 @@
     "bld_listening_post_2": {
       "source": "listening_post", "donor": ["listeningpost_s2"], "building": true,
       "args": "--show listening_post,flag,addon_1_sandbags,addon_1_turret,addon_1_turret_barrels --clips main_idle",
-      "mapping": {"height": 8, "idle": ["main_idle"]}
+      "mapping": {"height": 8, "idle": ["main_idle"], "aim": [{"yaw": "bone_aim_horiz", "front": 180, "pitch": ["bone_aim_vert"]}]}
     },
     "bld_listening_post_3": {
       "source": "listening_post", "donor": ["listeningpost_s3"], "building": true,
       "args": "--show listening_post,flag,addon_1_sandbags,addon_1_turret,addon_1_turret_barrels,addon_2_sandbags,addon_2_turret,canister_addon_left,canister_addon_right --clips main_idle",
-      "mapping": {"height": 8, "idle": ["main_idle"]}
+      "mapping": {"height": 8, "idle": ["main_idle"], "aim": [{"yaw": "bone_aim_horiz", "front": 180, "pitch": ["bone_aim_vert"]}]}
     },
     "bld_generator": {
       "source": "plasma_generator", "donor": ["powergenerator"], "building": true,
@@ -180,7 +180,7 @@
     "bld_turret_small": {
       "source": "inferno_turret", "donor": ["turretsmall"], "building": true,
       "args": "--show turret_base,turret_pivot,turret_barrel --clips idle_1",
-      "mapping": {"height": 2.0, "idle": ["idle_1"]}
+      "mapping": {"height": 2.0, "idle": ["idle_1"], "aim": [{"yaw": "bone_aim_horiz", "front": 180, "pitch": ["bone_aim_vert"]}]}
     },
     "bld_turret_large": {
       "source": "tourelle", "donor": ["turretlarge"], "building": true,
