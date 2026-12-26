@@ -1,14 +1,14 @@
 {
   "pack": "sob",
-  "run": "t04-sob",
-  "base": {"run": "t04-sob", "shot": 10},
-  "match": {"run": "m02-sob", "shot": 10, "crop": [1000, 50, 2200, 990]},
+  "run": "sf4-sob",
+  "base": {"run": "bs4-sob", "shot": "base_02", "crop": [330, 60, 1365, 780]},
+  "match": {"run": "bs4-sob", "shot": "base_19", "crop": [330, 60, 1365, 780], "staged": true},
   "units": [
-    ["canoness", "Canoness", "s03-sob"],
+    ["canoness", "Canoness"],
     ["living_saint", "Living Saint"],
     ["palatine", "Palatine"],
     ["arch_angel", "Archangel"],
-    ["dominion", "Dominion Squad", "t03-sob"],
+    ["dominion", "Dominion Squad"],
     ["battle_sister", "Battle Sister Squad"],
     ["superior", "Sister Superior"],
     ["flamer_sister", "Flamer Sisters"],
@@ -19,11 +19,12 @@
     ["retributor", "Heavy Bolter Retributors"],
     ["melta_retributor", "Melta Retributors"],
     ["legatine", "Legatines"],
-    ["arcoflagellant", "Arco-flagellants", "t03-sob"],
+    ["arcoflagellant", "Arco-flagellants"],
     ["penitent_engine", "Penitent Engine"],
     ["immolator", "Immolator"],
     ["exorcist", "Exorcist"],
-    ["incarcerator", "Incarcerator"]
+    ["incarcerator", "Incarcerator"],
+    ["confessor", "Confessor"]
   ],
   "buildings": [
     ["bld_hq", "Ecclesiarchal Chapel"],
@@ -36,7 +37,8 @@
     ["bld_listening_post_3", "Listening Post (fully upgraded)"],
     ["bld_power_node", "Power Node"],
     ["bld_turret_small", "Inferno Turret"],
-    ["bld_turret_large", "Heavy Flamer Emplacement"]
+    ["bld_turret_large", "Heavy Flamer Emplacement"],
+    ["bld_generator", "Plasma Generator"]
   ],
-  "missing": ["Confessor", "Plasma Generator"]
+  "missing": []
 }
