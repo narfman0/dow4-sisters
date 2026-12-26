@@ -1,0 +1,42 @@
+{
+  "pack": "sob",
+  "run": "t04-sob",
+  "base": {"run": "t04-sob", "shot": 10},
+  "match": {"run": "m02-sob", "shot": 10, "crop": [1000, 50, 2200, 990]},
+  "units": [
+    ["canoness", "Canoness", "s03-sob"],
+    ["living_saint", "Living Saint"],
+    ["palatine", "Palatine"],
+    ["arch_angel", "Archangel"],
+    ["dominion", "Dominion Squad", "t03-sob"],
+    ["battle_sister", "Battle Sister Squad"],
+    ["superior", "Sister Superior"],
+    ["flamer_sister", "Flamer Sisters"],
+    ["celestian", "Celestian Squad"],
+    ["seraphim_superior", "Seraphim Squad"],
+    ["repentia", "Sisters Repentia"],
+    ["mistress", "Repentia Mistress"],
+    ["retributor", "Heavy Bolter Retributors"],
+    ["melta_retributor", "Melta Retributors"],
+    ["legatine", "Legatines"],
+    ["arcoflagellant", "Arco-flagellants", "t03-sob"],
+    ["penitent_engine", "Penitent Engine"],
+    ["immolator", "Immolator"],
+    ["exorcist", "Exorcist"],
+    ["incarcerator", "Incarcerator"]
+  ],
+  "buildings": [
+    ["bld_hq", "Ecclesiarchal Chapel"],
+    ["bld_convent", "Sororitas Convent"],
+    ["bld_mechanised_bay", "Mechanised Bay"],
+    ["bld_reliquary", "Holy Reliquary"],
+    ["bld_sanctuary", "Sanctuary"],
+    ["bld_shrine", "Shrine of the Saint"],
+    ["bld_listening_post", "Listening Post"],
+    ["bld_listening_post_3", "Listening Post (fully upgraded)"],
+    ["bld_power_node", "Power Node"],
+    ["bld_turret_small", "Inferno Turret"],
+    ["bld_turret_large", "Heavy Flamer Emplacement"]
+  ],
+  "missing": ["Confessor", "Plasma Generator"]
+}
