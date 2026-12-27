@@ -1,0 +1,4 @@
+{
+  "buildings": {"stone": 0, "white": 0, "plate": 0, "filigree": 0, "relief": 0, "hose": 0, "table": 0, "slate": 1, "carved": 1, "lead": 1, "roof": 1, "pleat": 1, "rib": 1, "dim": 1, "stained": 2},
+  "only": {"bld_generator": {"slate": 2}, "bld_shrine": {"plate": null, "stone": null}}
+}

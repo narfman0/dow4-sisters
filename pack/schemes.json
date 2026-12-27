@@ -1,0 +1,10 @@
+[
+  {"id": "sacredrose", "name": "Sacred Rose", "primary": [252, 255, 248], "secondary": [33, 33, 32], "trim": [154, 155, 151]},
+  {"id": "ardentflame", "name": "Ardent Flame", "primary": [185, 134, 43], "secondary": [254, 254, 252], "trim": [155, 9, 19]},
+  {"id": "argentshroud", "name": "Argent Shroud", "primary": [112, 112, 112], "secondary": [252, 254, 241], "trim": [202, 202, 202]},
+  {"id": "bloodyrose", "name": "Bloody Rose", "primary": [187, 21, 25], "secondary": [41, 41, 41], "trim": [186, 135, 43]},
+  {"id": "ebonchalice", "name": "Ebon Chalice", "primary": [35, 35, 35], "secondary": [254, 254, 252], "trim": [254, 254, 254]},
+  {"id": "ferventheart", "name": "Fervent Heart", "primary": [156, 9, 19], "secondary": [155, 9, 19], "trim": [252, 255, 248]},
+  {"id": "ourmartyredlady", "name": "Our Martyred Lady", "primary": [10, 7, 20], "secondary": [180, 32, 23], "trim": [221, 159, 45]},
+  {"id": "valorousheart", "name": "Valorous Heart", "primary": [42, 42, 42], "secondary": [35, 35, 35], "trim": [254, 254, 252]}
+]
