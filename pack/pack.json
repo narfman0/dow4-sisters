@@ -10,28 +10,28 @@
       "donor": "unit_spm_phoboscptuniq_default",
       "name": "Canoness",
       "card": "canoness",
-      "blurb": "Commander of the order (Phobos Captain rules)."
+      "blurb": "Commander of the order."
     },
     {
       "id": "unit_sob_confessor",
       "donor": "unit_spm_chaplainuniq_default",
       "name": "Confessor",
       "card": "confessor",
-      "blurb": "Preacher who drives the faithful on (Chaplain rules)."
+      "blurb": "Preacher who drives the faithful on."
     },
     {
       "id": "unit_sob_saint",
       "donor": "unit_spm_chflibruniq_default",
       "name": "Living Saint",
       "card": "living_saint",
-      "blurb": "Miracle of the battlefield (Chief Librarian rules)."
+      "blurb": "Miracle of the battlefield."
     },
     {
       "id": "unit_sob_palatine",
       "donor": "unit_spm_termcptuniq_default",
       "name": "Palatine",
       "card": "palatine",
-      "blurb": "Veteran field commander (Terminator Captain rules)."
+      "blurb": "Veteran field commander."
     }
   ],
   "resource": {

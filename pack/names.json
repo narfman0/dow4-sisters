@@ -3,7 +3,12 @@
     "unit_sob_canoness_name": "Canoness",
     "unit_sob_confessor_name": "Confessor",
     "unit_sob_saint_name": "Living Saint",
-    "unit_sob_palatine_name": "Palatine"
+    "unit_sob_palatine_name": "Palatine",
+    "upg_sob_intercessor_grenade_ability_title": "Frag Grenades",
+    "context_menu_tooltip_buff_sob_phoboscptuniq_ranged_damage_taken_title": "Marked for Judgement",
+    "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Marked for Judgement",
+    "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time",
+    "unit_sob_primarch_lion_role": "Commander"
   },
   "prefixes": {
     "unit_sob_infiltrat": "Dominion Squad",
@@ -170,128 +175,169 @@
     "res_sob_walker_toughness_1": "Penitent Fervour",
     "res_sob_walkers_health_1": "Reinforced Engines I",
     "res_sob_walkers_health_2": "Reinforced Engines II",
-    "res_sob_weaponbuff_flamethrowers_1": "Blessed Promethium"
+    "res_sob_weaponbuff_flamethrowers_1": "Blessed Promethium",
+    "upg_sob_eliminator_lasfusil": "Blessed Heavy Bolters",
+    "res_sob_startingunits_armor_1": "Blessed Ceramite",
+    "abi_sob_asintercessor_rocketjump": "Jump Pack",
+    "res_sob_vanguard_armor_1": "Dominion's Resolve",
+    "abi_sob_general_grenade_throw": "Frag Grenades",
+    "upg_sob_terminator_assaultcannon": "Blessed Angel Sword",
+    "upg_sob_repulsorexec_lasdestroyer": "Heavy Lascannon",
+    "upg_sob_phoboscptuniq_strategist": "War of Faith",
+    "abi_sob_dreadnought_fragstorm_attack": "Frag Launcher",
+    "unit_sob_chflibribase_default": "Living Saint",
+    "upg_sob_phoboscptuniq_bettersniper": "Condemning Shot: Honed",
+    "upg_sob_phoboscptuniq_weapon_default": "Relic Bolt Pistol",
+    "abi_sob_dreadnought_rocketlauncher_attack": "Rocket Pod",
+    "abi_sob_phoboscptuniq_solo_sniper_buff": "Condemning Shot: Honed",
+    "abi_sob_phoboscptuniq_global_offense_cp_buff": "War of Faith",
+    "abi_sob_invictor_fragstorm_attack": "Frag Launcher",
+    "abi_sob_repulsorexec_fragstorm_attack": "Frag Launcher",
+    "abi_sob_repulsorexec_rocketlauncher_attack": "Rocket Pod",
+    "upg_sob_termcptuniq_weapon_assaultcannon": "Relic Inferno Pistol",
+    "abi_sob_termcptuniq_attach_buff": "Palatine's Guard",
+    "upg_sob_termcptuniq_attach_buff": "Palatine's Guard",
+    "abi_sob_termcptuniq_attach_character_buff": "Palatine's Guard",
+    "abi_sob_phoboscptuniq_attach_character_buff": "Canoness's Retinue",
+    "abi_sob_phoboscptuniq_attach_character": "Canoness's Retinue",
+    "abi_sob_termcptuniq_attach_character": "Palatine's Guard",
+    "upg_sob_chflibruniq_attach_buff": "Saint's Protection",
+    "abi_sob_chflibruniq_attach_buff": "Saint's Protection",
+    "abi_sob_phoboscptuniq_attach_buff": "Canoness's Retinue",
+    "upg_sob_repulsorexec_plasmainci": "Heavy Plasma Cannon",
+    "upg_sob_phoboscptuniq_weapon_debuff": "Condemnor Bolt Pistol",
+    "upg_sob_phoboscptuniq_target_debuff": "Marked for Judgement",
+    "abi_sob_chflibruniq_attach_character": "Saint's Protection",
+    "abi_sob_phoboscptuniq_attach_buff_stealth": "Retinue: Veiled",
+    "abi_sob_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+    "abi_sob_termcptuniq_offense_debuff": "Holy Dread",
+    "abi_sob_termcptuniq_emergencyreserve": "Emergency Withdrawal",
+    "abi_sob_dreadnoughtrdm_macroplasma_overcharge": "Plasma Overcharge",
+    "abi_sob_repulsorexec_plasmainci_overcharge": "Plasma Overcharge",
+    "abi_sob_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+    "abi_sob_infiltrat_restore_model_buff": "Hospitaller",
+    "abi_sob_infiltrator_restore_model": "Hospitaller",
+    "abi_sob_chflibruniq_attach_buff_boost": "Saint's Protection: Zeal",
+    "abi_sob_chaplainuniq_attach_character": "Confessor's Flock",
+    "upg_sob_chflibruniq_attach_buff_boost": "Saint's Protection: Zeal",
+    "upg_sob_phoboscptuniq_attach_buff_stealth": "Retinue: Veiled",
+    "upg_sob_termcptuniq_debuff_damage": "Holy Dread",
+    "upg_sob_termcptuniq_emergencyreserve": "Emergency Withdrawal",
+    "upg_sob_termcptuniq_aoc": "Armour of Martyrs",
+    "upg_sob_termcptuniq_attach_buff_toughness": "Guard: Unbroken",
+    "abi_sob_termcptuniq_attach_buff_toughness": "Guard: Unbroken",
+    "upg_sob_termcptuniq_boost_defense": "Blessed Plate",
+    "upg_sob_termcptuniq_boost_offense": "Righteous Wrath",
+    "abi_sob_gladiator_rocketlauncher_attack": "Rocket Pod",
+    "abi_sob_chaplainuniq_attach_buff": "Confessor's Flock",
+    "abi_sob_chaplainuniq_attackers_debuff": "Fear of Judgement",
+    "abi_sob_chaplainuniq_aura_aoc": "Fire of Faith",
+    "abi_sob_chaplainuniq_boost_charge": "Litany of Zeal",
+    "abi_sob_chaplainuniq_boost_delaydeath": "Litany of Martyrdom",
+    "abi_sob_chaplainuniq_lowhpbonus": "Spirit of the Martyr",
+    "abi_sob_termcptuniq_aoc_onhit_new": "Armour of Martyrs",
+    "upg_sob_chaplainuniq_attach_buff": "Confessor's Flock",
+    "upg_sob_chaplainuniq_attackers_debuff": "Fear of Judgement",
+    "upg_sob_chaplainuniq_aura_aoc": "Fire of Faith",
+    "upg_sob_infiltrat_restore_model": "Hospitaller",
+    "upg_sob_gladiator_icarus": "Rocket Pod",
+    "upg_sob_eliminatorsgt_instigatorcarbine": "Condemnor Boltgun",
+    "abi_sob_termcptuniq_boost_defense": "Blessed Plate",
+    "abi_sob_termcptuniq_boost_offense": "Righteous Wrath",
+    "abi_sob_asintercessorsgt_plasma_supercharge": "Supercharged Plasma",
+    "abi_sob_asintercessorsgt_plasma_overcharge": "Supercharged Plasma",
+    "abi_sob_intercessorsgt_plasma_overcharge": "Supercharged Plasma"
+  },
+  "keep": [
+    "Anti-Armour Pattern",
+    "Anti-Infantry Pattern",
+    "Armoured Wrath",
+    "Burning Hatred",
+    "Fire Overwatch",
+    "Lightning Deployment",
+    "Martial Exemplar",
+    "Reinforced Bulwarks",
+    "Stealth",
+    "Storm Bolter Drop Pod",
+    "Vanguard Tactics",
+    "War-Tempered Artifice",
+    "Storm Bolter"
+  ],
+  "weapons": {
+    "listeningpost2": "Twin Inferno Cannon",
+    "listeningpost3": "Heavy Inferno Cannon"
   },
   "words": [
-    [
-      "Invictor Tactical Warsuit Squad",
-      "Vanguard Penitent Engine"
-    ],
-    [
-      "Redemptor Dreadnought Squad",
-      "Penitent Engine"
-    ],
-    [
-      "Assault Intercessor Squad",
-      "Sisters Repentia"
-    ],
-    [
-      "Invictor Tactical Warsuit",
-      "Vanguard Penitent Engine"
-    ],
-    [
-      "Bladeguard Veteran Squad",
-      "Celestian Squad"
-    ],
-    [
-      "Redemptor Dreadnought",
-      "Penitent Engine"
-    ],
-    [
-      "Assault Intercessor",
-      "Sisters Repentia"
-    ],
-    [
-      "Bladeguard Veteran",
-      "Celestian Squad"
-    ],
-    [
-      "Infiltrator Squad",
-      "Dominion Squad"
-    ],
-    [
-      "Intercessor Squad",
-      "Battle Sister Squad"
-    ],
-    [
-      "Thunderhawk Relay",
-      "Shrine of the Saint"
-    ],
-    [
-      "Hammerfall Bunker",
-      "Heavy Flamer Emplacement"
-    ],
-    [
-      "Eliminator Squad",
-      "Heavy Bolter Retributors"
-    ],
-    [
-      "Eradicator Squad",
-      "Melta Retributors"
-    ],
-    [
-      "Terminator Squad",
-      "Legatines"
-    ],
-    [
-      "Tarantula Turret",
-      "Inferno Turret"
-    ],
-    [
-      "Chapel Barracks",
-      "Sororitas Convent"
-    ],
-    [
-      "Space Marines",
-      "Sisters of Battle"
-    ],
-    [
-      "Auspex Shrine",
-      "Listening Post"
-    ],
-    [
-      "Space Marine",
-      "Sister of Battle"
-    ],
-    [
-      "Chapter Keep",
-      "Ecclesiarchal Chapel"
-    ],
-    [
-      "Infiltrator",
-      "Dominion Squad"
-    ],
-    [
-      "Intercessor",
-      "Battle Sister Squad"
-    ],
-    [
-      "Eliminator",
-      "Heavy Bolter Retributors"
-    ],
-    [
-      "Eradicator",
-      "Melta Retributors"
-    ],
-    [
-      "Terminator",
-      "Legatines"
-    ],
-    [
-      "Strategium",
-      "Sanctuary"
-    ],
-    [
-      "Chapter",
-      "Order"
-    ],
-    [
-      "Armoury",
-      "Mechanised Bay"
-    ],
-    [
-      "Sanctum",
-      "Holy Reliquary"
-    ]
+    ["Supercharge Macro Plasma Incinerator", "Plasma Overcharge"],
+    ["Twin Heavy Onslaught Gatling Cannon", "Twin Inferno Cannon"],
+    ["Invictor Tactical Warsuit Squad", "Vanguard Penitent Engine"],
+    ["Redemptor Dreadnought Squad", "Penitent Engine"],
+    ["Repulsor Executioner Squad", "Incarcerator"],
+    ["Assault Intercessor Squad", "Sisters Repentia"],
+    ["Invictor Tactical Warsuit", "Vanguard Penitent Engine"],
+    ["Supercharge Plasma Pistol", "Supercharged Plasma"],
+    ["Fragstorm Grenade Barrage", "Frag Launcher"],
+    ["Bladeguard Veteran Squad", "Celestian Squad"],
+    ["Special Issue Ammunition", "Condemning Shot"],
+    ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+    ["Gladiator Valiant Squad", "Exorcist"],
+    ["Gladiator Reaper Squad", "Immolator"],
+    ["Redemptor Dreadnought", "Penitent Engine"],
+    ["Chief Librarian Squad", "Living Saint"],
+    ["Repulsor Executioner", "Incarcerator"],
+    ["Company Master Squad", "Palatine"],
+    ["Assault Intercessor", "Sisters Repentia"],
+    ["Bladeguard Veteran", "Celestian Squad"],
+    ["a Terminator Squad", "Legatines"],
+    ["Space Marine units", "Sisters of Battle units"],
+    ["Thunderhawk Relays", "Shrines of the Saint"],
+    ["a Tarantula Turret", "an Inferno Turret"],
+    ["Infiltrator Squad", "Dominion Squad"],
+    ["Intercessor Squad", "Battle Sister Squad"],
+    ["Thunderhawk Relay", "Shrine of the Saint"],
+    ["Hammerfall Bunker", "Heavy Flamer Emplacement"],
+    ["Jump Pack Assault", "Jump Pack"],
+    ["Gladiator Valiant", "Exorcist"],
+    ["Eliminator Squad", "Heavy Bolter Retributors"],
+    ["Eradicator Squad", "Melta Retributors"],
+    ["Terminator Squad", "Legatines"],
+    ["Tarantula Turret", "Inferno Turret"],
+    ["Gladiator Reaper", "Immolator"],
+    ["an Auspex Shrine", "a Listening Post"],
+    ["Chapel Barracks", "Sororitas Convent"],
+    ["Emperor's Wrath", "Wrath of the Saint: Lightning"],
+    ["Chief Librarian", "Living Saint"],
+    ["Power Generator", "Plasma Generator"],
+    ["Outrider Squad", "Arco-flagellants"],
+    ["Captain Squads", "Canonesses"],
+    ["Chaplain Squad", "Confessor"],
+    ["Company Master", "Palatine"],
+    ["a Chapter Keep", "an Ecclesiarchal Chapel"],
+    ["Twin Las-Talon", "Heavy Inferno Cannon"],
+    ["Space Marines", "Sisters of Battle"],
+    ["Auspex Shrine", "Listening Post"],
+    ["A Thunderhawk", "A Lightning fighter"],
+    ["Captain Squad", "Canoness"],
+    ["Space Marine", "Sister of Battle"],
+    ["Chapter Keep", "Ecclesiarchal Chapel"],
+    ["Infiltrator", "Dominion Squad"],
+    ["Intercessor", "Battle Sister Squad"],
+    ["Strategiums", "Sanctuaries"],
+    ["Eliminator", "Heavy Bolter Retributors"],
+    ["Eradicator", "Melta Retributors"],
+    ["Terminator", "Legatines"],
+    ["Strategium", "Sanctuary"],
+    ["an Armoury", "a Mechanised Bay"],
+    ["Gladiator", "Immolator and Exorcist"],
+    ["Armouries", "Mechanised Bays"],
+    ["Outrider", "Arco-flagellants"],
+    ["Captains", "Canonesses"],
+    ["Chaplain", "Confessor"],
+    ["Sanctums", "Holy Reliquaries"],
+    ["Chapter", "Order"],
+    ["Armoury", "Mechanised Bay"],
+    ["Sanctum", "Holy Reliquary"],
+    ["Captain", "Canoness"],
+    ["Smite", "Wrath of the Saint"]
   ]
 }
