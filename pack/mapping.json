@@ -687,6 +687,8 @@
     "spm_terminator*": "legatine",
     "mod_spm_terminator*": "legatine",
     "sob_terminator*": "legatine",
+    "sob_x_spm_terminator*": "legatine",
+    "sob_wg_sob_x_spm_terminator*": "legatine",
     "spm_outrider*": "arcoflagellant",
     "mod_spm_outrider*": "arcoflagellant",
     "sob_outrider*": "arcoflagellant",

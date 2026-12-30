@@ -32,6 +32,14 @@
       "name": "Palatine",
       "card": "palatine",
       "blurb": "Veteran field commander."
+    },
+    {
+      "id": "unit_sob_archangel",
+      "donor": "unit_spm_primarch_lion",
+      "name": "Archangel",
+      "card": "arch_angel",
+      "primarch": true,
+      "blurb": "An angel of the Emperor, come down to fight beside the faithful."
     }
   ],
   "resource": {
