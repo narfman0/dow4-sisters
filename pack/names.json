@@ -1,5 +1,10 @@
 {
   "names": {
+    "unit_sob_rhino_name": "Rhino",
+    "unit_sob_rhino_role": "Transport",
+    "unit_sob_rhino_description": "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>",
+    "upg_sob_rhino_name": "Storm Bolter",
+    "upg_sob_rhino_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>",
     "unit_sob_infernus_pyreblaster_role": "Flamer Infantry",
     "unit_sob_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
     "unit_sob_canoness_name": "Canoness",

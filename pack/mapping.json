@@ -451,6 +451,29 @@
         "eff_incendium_01": ["bip01 r hand", 1.58, 1.425, 2.832]
       }
     },
+    "rhino": {
+      "source": "rhino",
+      "idle": ["idle_1"],
+      "move": ["move_1"],
+      "fire": ["idle_firing_main"],
+      "die": ["death_1", "death_2"],
+      "height": 5.0,
+      "moveSpeed": 3,
+      "melee": [],
+      "aim": [{"yaw": "aim_horizontal_main"}],
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_R_heavy_onslaught_gatling_cannon": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_L_tempest_bolter_reaper_01": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_L_tempest_bolter_reaper_02": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_L_tempest_bolter_reaper_03": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_L_tempest_bolter_reaper_04": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_R_tempest_bolter_reaper_01": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_R_tempest_bolter_reaper_02": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_R_tempest_bolter_reaper_03": ["rhino_turr", 0.00446, 2.619, 1.453],
+        "eff_R_tempest_bolter_reaper_04": ["rhino_turr", 0.00446, 2.619, 1.453]
+      }
+    },
     "immolator": {
       "source": "immolator",
       "idle": [
@@ -901,6 +924,8 @@
     "spm_invictor*": "penitent_engine",
     "mod_spm_invictor*": "penitent_engine",
     "sob_invictor*": "penitent_engine",
+    "sob_rhino": "rhino",
+    "sob_rhino*": "rhino",
     "spm_gladiator_reaper*": "immolator",
     "mod_spm_gladiator_reaper*": "immolator",
     "sob_gladiator_reaper*": "immolator",

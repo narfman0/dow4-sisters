@@ -39,6 +39,7 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Penitent Engine | `unit_spm_dreadnoughtrdm*` |
 | Vanguard Penitent Engine | `unit_spm_invictor*` |
 | Immolator (carries one squad) | `unit_spm_gladiator_reaper*` |
+| Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
 | Exorcist | `unit_spm_gladiator_valiant*` |
 | Incarcerator | `unit_spm_repulsorexec*` |
 | Archangel | `unit_spm_primarch*` |
@@ -56,6 +57,9 @@ Not in 0.6.0. The Immolator carries one squad, commanders on foot included. Sele
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. An Immolator that is made an Exorcist loses its room: whoever is inside gets out. Vehicles and walkers stay outside. The computer player
 does not load its transports.
+
+New beside it: the **Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
+tanks and lightly armoured, and has only a storm bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
 
 ## Abilities
 

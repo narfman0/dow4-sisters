@@ -88,6 +88,13 @@
       "args": "--clips idle,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_left,idle_fire_right,die_1,die_2",
       "mapping": {"height": 4.7, "idle": ["idle", "idle_2", "idle_3"], "moveSpeed": 5.3, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_left", "idle_fire_right"], "die": ["die_1", "die_2"]}
     },
+    "rhino": {
+      "source": "rhino_tank",
+      "donor": [],
+      "keys": ["sob_rhino", "sob_rhino*"],
+      "args": "--hide rhino_laud --clips idle_1,move_1,idle_firing_main,death_1,death_2",
+      "mapping": {"height": 5.0, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "melee": [], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"], "aim": [{"yaw": "aim_horizontal_main"}]}
+    },
     "immolator": {
       "source": "immolator_tank", "donor": ["gladiator_reaper"],
       "args": "--hide immo_obj_multi_meltas --clips idle_1,move_1,idle_firing_main,death_1,death_2",
