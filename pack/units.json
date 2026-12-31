@@ -51,6 +51,7 @@
     "unit_spm_dreadnoughtrdm": { "hp": 1.0, "speed": 1.2, "damage": 1.1 },
     "unit_spm_invictor": { "hp": 0.85, "speed": 1.15, "damage": 1.1, "cost": 1.1 },
     "unit_spm_gladiator": { "hp": 0.8, "cost": 0.85 },
+    "unit_spm_gladiator_reaper": { "hp": 0.8, "cost": 0.85, "transport": {"squads": 1} },
     "unit_spm_gladiator_valiant": { "hp": 0.65, "damage": 1.15, "cost": 0.85 },
     "unit_spm_repulsorexec": { "hp": 0.9, "cost": 0.9 }
   }

@@ -38,7 +38,7 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Arco-flagellants | `unit_spm_outrider*` |
 | Penitent Engine | `unit_spm_dreadnoughtrdm*` |
 | Vanguard Penitent Engine | `unit_spm_invictor*` |
-| Immolator | `unit_spm_gladiator_reaper*` |
+| Immolator (carries one squad) | `unit_spm_gladiator_reaper*` |
 | Exorcist | `unit_spm_gladiator_valiant*` |
 | Incarcerator | `unit_spm_repulsorexec*` |
 | Archangel | `unit_spm_primarch*` |
@@ -49,6 +49,13 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 
 **Not in 0.6.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Immolator carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. An Immolator that is made an Exorcist loses its room: whoever is inside gets out. Vehicles and walkers stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
