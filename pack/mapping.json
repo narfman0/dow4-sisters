@@ -385,7 +385,12 @@
       "die": [
         "die_01"
       ],
-      "height": 2.3
+      "height": 2.3,
+      "muzzle": {
+        "eff_R_bolterpistol": ["bone_r_forearm", 0.8276, 1.631, 0.1284],
+        "eff_R_gun": ["bone_r_forearm", 0.8276, 1.631, 0.1284],
+        "eff_L_gun": ["bone_l_forearm", -0.8276, 1.631, 0.1284]
+      }
     },
     "penitent_engine": {
       "source": "penitent_engine",
@@ -411,7 +416,34 @@
         "die_1",
         "die_2"
       ],
-      "height": 4.7
+      "height": 4.7,
+      "muzzle": {
+        "eff_fraglauncher_L1": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_fraglauncher_L": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_fraglauncher_L3": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_fraglauncher_L2": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_fraglauncher_R1": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_fraglauncher_R": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_fraglauncher_R3": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_fraglauncher_R2": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_R_heavyonslaughtgatlingcannon": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_heavyflamer": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_twinautocannon_01": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_twinautocannon_02": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_heavybolter": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_fragstormgrenadelauncher_01": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_fragstormgrenadelauncher_02": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_fragstormgrenadelauncher_03": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_ironhailheavystubber_R": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_ironhailheavystubber_L": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_macroplasmaincinerator": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_stormbolter_L1": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_stormbolter_L2": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_stormbolter_R1": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_stormbolter_R2": ["bip01 r hand", 1.58, 1.425, 2.832],
+        "eff_onslaughtgatlingcannon": ["bip01 l hand", -1.978, 1.218, 1.377],
+        "eff_incendium_01": ["bip01 r hand", 1.58, 1.425, 2.832]
+      }
     },
     "immolator": {
       "source": "immolator",
@@ -429,7 +461,19 @@
         "death_1",
         "death_2"
       ],
-      "height": 5.0
+      "height": 5.0,
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["immo_aim_vert", -0.8558, 2.687, 1.748],
+        "eff_R_heavy_onslaught_gatling_cannon": ["immo_aim_vert", 0.8558, 2.687, 1.748],
+        "eff_L_tempest_bolter_reaper_01": ["immo_aim_vert", -0.8558, 2.687, 1.748],
+        "eff_L_tempest_bolter_reaper_02": ["immo_aim_vert", -0.8558, 2.687, 1.748],
+        "eff_L_tempest_bolter_reaper_03": ["immo_aim_vert", -0.8558, 2.687, 1.748],
+        "eff_L_tempest_bolter_reaper_04": ["immo_aim_vert", -0.8558, 2.687, 1.748],
+        "eff_R_tempest_bolter_reaper_01": ["immo_aim_vert", 0.8558, 2.687, 1.748],
+        "eff_R_tempest_bolter_reaper_02": ["immo_aim_vert", 0.8558, 2.687, 1.748],
+        "eff_R_tempest_bolter_reaper_03": ["immo_aim_vert", 0.8558, 2.687, 1.748],
+        "eff_R_tempest_bolter_reaper_04": ["immo_aim_vert", 0.8558, 2.687, 1.748]
+      }
     },
     "exorcist": {
       "source": "exorcist",
@@ -447,7 +491,15 @@
         "death_1",
         "death_2"
       ],
-      "height": 5.0
+      "height": 5.0,
+      "muzzle": {
+        "eff_L_twin_las_talon": ["rhino_chassis", -0.2861, 4.482, -1.669],
+        "eff_R_twin_las_talon": ["rhino_chassis", 0.2861, 4.482, -1.669],
+        "eff_L_multi_melta_valiant_01": ["rhino_chassis", -0.2861, 4.482, -1.669],
+        "eff_L_multi_melta_valiant_02": ["rhino_chassis", -0.2861, 4.482, -1.669],
+        "eff_R_multi_melta_valiant_01": ["rhino_chassis", 0.2861, 4.482, -1.669],
+        "eff_R_multi_melta_valiant_02": ["rhino_chassis", 0.2861, 4.482, -1.669]
+      }
     },
     "incarcerator": {
       "source": "incarcerator",
@@ -462,7 +514,26 @@
         "die_01"
       ],
       "height": 5.8,
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_L_frag_grenade_4": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_L_frag_grenade_5": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_L_frag_grenade_6": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_R_frag_grenade_4": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_R_frag_grenade_5": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_R_frag_grenade_6": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_heavyLaserDestroyer": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_twinHeavyBolter_R": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_twinHeavyBolter_L": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_stormbolters_L1": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_stormbolters_L2": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_stormbolters_R1": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_stormbolters_R2": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
+        "eff_weapon_macroplasmaincinerator": ["incarcerator_body", 3.033e-07, 2.081, 2.46]
+      }
     },
     "canoness_plasma": {
       "source": "canoness_plasma",
@@ -592,7 +663,13 @@
         "die_1",
         "die_2"
       ],
-      "height": 2.6
+      "height": 2.6,
+      "muzzle": {
+        "rider_eff_staff": ["bolt_pistol_bone", 0.631, 0.8616, 0.5811],
+        "rider_eff_R_hand": ["bolt_pistol_bone", 0.631, 0.8616, 0.5811],
+        "eff_R_gun": ["bolt_pistol_bone", 0.631, 0.8616, 0.5811],
+        "eff_L_gun": ["bolt_pistol_bone", 0.631, 0.8616, 0.5811]
+      }
     },
     "living_saint": {
       "source": "living_saint",
