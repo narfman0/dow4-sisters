@@ -1,5 +1,7 @@
 {
   "names": {
+    "unit_sob_infernus_pyreblaster_role": "Flamer Infantry",
+    "unit_sob_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
     "unit_sob_canoness_name": "Canoness",
     "unit_sob_confessor_name": "Confessor",
     "unit_sob_saint_name": "Living Saint",

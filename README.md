@@ -47,6 +47,9 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Living Saint | `unit_spm_chflibruniq*` |
 | Palatine | `unit_spm_termcptuniq*` |
 
+**Not in 0.6.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 *New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Faith makes them stand, penance makes them burn. The
@@ -57,6 +60,7 @@ ones are in bold.
 |---|---|
 | Dominion Squad | Stealth; equipment: Simulacrum Imperialis (more Faith) or Hospitaller (lost members come back) |
 | Battle Sister Squad | Frag Grenades; Searing Shot with one of the Superior's weapons; **Steadfast Faith**: 30 % less damage taken for 8 s |
+| Flamer Sisters (not in 0.6.0) | Frag Grenades; **Purging Heat** |
 | Sisters Repentia | **Final Penance**: +30 % damage and +25 % speed for 8 s, but 20 % more damage taken |
 | Seraphim Squad | Jump Pack |
 | Celestian Squad | **Sacred Guardians** (always on): Sisters within 20 m take 10 % less damage |

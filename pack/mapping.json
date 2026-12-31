@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "flamer_sister"},
   "models": {
     "battle_sister": {
       "source": "battle_sister",
