@@ -49,7 +49,7 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Palatine | `unit_spm_termcptuniq*` |
 
 **New in 0.7.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
+them. Computer players buy them too. It needs the shared plugin 0.7.0.
 
 ## Transports
 
