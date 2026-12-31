@@ -31,12 +31,12 @@
     "superior_chainsword": {
       "source": "battle_sister_veteran_superior", "donor": [], "keys": ["spm_intercessorsgt_hmrplasma*", "mod_spm_intercessorsgt_hmrplasma*", "sob_intercessorsgt_hmrplasma*", "sob_wg_intercessorsgt_hmrplasma*"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth.001,sb_obj_rosarius,sb_obj_scrap,sb_obj_backpack,sb_obj_helmet_veteran,sb_obj_chainsword,marine_chainsword_teeth,sb_obj_inferno_pistol --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.22, "_note": "the Superior with the chainsword and inferno pistol she bought"}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.22, "_note": "the Superior with the chainsword and inferno pistol she bought"}
     },
     "superior": {
       "source": "battle_sister_veteran_superior", "donor": ["intercessorsgt", "eliminatorsgt", "eradicsgt", "infiltratsgt"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth.001,sb_obj_rosarius,sb_obj_scrap,sb_obj_backpack,sb_obj_helmet_veteran,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.65}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.65}
     },
     "dominion": {
       "source": "celestian", "donor": ["infiltrat"],
@@ -46,7 +46,7 @@
     "celestian": {
       "source": "celestian_veteran_superior", "donor": ["bladeguard"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_pouches,sb_obj_rosarius,sb_obj_scrap,sb_obj_scrap_chest,sb_obj_scrap_lowerleg_l,sb_obj_scrap_lowerleg_r,sb_obj_backpack,sb_obj_cloth1,celestian_helmet,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.7}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 3.9, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.7}
     },
     "repentia": {
       "source": "sister_repentia_rt2", "donor": ["asintercessor"],
@@ -66,12 +66,12 @@
     "seraphim_superior_chainsword": {
       "source": "seraphim_veteran_superior", "donor": [], "keys": ["spm_asintjumppacksgt_hmrplasma*", "mod_spm_asintjumppacksgt_hmrplasma*", "sob_asintjumppacksgt_hmrplasma*", "sob_wg_asintjumppacksgt_hmrplasma*"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,infernopistol,chainsword,sisters_chainsword_teeth --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.24, "_note": "the Seraphim Superior with the chainsword and inferno pistol she bought"}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.24, "_note": "the Seraphim Superior with the chainsword and inferno pistol she bought"}
     },
     "seraphim_superior": {
       "source": "seraphim_veteran_superior", "donor": ["asintjumppacksgt"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,boltpistol,powersword --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.45}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.45}
     },
     "legatine": {
       "source": "legatine_superior", "donor": ["terminator"], "keys": ["sob_x_spm_terminator*", "sob_wg_sob_x_spm_terminator*"],
@@ -106,22 +106,22 @@
     "canoness_plasma": {
       "source": "canoness", "donor": [], "keys": ["spm_phoboscptuniq_combiplasma*", "mod_spm_phoboscptuniq_combiplasma*", "sob_phoboscptuniq_combiplasma*", "sob_wg_phoboscptuniq_combiplasma*"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head,canoness_teeth,canoness_cloak,canoness_l_boot,canoness_r_boot,canoness_l_gauntlet,canoness_r_gauntlet,marine_plasma_pistol,powersword --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_boltpistol"], "_note": "the Canoness with the plasma pistol she bought"}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_boltpistol"], "_note": "the Canoness with the plasma pistol she bought"}
     },
     "canoness": {
       "source": "canoness", "donor": ["phoboscptuniq"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head,canoness_teeth,canoness_cloak,canoness_l_boot,canoness_r_boot,canoness_l_gauntlet,canoness_r_gauntlet,boltpistol,powersword --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_boltpistol"]}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_boltpistol"]}
     },
     "palatine_chainsword": {
       "source": "canoness", "donor": [], "keys": ["spm_termcptuniq_hammer*", "mod_spm_termcptuniq_hammer*", "sob_termcptuniq_hammer*", "sob_wg_termcptuniq_hammer*"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head_helmed,sabat_helmet,canoness_cloakofstaspira,canoness_l_boot_crusader,canoness_r_boot_crusader,canoness_l_gauntlet_crusader,canoness_r_gauntlet_crusader,rosarius,rosarius_dangly_bit,infernopistol,chainsword,marine_chainsword_teeth --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_inferno_pistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.45, "fire": ["idle_fire_inferno_pistol"], "_note": "the Palatine with the chainsword she bought"}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.45, "fire": ["idle_fire_inferno_pistol"], "_note": "the Palatine with the chainsword she bought"}
     },
     "palatine": {
       "source": "canoness", "donor": ["termcptuniq"],
       "args": "--show canoness_body,canoness_l_hand,canoness_r_hand,canoness_backpack,canoness_l_shoulder_amour,canoness_l_undershoulder_amour,canoness_r_shoulder_amour,canoness_r_undershoulder_amour,ribbon_shoulder_r,canoness_fur,ribbon_hip_f,ribbon_hip_l,ribbon_leg_r,canoness_sigal,canoness_book,ribbon_loin,ribbon_cloak,canoness_skirt,canoness_l_foot,canoness_r_foot01,canoness_censer,canoness_purity,canoness_r_arm_cloth,canoness_l_arm_cloth,canoness_r_arm,canoness_l_arm,canoness_head_helmed,sabat_helmet,canoness_cloakofstaspira,canoness_l_boot_crusader,canoness_r_boot_crusader,canoness_l_gauntlet_crusader,canoness_r_gauntlet_crusader,rosarius,rosarius_dangly_bit,infernopistol,powersword --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_inferno_pistol,die_1,die_2,die_3",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_inferno_pistol"]}
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.8, "move": ["run"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2", "die_3"], "height": 2.8, "fire": ["idle_fire_inferno_pistol"]}
     },
     "confessor": {
       "source": "confessor", "donor": ["chaplainuniq"],

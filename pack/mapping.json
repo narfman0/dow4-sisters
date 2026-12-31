@@ -121,6 +121,7 @@
     },
     "superior_chainsword": {
       "source": "superior_chainsword",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -148,6 +149,7 @@
     },
     "superior": {
       "source": "superior",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -199,6 +201,7 @@
     },
     "celestian": {
       "source": "celestian",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -296,6 +299,7 @@
     },
     "seraphim_superior_chainsword": {
       "source": "seraphim_superior_chainsword",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -323,6 +327,7 @@
     },
     "seraphim_superior": {
       "source": "seraphim_superior",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -538,6 +543,7 @@
     },
     "canoness_plasma": {
       "source": "canoness_plasma",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -565,6 +571,7 @@
     },
     "canoness": {
       "source": "canoness",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -591,6 +598,7 @@
     },
     "palatine_chainsword": {
       "source": "palatine_chainsword",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -618,6 +626,7 @@
     },
     "palatine": {
       "source": "palatine",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
