@@ -4,18 +4,18 @@
     {"dominion": 1, "sisters": 0.5, "steady": 0.6},
     {"sisters": 1, "steady": 0.6, "repentia": 0.6, "dominion": 0.8},
     {"steady": 0.8, "flamers": 0.6, "repentia": 0.7, "melta": 0.4, "sisters": 0.4, "dominion": 0.4},
-    {"steady": 0.5, "repentia": 0.3, "bolters": 0.7, "melta": 0.8, "celestians": 1, "legatines": 0.6, "flagellants": 0.5, "vanguard": 0.7},
+    {"steady": 0.5, "repentia": 0.48, "bolters": 0.56, "melta": 0.8, "celestians": 1, "legatines": 0.36, "flagellants": 0.5, "vanguard": 0.56},
     {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
     {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
     {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "fire": {"immolator": 1.8, "flamers": 0.8, "incarcerator": 1},
-    "penance": {"penitent": 1.8, "celestians": 0.9, "repentia": 0.6, "flagellants": 1, "vanguard": 0.5},
-    "order": {"celestians": 1.3, "legatines": 1.2, "melta": 1, "sisters": 0.7}
+    "fire": {"immolator": 1.44, "flamers": 1.0, "incarcerator": 0.6},
+    "penance": {"penitent": 1.8, "celestians": 1.12, "repentia": 0.36, "flagellants": 1.6, "vanguard": 0.5},
+    "order": {"celestians": 1.5, "legatines": 1.5, "melta": 0.8, "sisters": 0.7}
   },
-  "army": [[2, 3], [2, 3], [3, 5], [5, 8], [7, 9], [9, 11], [11, 13]],
+  "army": [[2, 4], [3, 5], [4, 7], [5, 7], [9, 11], [12, 14], [14, 16]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
   "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
   "build": [
@@ -54,5 +54,20 @@
     "penitent": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "immolator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1, "unit_spm_infernus_pyreblaster": [1, 2]}},
     "incarcerator": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "fire": ["upg_spm_eradic_heavymeltarifle", "upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil"],
+    "penance": ["upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eradic_heavymeltarifle", "upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_eliminator_lasfusil"],
+    "order": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_eradic_heavymeltarifle"]
+  },
+  "research": {
+    "fire": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_conquerspeed_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_common_1", "res_spm_advancedprod_damage_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_walker_toughness_1", "res_spm_production3_xp_buff_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"],
+    "penance": ["res_spm_resistance_meleedamage_1", "res_spm_conquerspeed_1", "res_spm_advancedprod_damage_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_common_1", "res_spm_tank_invulsave_1", "res_spm_walker_toughness_1", "res_spm_aoc_boost_1", "res_spm_outrider_meleedamage_1", "res_spm_startingunits_armor_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_production3_xp_buff_1", "res_spm_reserve_slots_1", "res_spm_vanguard_armor_1", "res_spm_redeployment_slots_1", "res_spm_stealth_strength_1"],
+    "order": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_advancedprod_damage_1", "res_spm_conquerspeed_1", "res_spm_aoc_boost_1", "res_spm_startingunits_armor_1", "res_spm_production3_xp_buff_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_production2_productionspeed_terminator", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_walker_toughness_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"]
+  },
+  "stratagems": {
+    "fire": ["strat_spm_attack_orbitalbeam", "strat_spm_buff_veterancy"],
+    "penance": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "order": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"]
   }
 }
