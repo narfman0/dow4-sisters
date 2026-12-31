@@ -18,8 +18,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Living Saint | `unit_spm_chflibruniq_default` | Miracle of the battlefield. |
 | Palatine | `unit_spm_termcptuniq_default` | Veteran field commander. |
 
-The **Archangel** is no choice in the lobby: a player buys him in the match, at the headquarters, for 1200 requisition and 150 power. Computer players do
-not get him. This comes with the first release after plugin 0.4.7.
+The **Archangel** is no choice in the lobby: a player buys him in the match, at the headquarters, for 1200 requisition and 150 power,
+once there is an upgraded Holy Reliquary (his button is grey until then). He takes 20 population and 90 requisition a minute while he lives, and coming back costs
+the same. Computer players buy him too, from Medium up. This is in no release yet.
 
 ## Units
 

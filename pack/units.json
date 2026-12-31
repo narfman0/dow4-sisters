@@ -4,10 +4,10 @@
     { "id": "unit_sob_confessor", "donor": "unit_spm_chaplainuniq_default" },
     { "id": "unit_sob_saint", "donor": "unit_spm_chflibruniq_default", "style": "melee", "silent": true },
     { "id": "unit_sob_palatine", "donor": "unit_spm_termcptuniq_default" },
-    { "id": "unit_sob_archangel", "donor": "unit_spm_primarch_lion" }
+    { "id": "unit_sob_archangel", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90 }
   ],
   "offers": [
-    { "at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_sob_archangel", "price": [1200, 150], "time": 45 }
+    { "at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_sob_archangel", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2" }
   ],
   "use": {
     "spm_terminator_hvyflamer": { "model": "spm_terminator_stormbolter", "silent": true, "damage": 2.0 },
