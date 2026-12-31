@@ -51,7 +51,7 @@
     "repentia": {
       "source": "sister_repentia_rt2", "donor": ["asintercessor"],
       "args": "--show objsister_repentia,objeviscerator,objmarine_chainsword_teeth03,skirt_back,skirt_front --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,die_normal_1,die_normal_2",
-      "mapping": {"height": 2.75, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.4, "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_normal_1", "die_normal_2"]}
+      "mapping": {"rightHanded": true, "height": 2.75, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 4.4, "move": ["move_run_1"], "melee": ["melee_attack_1", "melee_attack_2", "melee_attack_3"], "die": ["die_normal_1", "die_normal_2"]}
     },
     "mistress": {
       "source": "troops_sister_repentia_mistress", "donor": ["asintercessorsgt"],
@@ -76,7 +76,7 @@
     "legatine": {
       "source": "legatine_superior", "donor": ["terminator"], "keys": ["sob_x_spm_terminator*", "sob_wg_sob_x_spm_terminator*"],
       "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_angel_sword,sb_obj_scrap,sb_obj_rosarius,sb_obj_head --clips melee_idle,move_melee,melee_1,melee_2,melee_3,die_1,die_2",
-      "mapping": {"height": 2.8, "idle": ["melee_idle"], "moveSpeed": 7.8, "move": ["move_melee"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2"], "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair"}
+      "mapping": {"rightHanded": true, "height": 2.8, "idle": ["melee_idle"], "moveSpeed": 7.8, "move": ["move_melee"], "melee": ["melee_1", "melee_2", "melee_3"], "die": ["die_1", "die_2"], "_note": "the source has no plain idle or run: its own motion table stands and runs on the melee pair"}
     },
     "arcoflagellant": {
       "source": "arcoflagellant", "donor": ["outrider"],
