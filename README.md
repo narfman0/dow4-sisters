@@ -20,7 +20,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 The **Archangel** is no choice in the lobby: a player buys him in the match, at the headquarters, for 1200 requisition and 150 power,
 once there is an upgraded Holy Reliquary (his button is grey until then). He takes 20 population and 90 requisition a minute while he lives, and coming back costs
-the same. Computer players buy him too, from Medium up. This is in no release yet.
+the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 
 ## Units
 
@@ -49,7 +49,7 @@ the same. Computer players buy him too, from Medium up. This is in no release ye
 
 ## Abilities
 
-*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Faith makes them stand, penance makes them burn. The
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Faith makes them stand, penance makes them burn. The
 new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock. **New**
 ones are in bold.
 
