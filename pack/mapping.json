@@ -228,6 +228,7 @@
     },
     "repentia": {
       "source": "repentia",
+      "rightHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -354,6 +355,7 @@
     },
     "legatine": {
       "source": "legatine",
+      "rightHanded": true,
       "melee": [
         "melee_1",
         "melee_2",
