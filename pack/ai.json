@@ -1,0 +1,58 @@
+{
+  "_comment": "Sisters of Battle: a steady advance with fire. Battle Sisters, Flamer Sisters, Repentia.",
+  "phases": [
+    {"dominion": 1, "sisters": 0.5, "steady": 0.6},
+    {"sisters": 1, "steady": 0.6, "repentia": 0.6, "dominion": 0.8},
+    {"steady": 0.8, "flamers": 0.6, "repentia": 0.7, "melta": 0.4, "sisters": 0.4, "dominion": 0.4},
+    {"steady": 0.5, "repentia": 0.3, "bolters": 0.7, "melta": 0.8, "celestians": 1, "legatines": 0.6, "flagellants": 0.5, "vanguard": 0.7},
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15}
+  ],
+  "lateFrom": 4,
+  "late": {
+    "fire": {"immolator": 1.8, "flamers": 0.8, "incarcerator": 1},
+    "penance": {"penitent": 1.8, "celestians": 0.9, "repentia": 0.6, "flagellants": 1, "vanguard": 0.5},
+    "order": {"celestians": 1.3, "legatines": 1.2, "melta": 1, "sisters": 0.7}
+  },
+  "army": [[2, 3], [2, 3], [3, 5], [5, 8], [7, 9], [9, 11], [11, 13]],
+  "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
+  "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
+  "build": [
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1", "bdg_spm_researchcenter_s1"],
+    null,
+    null,
+    null
+  ],
+  "buildingUpgrades": [
+    null,
+    null,
+    null,
+    ["upg_spm_production1_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"]
+  ],
+  "forts": {
+    "bdg_spm_turretsmall_base_s1": [3, 4, 5, 5, 5, 5, 5]
+  },
+  "lists": {
+    "dominion": {"tier": 0, "units": {"unit_spm_infiltrat_boltcarbine_default": 1}},
+    "sisters": {"tier": 0, "units": {"unit_spm_intercessor_boltrifle_default": 1}},
+    "flamers": {"tier": 0, "units": {"unit_spm_infernus_pyreblaster": 1}},
+    "repentia": {"tier": 0, "units": {"unit_spm_asintercessor_chainswd_default": 1}},
+    "steady": {"tier": 0, "units": {"unit_spm_intercessor_boltrifle_default": 1, "unit_spm_infernus_pyreblaster": [1, 2]}},
+    "bolters": {"tier": 1, "units": {"unit_spm_eliminator_boltsniper_default": 1}},
+    "melta": {"tier": 1, "units": {"unit_spm_eradic_meltarifle_default": 2}},
+    "celestians": {"tier": 1, "units": {"unit_spm_bladeguard_default": 2}},
+    "legatines": {"tier": 1, "units": {"unit_spm_terminator_stormbolter_default": 1}},
+    "flagellants": {"tier": 1, "units": {"unit_spm_outrider_standard_default": 1}},
+    "vanguard": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
+    "penitent": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
+    "immolator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1, "unit_spm_infernus_pyreblaster": [1, 2]}},
+    "incarcerator": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  }
+}
