@@ -118,6 +118,33 @@
       ],
       "height": 2.0
     },
+    "superior_chainsword": {
+      "source": "superior_chainsword",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 3.9,
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_boltpistol"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "height": 2.22,
+      "_note": "the Superior with the chainsword and inferno pistol she bought"
+    },
     "superior": {
       "source": "superior",
       "idle": [
@@ -266,6 +293,33 @@
       ],
       "height": 2.1
     },
+    "seraphim_superior_chainsword": {
+      "source": "seraphim_superior_chainsword",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 5.5,
+      "move": [
+        "move"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_boltpistol"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "height": 2.24,
+      "_note": "the Seraphim Superior with the chainsword and inferno pistol she bought"
+    },
     "seraphim_superior": {
       "source": "seraphim_superior",
       "idle": [
@@ -410,6 +464,33 @@
       "height": 5.8,
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
+    "canoness_plasma": {
+      "source": "canoness_plasma",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 4.8,
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_boltpistol"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "height": 2.8,
+      "_note": "the Canoness with the plasma pistol she bought"
+    },
     "canoness": {
       "source": "canoness",
       "idle": [
@@ -435,6 +516,33 @@
         "die_3"
       ],
       "height": 2.8
+    },
+    "palatine_chainsword": {
+      "source": "palatine_chainsword",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 4.8,
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_inferno_pistol"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "height": 2.45,
+      "_note": "the Palatine with the chainsword she bought"
     },
     "palatine": {
       "source": "palatine",
@@ -654,6 +762,10 @@
     "spm_eradic_heavymeltarifle*": "multimelta_retributor",
     "mod_spm_eradic_heavymeltarifle*": "multimelta_retributor",
     "sob_eradic_heavymeltarifle*": "multimelta_retributor",
+    "spm_intercessorsgt_hmrplasma*": "superior_chainsword",
+    "mod_spm_intercessorsgt_hmrplasma*": "superior_chainsword",
+    "sob_intercessorsgt_hmrplasma*": "superior_chainsword",
+    "sob_wg_intercessorsgt_hmrplasma*": "superior_chainsword",
     "spm_intercessorsgt*": "superior",
     "mod_spm_intercessorsgt*": "superior",
     "sob_intercessorsgt*": "superior",
@@ -681,6 +793,10 @@
     "spm_asintjumppack*": "seraphim",
     "mod_spm_asintjumppack*": "seraphim",
     "sob_asintjumppack*": "seraphim",
+    "spm_asintjumppacksgt_hmrplasma*": "seraphim_superior_chainsword",
+    "mod_spm_asintjumppacksgt_hmrplasma*": "seraphim_superior_chainsword",
+    "sob_asintjumppacksgt_hmrplasma*": "seraphim_superior_chainsword",
+    "sob_wg_asintjumppacksgt_hmrplasma*": "seraphim_superior_chainsword",
     "spm_asintjumppacksgt*": "seraphim_superior",
     "mod_spm_asintjumppacksgt*": "seraphim_superior",
     "sob_asintjumppacksgt*": "seraphim_superior",
@@ -707,9 +823,17 @@
     "spm_repulsorexec*": "incarcerator",
     "mod_spm_repulsorexec*": "incarcerator",
     "sob_repulsorexec*": "incarcerator",
+    "spm_phoboscptuniq_combiplasma*": "canoness_plasma",
+    "mod_spm_phoboscptuniq_combiplasma*": "canoness_plasma",
+    "sob_phoboscptuniq_combiplasma*": "canoness_plasma",
+    "sob_wg_phoboscptuniq_combiplasma*": "canoness_plasma",
     "spm_phoboscptuniq*": "canoness",
     "mod_spm_phoboscptuniq*": "canoness",
     "sob_phoboscptuniq*": "canoness",
+    "spm_termcptuniq_hammer*": "palatine_chainsword",
+    "mod_spm_termcptuniq_hammer*": "palatine_chainsword",
+    "sob_termcptuniq_hammer*": "palatine_chainsword",
+    "sob_wg_termcptuniq_hammer*": "palatine_chainsword",
     "spm_termcptuniq*": "palatine",
     "mod_spm_termcptuniq*": "palatine",
     "sob_termcptuniq*": "palatine",

@@ -78,7 +78,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 ![Wargear of Canoness, Confessor and Penitent Engine; research; Living Saint, Canoness, Battle Sisters, Legatines](docs/panels.jpg)
 
-The bought weapons of the Superiors, the Palatine and the Canoness do not show on the models yet; they still carry their old ones.
+The Superiors, the Palatine and the Canoness carry the weapon you buy for them. Hand flamers are the exception: the source models have none, so a Superior with one keeps her old weapon.
 
 ## Buildings
 
