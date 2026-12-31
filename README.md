@@ -48,18 +48,18 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Living Saint | `unit_spm_chflibruniq*` |
 | Palatine | `unit_spm_termcptuniq*` |
 
-**Not in 0.6.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
 
 ## Transports
 
-Not in 0.6.0. The Immolator carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Immolator carries one squad, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. An Immolator that is made an Exorcist loses its room: whoever is inside gets out. Vehicles and walkers stay outside. The computer player
 does not load its transports.
 
 New beside it: the **Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a storm bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
+tanks and lightly armoured, and has only a storm bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
@@ -71,7 +71,7 @@ ones are in bold.
 |---|---|
 | Dominion Squad | Stealth; equipment: Simulacrum Imperialis (more Faith) or Hospitaller (lost members come back) |
 | Battle Sister Squad | Frag Grenades; Searing Shot with one of the Superior's weapons; **Steadfast Faith**: 30 % less damage taken for 8 s |
-| Flamer Sisters (not in 0.6.0) | Frag Grenades; **Purging Heat** |
+| Flamer Sisters (new in 0.7.0) | Frag Grenades; **Purging Heat** |
 | Sisters Repentia | **Final Penance**: +30 % damage and +25 % speed for 8 s, but 20 % more damage taken |
 | Seraphim Squad | Jump Pack |
 | Celestian Squad | **Sacred Guardians** (always on): Sisters within 20 m take 10 % less damage |
