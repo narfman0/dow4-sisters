@@ -48,7 +48,7 @@ not get him. This comes with the first release after plugin 0.4.7.
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Faith makes them stand, penance makes them burn. The
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Faith makes them stand, penance makes them burn. The
 new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock. **New**
 ones are in bold.
 
@@ -75,6 +75,10 @@ ones are in bold.
 | Palatine | Rallying Cry; equipment: Holy Dread, Emergency Withdrawal, Fire Overwatch |
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
+![Wargear of Canoness, Confessor and Penitent Engine; research; Living Saint, Canoness, Battle Sisters, Legatines](docs/panels.jpg)
+
+The bought weapons of the Superiors, the Palatine and the Canoness do not show on the models yet; they still carry their old ones.
 
 ## Buildings
 
