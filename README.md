@@ -49,7 +49,7 @@ the same. Computer players buy him too, from Medium up. All this since 0.6.0.
 | Palatine | `unit_spm_termcptuniq*` |
 
 **New in 0.7.0:** Flamer Sisters are on sale, in the Sororitas Convent beside the Battle Sister Squad: 290 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players buy them too. It needs the shared plugin 0.7.0.
+them. Computer players buy them too.
 
 ## Transports
 
@@ -59,12 +59,12 @@ its passengers are thrown out with 40 % less health. An Immolator that is made a
 does not load its transports.
 
 New beside it: the **Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a storm bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
+tanks and lightly armoured, and has only a storm bolter against infantry. The computer player does not buy it.
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Faith makes them stand, penance makes them burn. The
-new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock. **New**
+*New in 0.6.0. Tested in matches on 2026-12-30.* Faith makes them stand, penance makes them burn. The
+new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off). **New**
 ones are in bold.
 
 | Who | Ability |
