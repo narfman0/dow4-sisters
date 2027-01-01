@@ -5,9 +5,9 @@
     {"sisters": 1, "steady": 0.6, "repentia": 0.6, "dominion": 0.8},
     {"steady": 0.8, "flamers": 0.6, "repentia": 0.7, "melta": 0.4, "sisters": 0.4, "dominion": 0.4},
     {"steady": 0.5, "repentia": 0.48, "bolters": 0.56, "melta": 0.8, "celestians": 1, "legatines": 0.36, "flagellants": 0.5, "vanguard": 0.56},
-    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
-    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15},
-    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15}
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15, "rhino": 0.4},
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15, "rhino": 0.4},
+    {"dominion": 0.15, "sisters": 0.15, "flamers": 0.15, "repentia": 0.15, "steady": 0.15, "bolters": 0.15, "melta": 0.15, "celestians": 0.15, "legatines": 0.15, "flagellants": 0.15, "vanguard": 0.15, "penitent": 0.15, "immolator": 0.15, "incarcerator": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -53,7 +53,8 @@
     "vanguard": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
     "penitent": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "immolator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1, "unit_spm_infernus_pyreblaster": [1, 2]}},
-    "incarcerator": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+    "incarcerator": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}},
+    "rhino": {"tier": 1, "units": {"unit_sob_rhino": 1, "unit_spm_intercessor_boltrifle_default": [2, 2]}}
   },
   "wargear": {
     "fire": ["upg_spm_eradic_heavymeltarifle", "upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil"],
