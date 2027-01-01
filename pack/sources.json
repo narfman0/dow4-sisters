@@ -93,22 +93,22 @@
       "donor": [],
       "keys": ["sob_rhino", "sob_rhino*"],
       "args": "--hide rhino_laud --clips idle_1,move_1,idle_firing_main,death_1,death_2",
-      "mapping": {"height": 5.0, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "melee": [], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"], "aim": [{"yaw": "aim_horizontal_main"}]}
+      "mapping": {"height": 6.5, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "melee": [], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"], "aim": [{"yaw": "aim_horizontal_main"}]}
     },
     "immolator": {
       "source": "immolator_tank", "donor": ["gladiator_reaper"],
       "args": "--hide immo_obj_multi_meltas --clips idle_1,move_1,idle_firing_main,death_1,death_2",
-      "mapping": {"height": 5.0, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"]}
+      "mapping": {"height": 6.5, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"]}
     },
     "exorcist": {
       "source": "exorcist_tank", "donor": ["gladiator_valiant"],
       "args": "--clips idle_1,move_1,idle_firing_main,death_1,death_2",
-      "mapping": {"height": 5.0, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"]}
+      "mapping": {"height": 6.6, "idle": ["idle_1"], "moveSpeed": 3, "move": ["move_1"], "fire": ["idle_firing_main"], "die": ["death_1", "death_2"]}
     },
     "incarcerator": {
       "source": "incarcerator", "donor": ["repulsorexec"],
       "hide": [],
-      "mapping": {"height": 5.8, "idle": ["idle_hull_01", "idle_anneau_up"], "fire": ["fire_inqui_01"], "die": ["die_01"]}
+      "mapping": {"height": 7.6, "idle": ["idle_hull_01", "idle_anneau_up"], "fire": ["fire_inqui_01"], "die": ["die_01"]}
     },
     "canoness_plasma": {
       "source": "canoness", "donor": [], "keys": ["spm_phoboscptuniq_combiplasma*", "mod_spm_phoboscptuniq_combiplasma*", "sob_phoboscptuniq_combiplasma*", "sob_wg_phoboscptuniq_combiplasma*"],

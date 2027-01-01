@@ -462,7 +462,7 @@
       "move": ["move_1"],
       "fire": ["idle_firing_main"],
       "die": ["death_1", "death_2"],
-      "height": 5.0,
+      "height": 6.5,
       "moveSpeed": 3,
       "melee": [],
       "aim": [{"yaw": "aim_horizontal_main"}],
@@ -495,7 +495,7 @@
         "death_1",
         "death_2"
       ],
-      "height": 5.0,
+      "height": 6.5,
       "muzzle": {
         "eff_L_heavy_onslaught_gatling_cannon": ["immo_aim_vert", -0.8558, 2.687, 1.748],
         "eff_R_heavy_onslaught_gatling_cannon": ["immo_aim_vert", 0.8558, 2.687, 1.748],
@@ -525,7 +525,7 @@
         "death_1",
         "death_2"
       ],
-      "height": 5.0,
+      "height": 6.6,
       "muzzle": {
         "eff_L_twin_las_talon": ["rhino_chassis", -0.2861, 4.482, -1.669],
         "eff_R_twin_las_talon": ["rhino_chassis", 0.2861, 4.482, -1.669],
@@ -547,7 +547,7 @@
       "die": [
         "die_01"
       ],
-      "height": 5.8,
+      "height": 7.6,
       "_note": "no move clip by name (fine for tanks and skimmers)",
       "muzzle": {
         "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["incarcerator_body", 3.033e-07, 2.081, 2.46],
