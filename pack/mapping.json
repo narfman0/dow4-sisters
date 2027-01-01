@@ -284,6 +284,7 @@
       "move": [
         "move"
       ],
+      "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"],
       "melee": [
         "melee_1",
         "melee_2",
@@ -310,6 +311,7 @@
       "move": [
         "move"
       ],
+      "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"],
       "melee": [
         "melee_1",
         "melee_2",
@@ -338,6 +340,7 @@
       "move": [
         "move"
       ],
+      "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"],
       "melee": [
         "melee_1",
         "melee_2",

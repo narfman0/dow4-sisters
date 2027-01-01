@@ -60,18 +60,18 @@
     },
     "seraphim": {
       "source": "seraphim_inferno", "donor": ["asintjumppack"],
-      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,seraphim_backpack,seraphim_pouchbackside,sb_obj_head_2,boltpistol,boltpistol01 --clips idle_1,idle_2,idle_4,move,melee_1,melee_2,melee_3,idle_aim_fire,die_1,die_2",
-      "mapping": {"idle": ["idle_1", "idle_2", "idle_4"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_aim_fire"], "die": ["die_1", "die_2"], "height": 2.1}
+      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,seraphim_backpack,seraphim_pouchbackside,sb_obj_head_2,boltpistol,boltpistol01 --clips idle_1,idle_2,idle_4,move,melee_1,melee_2,melee_3,idle_aim_fire,die_1,die_2,fly_launch,fly_ascend,fly_descend,fly_land",
+      "mapping": {"idle": ["idle_1", "idle_2", "idle_4"], "moveSpeed": 5.5, "move": ["move"], "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_aim_fire"], "die": ["die_1", "die_2"], "height": 2.1}
     },
     "seraphim_superior_chainsword": {
       "source": "seraphim_veteran_superior", "donor": [], "keys": ["spm_asintjumppacksgt_hmrplasma*", "mod_spm_asintjumppacksgt_hmrplasma*", "sob_asintjumppacksgt_hmrplasma*", "sob_wg_asintjumppacksgt_hmrplasma*"],
-      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,infernopistol,chainsword,sisters_chainsword_teeth --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.24, "_note": "the Seraphim Superior with the chainsword and inferno pistol she bought"}
+      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,infernopistol,chainsword,sisters_chainsword_teeth --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3,fly_launch,fly_ascend,fly_descend,fly_land",
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.24, "_note": "the Seraphim Superior with the chainsword and inferno pistol she bought"}
     },
     "seraphim_superior": {
       "source": "seraphim_veteran_superior", "donor": ["asintjumppacksgt"],
-      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,boltpistol,powersword --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
-      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.45}
+      "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_cloth1,sb_obj_rosarius,sb_obj_scrap,battle_sister_helmet,seraphim_backpack,seraphim_pouchbackside,boltpistol,powersword --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3,fly_launch,fly_ascend,fly_descend,fly_land",
+      "mapping": {"leftHanded": true, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 5.5, "move": ["move"], "jump": ["fly_launch", "fly_ascend", "fly_descend", "fly_land"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_fire_boltpistol"], "die": ["die_1", "die_2", "die_3"], "height": 2.45}
     },
     "legatine": {
       "source": "legatine_superior", "donor": ["terminator"], "keys": ["sob_x_spm_terminator*", "sob_wg_sob_x_spm_terminator*"],

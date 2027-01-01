@@ -6,6 +6,10 @@
   "glow": [
     { "for": ["abi_sob_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ffc060 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],
+  "shots": [
+    { "note": "Retributors: heavy bolters. The donor's rifle fires one shot every three seconds; four are drawn for it", "gun": ["wpn_spm_eliminator_boltsniper", "wpn_spm_eliminator_lasfusil"], "like": "weapon_bolter_heavy", "burst": [4, 0.16] },
+    { "note": "their Superior: the bolt pistol in her hand", "gun": "wpn_spm_eliminatorsgt_boltsniper*", "like": "wpn_spm_bladeguardsgt_hvyboltpistol" }
+  ],
   "damage": [
     { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["incarcerator", "immolator", "exorcist"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.42 speed=1.8 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.2, 0.8, -1.5]] },
     { "for": ["incarcerator", "immolator", "exorcist"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.32 speed=1.6 life=1.5 rate=0.4 trail", "at": [[0.3, 0.75, -1.0]] },
