@@ -16,11 +16,11 @@
   "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "Şehadet ve adanmışlık: Düşen her Rahibeyle ve elinde tuttuğun her mabetle büyür.",
   "Rhino": "Gergedan",
   "Transport": "Nakliye Aracı",
-  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
   "Storm Bolter": "Yel Bulonatarı",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
   "Flamer Infantry": "Alevsaçanlı Piyade",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadeye etkili</indent>",
   "Frag Grenades": "Parça Tesirli El Bombaları",
   "Marked for Judgement": "Hüküm Damgası",
   "Redeployment Time": "Yeniden Konuşlandırma Süresi",
@@ -56,10 +56,10 @@
   "Units in range attack faster for a duration.": "Menzildeki birimler bir süreliğine daha hızlı saldırır.",
   "Miraculous Intervention": "Mucizevi Müdahale",
   "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Komutan düşmek yerine hasar almaz hâle gelir ve tamamen iyileşene kadar can yeniler. Bu sırada eylem yapamaz. Önce birimden ayrılır.",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki Rahibeleri güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Rahibeleri güçlendirir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
   "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
   "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Melta Patlaması</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Melta Patlaması</b></indent>",
   "Rites of Mending": "Onarım Ritüelleri",
   "Simulacrum Imperialis": "Simulacrum Imperialis",
   "Wrath of the Saint: Lightning": "Azizenin Gazabı: Yıldırım",
@@ -67,21 +67,21 @@
   "Call holy light down on target location, dealing area damage.": "Hedef konuma alan hasarı veren kutsal bir ışık indirir.",
   "Call a great burst of holy light down on target location, dealing area damage.": "Hedef konuma alan hasarı veren büyük bir kutsal ışık patlaması indirir.",
   "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "Komutan hareketsizleşir ve bir süreliğine kendisine ve bağlı birime gelen menzilli saldırıları yadsıyan bir kalkan yaratır.",
-  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Kutsal ışığı kullanır</indent>\n• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Yüksek hasar veren bir nişancıdır</indent>\n• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Menzilli mangaları güçlendirir</indent>",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Kutsal ışığı kullanır</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Ölümcül nişancı</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Nişancıları güçlendirir</indent>",
   "Fire Support Infantry": "Ateş Destek Piyadesi",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Düşmanları yavaşlatır ve zayıflatır</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Yavaşlatır ve zayıflatır</indent>\n• <indent=3%>Yalnız dururken ateş</indent>",
   "Elite Melee Infantry": "Seçkin Yakın Dövüş Piyadesi",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Tüm hedeflere karşı son derece etkilidir</indent>\n• <indent=3%>Düşmanları zayıflatır</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki Rahibeleri korur</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Geri çekilen düşmanlar için ölümcüldür</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Arınıp Serafim'e dönüşebilir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Düşmanları zayıflatır</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakındaki Rahibeleri korur</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Kaçanlar için ölümcül</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Arınıp Serafim'e dönüşebilir</indent>",
   "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Birimi Serafim'e dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Zıplama Çantası</b></indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n• <indent=3%>Çok daha sert vurur</indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı son derecede etkilidir</indent>\n• <indent=3%>Daha sert vurur</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Çok daha sert vurur</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Daha sert vurur</indent>",
   "Legatine Muster": "Legatin İçtiması",
   "Melta Blast": "Melta Patlaması",
   "War of Faith": "İnanç Savaşı",
@@ -570,6 +570,14 @@
    "b298318b",
    "Tövbekâr Rahibeler"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Engellerden atlar</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "b298318b",
    "Tövbekâr Rahibeler"
@@ -577,6 +585,14 @@
   "unit_spm_bladeguard_default_name": [
    "7bb2c563",
    "Semavi Mangası"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Çok hareketli lider</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "c6cec9bd",
@@ -594,6 +610,10 @@
    "9d531141",
    "Kefaret Makinesi"
   ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Yel Bulonatarı kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "f9fe65e9",
    "Ağır Bulonatarlı Cezalandırıcılar"
@@ -602,33 +622,69 @@
    "f9fe65e9",
    "Ağır Bulonatarlı Cezalandırıcılar"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "fb635ea7",
    "Meltalı Cezalandırıcılar"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "ea1ecfd9",
    "İmmolatör"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "ad69a055",
    "Egzorsist"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "3d62a4ac",
    "Dominyon Mangası"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "3425d8fa",
    "Savaş Rahibesi Mangası"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "3425d8fa",
    "Savaş Rahibesi Mangası"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "d072c172",
    "Öncü Kefaret Makinesi"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "d072c172",
@@ -637,6 +693,10 @@
   "unit_spm_outrider_standard_default_name": [
    "dac8ed94",
    "Elektro Kırbaçlılar"
+  ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
   ],
   "unit_spm_phoboscptuniq_default_name": [
    "257c77cf",
@@ -650,13 +710,25 @@
    "0e1d4a78",
    "Hapsedici"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "f621ee61",
    "Palatin"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "f621ee61",
    "Palatin"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "f621ee61",
@@ -668,7 +740,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "5308bc97",
@@ -676,7 +748,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "dcec6480",
@@ -692,11 +764,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "978cecba",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Dönen Testereler</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Dönen Testereler</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d4304e34",
@@ -708,7 +780,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "dbc65ea2",
@@ -732,11 +804,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ed23adbf",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Mahkûm Eden Atış</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Mahkûm Eden Atış</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
+   "• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

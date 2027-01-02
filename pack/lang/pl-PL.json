@@ -18,9 +18,9 @@
   "Transport": "Transporter",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Przewozi dwa oddziały</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Lekkie uzbrojenie</indent>",
   "Storm Bolter": "Bolter Szturmowy",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
   "Flamer Infantry": "Piechota z Miotaczami Ognia",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobre na piechotę</indent>",
   "Frag Grenades": "Granaty Odłamkowe",
   "Marked for Judgement": "Naznaczony na Sąd",
   "Redeployment Time": "Czas do ponownego rozmieszczenia",
@@ -56,10 +56,10 @@
   "Units in range attack faster for a duration.": "Przez pewien czas jednostki w zasięgu atakują szybciej.",
   "Miraculous Intervention": "Cudowna Interwencja",
   "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Zamiast polec, Dowódca staje się odporny na obrażenia i odzyskuje PZ aż do pełnego wyleczenia. W tym czasie nie może działać. Najpierw odłącza jednostkę.",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Niepowstrzymany w walce wręcz</indent>\n• <indent=3%>Wzmacnia pobliskie Siostry</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Nie do powstrzymania</indent>\n• <indent=3%>Wzmacnia Siostry</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
   "Increases damage dealt by units in range for a duration.": "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu.",
   "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Podmuch Melty</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Podmuch Melty</b></indent>",
   "Rites of Mending": "Obrzędy Uzdrowienia",
   "Simulacrum Imperialis": "Simulacrum Imperialis",
   "Wrath of the Saint: Lightning": "Gniew Świętej: Błyskawica",
@@ -67,21 +67,21 @@
   "Call holy light down on target location, dealing area damage.": "Przywołaj święte światło na wybraną lokalizację, zadając obrażenia obszarowe.",
   "Call a great burst of holy light down on target location, dealing area damage.": "Przywołaj potężny rozbłysk świętego światła na wybraną lokalizację, zadając obrażenia obszarowe.",
   "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "Dowódca zostaje unieruchomiony i na pewien czas tworzy tarczę, która neutralizuje nadchodzące ataki dystansowe wymierzone w niego i dołączoną jednostkę.",
-  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Włada świętym światłem</indent>\n• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Wzmacnia sojusznicze jednostki</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Strzelec o dużej sile rażenia</indent>\n• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Wzmacnia oddziały strzeleckie</indent>",
-  "Fire Support Infantry": "Piechota Wsparcia Ogniowego",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Skuteczność na długi dystans</indent>\n• <indent=3%>Spowalnia i osłabia wrogów</indent>\n• <indent=3%>Nie może strzelać w ruchu</indent>",
-  "Elite Melee Infantry": "Elitarna Piechota Walcząca Wręcz",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może szarżować</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Może szarżować</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Wyjątkowa skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Osłabia wrogów</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Chroni pobliskie Siostry</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Zabójcza skuteczność przeciwko wycofującym się wrogom</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może odkupić winy jako Serafinki</indent>",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Włada świętym światłem</indent>\n• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Zabójczy strzelec</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wzmacnia strzelców</indent>",
+  "Fire Support Infantry": "Wsparcie Ogniowe",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Spowalnia i osłabia</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
+  "Elite Melee Infantry": "Elitarna Piechota",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może szarżować</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może szarżować</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Osłabia wrogów</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Chroni pobliskie Siostry</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Zabija uciekających</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Mogą zostać Serafinkami</indent>",
   "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Zmienia jednostkę w Serafinki</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Plecak Odrzutowy</b></indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko piechocie</indent>\n• <indent=3%>Uderza znacznie mocniej</indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Uderza mocniej</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Uderza znacznie mocniej</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Uderza mocniej</indent>",
   "Legatine Muster": "Zaciąg Legatynek",
   "Melta Blast": "Podmuch Melty",
   "War of Faith": "Wojna Wiary",
@@ -570,6 +570,14 @@
    "b298318b",
    "Siostry Repentia"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "b298318b",
    "Siostry Repentia"
@@ -577,6 +585,14 @@
   "unit_spm_bladeguard_default_name": [
    "7bb2c563",
    "Oddział Celestianek"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Zwinny dowódca</indent>\n• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "c6cec9bd",
@@ -590,9 +606,21 @@
    "9d531141",
    "Machina Pokutna"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "9d531141",
    "Machina Pokutna"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Ma Bolter Szturmowy</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska wytrzymałość</indent>"
   ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "f9fe65e9",
@@ -602,41 +630,89 @@
    "f9fe65e9",
    "Retrybutorki z Ciężkimi Bolterami"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "fb635ea7",
    "Retrybutorki z Karabinami Melta"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "ea1ecfd9",
    "Immolator"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "ad69a055",
    "Egzorcysta"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Niewidoczne z daleka</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "3d62a4ac",
    "Oddział Dominium"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "3425d8fa",
    "Oddział Sióstr Bitwy"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Może rzucać granaty</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "3425d8fa",
    "Oddział Sióstr Bitwy"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Wysoka mobilność</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "d072c172",
    "Machina Pokutna Awangardy"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Kroczący na piechotę"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "d072c172",
    "Machina Pokutna Awangardy"
   ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Maszyna Krocząca"
+  ],
   "unit_spm_outrider_standard_default_name": [
    "dac8ed94",
    "Arkoflagelanci"
+  ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
   ],
   "unit_spm_phoboscptuniq_default_name": [
    "257c77cf",
@@ -650,13 +726,25 @@
    "0e1d4a78",
    "Inkarcerator"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "f621ee61",
    "Palatynka"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "f621ee61",
    "Palatynka"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Wszechstronne</indent>\n• <indent=3%>Duża wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "f621ee61",
@@ -668,7 +756,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "5308bc97",
@@ -676,7 +764,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "dcec6480",
@@ -692,11 +780,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "978cecba",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wirujące Piły</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wirujące Piły</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d4304e34",
@@ -708,7 +796,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobre na pancerz</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "dbc65ea2",
@@ -732,11 +820,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ed23adbf",
-   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Potępienia</b></indent>"
+   "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Potępienia</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Plazmowy: Przeciążenie</b></indent>"
+   "• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Plazmowy: Przeciążenie</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -768,7 +856,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "cb5dd87c",
-   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "bd4ab165",

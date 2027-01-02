@@ -18,9 +18,9 @@
   "Transport": "Transporte",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transporta dos escuadras</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Armamento ligero</indent>",
   "Storm Bolter": "Bólter tormenta",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Alta cadencia de disparo</indent>\n• <indent=3%>Ineficaz contra blindaje</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Alta cadencia de disparo</indent>\n• <indent=3%>Ineficaz contra blindaje</indent>",
   "Flamer Infantry": "Infantería lanzallamas",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Competente contra infantería</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz a corta distancia</indent>\n• <indent=3%>Abrasa escuadras enteras</indent>\n• <indent=3%>Bueno: infantería</indent>",
   "Frag Grenades": "Granadas de fragmentación",
   "Marked for Judgement": "Marcado para el juicio",
   "Redeployment Time": "Tiempo de redespliegue",
@@ -56,10 +56,10 @@
   "Units in range attack faster for a duration.": "Las unidades dentro del alcance atacan más rápido durante un tiempo.",
   "Miraculous Intervention": "Intervención milagrosa",
   "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "En vez de caer, la comandante no puede sufrir daño y recupera salud hasta restablecerse por completo. Mientras tanto, no puede actuar. Antes separa la unidad.",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en combate cuerpo a cuerpo</indent>\n• <indent=3%>Fortalece a las Hermanas cercanas</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable de cerca</indent>\n• <indent=3%>Refuerza a Hermanas</indent>\n• <indent=3%>Resistencia muy alta</indent>",
   "Increases damage dealt by units in range for a duration.": "Aumenta el daño que infligen las unidades dentro del alcance durante un tiempo.",
   "Increases damage dealt by the Commander.": "Aumenta el daño que inflige el comandante.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Ráfaga de fusión</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Ráfaga de fusión</b></indent>",
   "Rites of Mending": "Ritos de reparación",
   "Simulacrum Imperialis": "Simulacrum imperialis",
   "Wrath of the Saint: Lightning": "Ira de la Santa: Relámpago",
@@ -67,21 +67,21 @@
   "Call holy light down on target location, dealing area damage.": "Invoca luz sagrada sobre la ubicación objetivo e inflige daño en área.",
   "Call a great burst of holy light down on target location, dealing area damage.": "Invoca un gran estallido de luz sagrada sobre la ubicación objetivo e inflige daño en área.",
   "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "La comandante queda inmóvil y crea un escudo que anula los ataques a distancia contra ella y la unidad incorporada durante un tiempo.",
-  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Blande la luz sagrada</indent>\n• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Potencia unidades aliadas</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Tirador de alto daño</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Fortalece a escuadras a distancia</indent>",
-  "Fire Support Infantry": "Infantería de apoyo de fuego",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Ralentiza y debilita a los enemigos</indent>\n• <indent=3%>No dispara en movimiento</indent>",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Blande la luz sagrada</indent>\n• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Tirador de alto daño</indent>\n• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Refuerza a tiradores</indent>",
+  "Fire Support Infantry": "Apoyo de fuego",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz a larga distancia</indent>\n• <indent=3%>Ralentiza y debilita</indent>\n• <indent=3%>Solo dispara quieto</indent>",
   "Elite Melee Infantry": "Élite cuerpo a cuerpo",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a cualquier distancia</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Puede cargar</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a cualquier distancia</indent>\n• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Puede cargar</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor contra cualquier objetivo</indent>\n• <indent=3%>Debilita a los enemigos</indent>\n• <indent=3%>Resistencia muy alta</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Demoledor en cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra cualquier objetivo</indent>\n• <indent=3%>Protege a las Hermanas cercanas</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Letal contra enemigos en retirada</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Eficaz en combate cuerpo a cuerpo</indent>\n• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Pueden redimirse como Serafines</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede cargar</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Puede cargar</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Debilita a los enemigos</indent>\n• <indent=3%>Resistencia muy alta</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Protege a las Hermanas</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad alta</indent>\n• <indent=3%>Letal contra fugitivos</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Pueden ser Serafines</indent>",
   "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Convierte la unidad en Serafines</indent>\n• <indent=3%>Aumenta la salud máxima</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Propulsor de salto</b></indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Demoledor contra infantería</indent>\n• <indent=3%>Golpea mucho más fuerte</indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Demoledor contra blindaje pesado</indent>\n• <indent=3%>Golpea más fuerte</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Golpea mucho más fuerte</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Golpea más fuerte</indent>",
   "Legatine Muster": "Movilización de Legatinas",
   "Melta Blast": "Ráfaga de fusión",
   "War of Faith": "Guerra de Fe",
@@ -570,6 +570,14 @@
    "b298318b",
    "Hermanas Arrepentidas"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Salta obstáculos</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "b298318b",
    "Hermanas Arrepentidas"
@@ -577,6 +585,14 @@
   "unit_spm_bladeguard_default_name": [
    "7bb2c563",
    "Escuadra de Celestes"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder de movilidad alta</indent>\n• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "c6cec9bd",
@@ -594,6 +610,10 @@
    "9d531141",
    "Ingenio Penitente"
   ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Lleva montado un bólter tormenta</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Resistencia baja</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "f9fe65e9",
    "Vengadoras con bólter pesado"
@@ -602,13 +622,29 @@
    "f9fe65e9",
    "Vengadoras con bólter pesado"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "fb635ea7",
    "Vengadoras con fusión"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa antitanque"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia alta</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "ea1ecfd9",
    "Immolator"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "ad69a055",
@@ -618,17 +654,41 @@
    "3d62a4ac",
    "Escuadra de Dominicas"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "3425d8fa",
    "Escuadra de Hermanas de Batalla"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Puede lanzar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "3425d8fa",
    "Escuadra de Hermanas de Batalla"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Infantería versátil"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Inflige daño en área</indent>\n• <indent=3%>Movilidad alta</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "d072c172",
    "Ingenio Penitente de Vanguardia"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "d072c172",
@@ -637,6 +697,10 @@
   "unit_spm_outrider_standard_default_name": [
    "dac8ed94",
    "Arcoflagelantes"
+  ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Tropa de choque"
   ],
   "unit_spm_phoboscptuniq_default_name": [
    "257c77cf",
@@ -668,7 +732,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "5308bc97",
@@ -676,7 +740,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "dcec6480",
@@ -692,11 +756,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "978cecba",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sierras giratorias</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Anula cobertura y guarniciones</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sierras giratorias</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Competente contra blindaje pesado</indent>\n• <indent=3%>Competente contra vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de plasma</b></indent>"
+   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Sobrecarga de plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d4304e34",
@@ -708,7 +772,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Competente contra blindaje pesado</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
+   "• <indent=3%>Cambia el armamento del miembro</indent>\n• <indent=3%>Bueno contra blindaje</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo abrasador</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "dbc65ea2",
@@ -732,11 +796,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ed23adbf",
-   "• <indent=3%>Competente contra infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo condenador</b></indent>"
+   "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Largo alcance</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Disparo condenador</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Competente contra vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Pistola de plasma: Sobrecarga</b></indent>"
+   "• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Aumenta la velocidad de movimiento</indent>\n\nOtorga la habilidad:\n• <indent=3%><b>Pistola de plasma: Sobrecarga</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

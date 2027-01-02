@@ -56,7 +56,7 @@
   "Units in range attack faster for a duration.": "一定時間、範囲内のユニットの攻撃速度が上がる",
   "Miraculous Intervention": "奇跡の介入",
   "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "司令官が倒れる代わりに無敵となり、全快するまでHPが回復する。その間は行動できない。使用時に合流ユニットは離脱する",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のシスターを強化する</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のシスター強化</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
   "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
   "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>メルタ・ブラスト</b></indent>",
@@ -67,21 +67,21 @@
   "Call holy light down on target location, dealing area damage.": "指定位置に聖なる光を降らせ、範囲ダメージを与える",
   "Call a great burst of holy light down on target location, dealing area damage.": "指定位置に強大な聖なる光の奔流を降らせ、範囲ダメージを与える",
   "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "司令官が移動不能になる代わりにシールドを展開し、一定時間、自身と合流ユニットへの遠隔攻撃を無効化する",
-  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>聖なる光を操る</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方ユニットを強化する</indent>",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>聖なる光を操る</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>",
   "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>高火力の狙撃手</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>遠隔攻撃の分隊を強化する</indent>",
   "Fire Support Infantry": "火力支援歩兵",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵の動きを鈍らせ、弱体化させる</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
   "Elite Melee Infantry": "精鋭近接歩兵",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>突撃可能</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>突撃可能</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>敵を弱体化させる</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のシスターを守る</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>突撃可能</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>突撃可能</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>敵を弱体化させる</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のシスターを守る</indent>",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>退却する敵に強い</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>贖罪を経てセラフィムに変更可能</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>贖罪でセラフィムに変更可</indent>",
   "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>ユニットがセラフィムに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>",
   "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>歩兵にきわめて有効</indent>\n• <indent=3%>攻撃の威力が大幅に高い</indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーにきわめて有効</indent>\n• <indent=3%>攻撃の威力が高い</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>攻撃の威力が高い</indent>",
   "Legatine Muster": "レガティン召集",
   "Melta Blast": "メルタ・ブラスト",
   "War of Faith": "信仰の戦争",
@@ -578,6 +578,14 @@
    "7bb2c563",
    "セレスチャン・スカッド"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近接歩兵"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "c6cec9bd",
    "コンフェッサー"
@@ -602,6 +610,10 @@
    "f9fe65e9",
    "ヘヴィボルター・レトリビューター"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "fb635ea7",
    "メルタ・レトリビューター"
@@ -609,6 +621,10 @@
   "unit_spm_gladiator_reaper_default_name": [
    "ea1ecfd9",
    "イモレイター"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "ad69a055",
@@ -650,13 +666,25 @@
    "0e1d4a78",
    "インカーセレイター"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "f621ee61",
    "パラティン"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "f621ee61",
    "パラティン"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "f621ee61",

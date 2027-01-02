@@ -18,9 +18,9 @@
   "Transport": "Trasporto",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
   "Storm Bolter": "Requiem tempesta",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
   "Flamer Infantry": "Fanteria con lanciafiamme",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Efficace contro la fanteria</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Buono contro fanteria</indent>",
   "Frag Grenades": "Granate a frammentazione",
   "Marked for Judgement": "Marchiato per il giudizio",
   "Redeployment Time": "Tempo di nuovo schieramento",
@@ -56,10 +56,10 @@
   "Units in range attack faster for a duration.": "Le unità nel raggio d'azione attaccano più velocemente per breve tempo.",
   "Miraculous Intervention": "Intervento miracoloso",
   "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Invece di cadere, la Comandante non può essere ferita e recupera PS finché non è di nuovo integra. Nel frattempo non può agire. Prima scollega l'unità.",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza le Sorelle vicine</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza le Sorelle</indent>\n• <indent=3%>Durevolezza massima</indent>",
   "Increases damage dealt by units in range for a duration.": "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione.",
   "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Vampata termica</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Vampata termica</b></indent>",
   "Rites of Mending": "Riti di riparazione",
   "Simulacrum Imperialis": "Simulacrum Imperialis",
   "Wrath of the Saint: Lightning": "Ira della Santa: Fulmine",
@@ -67,21 +67,21 @@
   "Call holy light down on target location, dealing area damage.": "Invoca la luce sacra sulla posizione bersaglio, infliggendo danni ad area.",
   "Call a great burst of holy light down on target location, dealing area damage.": "Invoca una grande esplosione di luce sacra sulla posizione bersaglio, infliggendo danni ad area.",
   "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "La Comandante diventa immobile e crea uno scudo che per breve tempo nega gli attacchi a distanza in arrivo contro di lei e l'unità assegnata.",
-  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Brandisce la luce sacra</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia le unità alleate</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Cecchino a danno elevato</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Rafforza le squadre da tiro</indent>",
-  "Fire Support Infantry": "Fanteria di supporto di fuoco",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace a lunga distanza</indent>\n• <indent=3%>Rallenta e indebolisce i nemici</indent>\n• <indent=3%>Non può sparare mentre si muove</indent>",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Brandisce la luce sacra</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Cecchino letale</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Rafforza i tiratori</indent>",
+  "Fire Support Infantry": "Supporto di fuoco",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Rallenta e indebolisce</indent>\n• <indent=3%>Spara solo da fermo</indent>",
   "Elite Melee Infantry": "Fanteria da mischia di élite",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Può caricare</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Può caricare</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccellente contro tutti i bersagli</indent>\n• <indent=3%>Indebolisce i nemici</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Protegge le Sorelle vicine</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Letale contro i nemici in ritirata</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Può redimersi come Serafine</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può caricare</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Può caricare</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Indebolisce i nemici</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Protegge le Sorelle vicine</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Letale per chi si ritira</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può redimersi come Serafine</indent>",
   "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Trasforma l'unità in Serafine</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Reattore Dorsale</b></indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Eccellente contro la fanteria</indent>\n• <indent=3%>Colpisce molto più forte</indent>",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Eccellente contro le armature pesanti</indent>\n• <indent=3%>Colpisce più forte</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Colpisce molto più forte</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Colpisce più forte</indent>",
   "Legatine Muster": "Adunata delle Legatine",
   "Melta Blast": "Vampata termica",
   "War of Faith": "Guerra di fede",
@@ -570,6 +570,10 @@
    "b298318b",
    "Sorelle Repentia"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scavalca gli ostacoli</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "b298318b",
    "Sorelle Repentia"
@@ -577,6 +581,10 @@
   "unit_spm_bladeguard_default_name": [
    "7bb2c563",
    "Squadra Celestiane"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Leader molto mobile</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "c6cec9bd",
@@ -590,9 +598,21 @@
    "9d531141",
    "Macchina Penitente"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Camminatore"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "9d531141",
    "Macchina Penitente"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Possiede un requiem tempesta</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "f9fe65e9",
@@ -602,37 +622,81 @@
    "f9fe65e9",
    "Retributrici con Requiem Pesante"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "fb635ea7",
    "Retributrici con Armi Termiche"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "ea1ecfd9",
    "Immolator"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "ad69a055",
    "Exorcist"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Invisibile a distanza</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "3d62a4ac",
    "Squadra Dominion"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "3425d8fa",
    "Squadra Sorelle Guerriere"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "3425d8fa",
    "Squadra Sorelle Guerriere"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "d072c172",
    "Macchina Penitente d'Avanguardia"
   ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-fanteria"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_twinautocannon_name": [
    "d072c172",
    "Macchina Penitente d'Avanguardia"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Camminatore"
   ],
   "unit_spm_outrider_standard_default_name": [
    "dac8ed94",
@@ -668,7 +732,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "5308bc97",
@@ -676,7 +740,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "dcec6480",
@@ -692,11 +756,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "978cecba",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Seghe roteanti</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Seghe roteanti</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico al plasma</b></indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico al plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "d4304e34",
@@ -708,7 +772,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "dbc65ea2",
@@ -732,11 +796,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ed23adbf",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo di condanna</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo di condanna</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola plasma: Sovraccarico</b></indent>"
+   "• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola plasma: Sovraccarico</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
