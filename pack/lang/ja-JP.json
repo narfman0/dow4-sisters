@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "シスター・オヴ・バトル",
+  "Canoness": "カノネス",
+  "Commander of the order.": "修道会の司令官",
+  "Confessor": "コンフェッサー",
+  "Preacher who drives the faithful on.": "信徒たちを駆り立てる説教師",
+  "Living Saint": "生ける聖人",
+  "Miracle of the battlefield.": "戦場の奇跡",
+  "Palatine": "パラティン",
+  "Veteran field commander.": "歴戦の前線指揮官",
+  "Archangel": "大天使",
+  "An angel of the Emperor, come down to fight beside the faithful.": "信徒とともに戦うため舞い降りた、皇帝の天使",
+  "Faith": "信仰",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "殉教と献身。シスターが一人倒れるたび、そして祭殿を守り続けるほどに高まる",
+  "Rhino": "ライノ",
+  "Transport": "輸送車両",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>二個分隊を輸送できる</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>武装が貧弱</indent>",
+  "Storm Bolter": "ストームボルター",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>アーマーにほとんど攻撃が効かない</indent>",
+  "Flamer Infantry": "火炎放射歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
+  "Frag Grenades": "フラッググレネード",
+  "Marked for Judgement": "裁きの刻印",
+  "Redeployment Time": "再配置時間",
+  "Commander": "司令官",
+  "Steadfast Faith": "揺るぎなき信仰",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Final Penance": "最後の贖罪",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "一定時間、与ダメージが増加し、移動速度が上がる。効果中は被ダメージも増加する",
+  "Sacred Guardians": "聖なる守護者",
+  "Sisters nearby take less damage. Several squads with it count once.": "周囲のシスターの被ダメージが減少する。複数の分隊がいても効果は重複しない",
+  "Suppressing Fire": "制圧射撃",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Purging Heat": "浄化の熱",
+  "Deals more damage and pierces armour better for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Angel's Fury": "天使の怒り",
+  "Moves much faster and deals more damage for a duration.": "一定時間、移動速度が大幅に上がり、与ダメージが増加する",
+  "Hunt the Heretic": "異端狩り",
+  "Deals more damage to retreating enemies.": "退却中の敵への与ダメージが増加する",
+  "Penitent Rush": "贖罪の突進",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Smoke Launchers": "スモークランチャー",
+  "Missile Salvo": "ミサイル一斉発射",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Angelic Presence": "天使の威容",
+  "Sisters nearby deal more damage and take less damage.": "周囲のシスターの与ダメージが増加し、被ダメージが減少する",
+  "Whirling Saws": "旋回する鋸刃",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "対象の敵の周囲を薙ぎ払い、範囲ダメージを与えて敵をノックダウンさせる",
+  "Agony Unleashed": "解き放たれし苦悶",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一定時間、攻撃速度が大幅に上がる。効果中は被ダメージが増加する",
+  "Captive's Scream": "囚われ人の絶叫",
+  "Enemies in range deal less damage for a duration.": "一定時間、範囲内の敵の与ダメージが減少する",
+  "Storm of Retribution": "報復の嵐",
+  "Units in range attack faster for a duration.": "一定時間、範囲内のユニットの攻撃速度が上がる",
+  "Miraculous Intervention": "奇跡の介入",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "司令官が倒れる代わりに無敵となり、全快するまでHPが回復する。その間は行動できない。使用時に合流ユニットは離脱する",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のシスターを強化する</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>メルタ・ブラスト</b></indent>",
+  "Rites of Mending": "修復の儀式",
+  "Simulacrum Imperialis": "シミュラクラム・インペリアリス",
+  "Wrath of the Saint: Lightning": "聖人の憤怒：稲妻",
+  "Strike target enemy with holy light, dealing damage.": "対象の敵を聖なる光で撃ち、ダメージを与える",
+  "Call holy light down on target location, dealing area damage.": "指定位置に聖なる光を降らせ、範囲ダメージを与える",
+  "Call a great burst of holy light down on target location, dealing area damage.": "指定位置に強大な聖なる光の奔流を降らせ、範囲ダメージを与える",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "司令官が移動不能になる代わりにシールドを展開し、一定時間、自身と合流ユニットへの遠隔攻撃を無効化する",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>聖なる光を操る</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方ユニットを強化する</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>高火力の狙撃手</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>遠隔攻撃の分隊を強化する</indent>",
+  "Fire Support Infantry": "火力支援歩兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵の動きを鈍らせ、弱体化させる</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "Elite Melee Infantry": "精鋭近接歩兵",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>突撃可能</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>突撃可能</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>敵を弱体化させる</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のシスターを守る</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>退却する敵に強い</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>贖罪を経てセラフィムに変更可能</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>ユニットがセラフィムに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>歩兵にきわめて有効</indent>\n• <indent=3%>攻撃の威力が大幅に高い</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーにきわめて有効</indent>\n• <indent=3%>攻撃の威力が高い</indent>",
+  "Legatine Muster": "レガティン召集",
+  "Melta Blast": "メルタ・ブラスト",
+  "War of Faith": "信仰の戦争",
+  "Searing Shot": "灼熱の一射",
+  "Canoness's Retinue": "カノネスの従者団",
+  "Plasma Overcharge": "プラズマ・オーバーチャージ",
+  "Rocket Pod": "ロケットポッド",
+  "Palatine's Guard": "パラティンの護衛隊",
+  "Guard: Unbroken": "護衛：不撓",
+  "Relic Inferno Pistol": "聖遺物のインフェルノピストル",
+  "Mistress: Chainsword and Plasma Pistol": "ミストレス：チェーンソード/プラズマピストル",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "スーペリア：チェーンソード/プラズマピストル",
+  "Condemnor Boltgun": "コンデムナー・ボルトガン",
+  "Condemning Shot: Honed": "断罪の一射：研ぎ澄まし",
+  "Plasma Pistol: Overcharge": "プラズマピストル：オーバーチャージ",
+  "Litany of Martyrdom": "殉教の連祷",
+  "Blessed Lance": "祝福されしランス",
+  "Saint's Protection: Zeal": "聖人の加護：熱狂",
+  "Confessor's Flock": "コンフェッサーの信徒団",
+  "Fear of Judgement": "裁きへの畏怖",
+  "Marksman Bolters": "狙撃ボルター",
+  "Relic Bolt Pistol": "聖遺物のボルトピストル",
+  "Saint's Protection": "聖人の加護",
+  "Emergency Withdrawal": "緊急撤退",
+  "Hospitaller": "ホスピタラー",
+  "Blessed Mace": "祝福されしメイス",
+  "Relic Plasma Pistol": "聖遺物のプラズマピストル",
+  "Condemnor Bolt Pistol": "コンデムナー・ボルトピストル",
+  "Litany of Protection": "加護の連祷",
+  "Fiery Sermon": "炎の説教",
+  "Rosarius": "ロザリウス",
+  "Mistress: Barbed Whips": "ミストレス：棘の鞭",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "スーペリア：チェーンソード/インフェルノピストル",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "スーペリア：パワーソード/プラズマピストル",
+  "Blessed Blade": "祝福されし剣",
+  "Blessed Promethium": "祝福されしプロメチウム",
+  "Holy Dread": "聖なる畏怖",
+  "Mistress: Searing Whips": "ミストレス：灼熱の鞭",
+  "Seraphim Superior: Power Sword and Hand Flamer": "スーペリア：パワーソード/ハンドフレイマー",
+  "Rapid-fire Bolters": "速射ボルター",
+  "Litany of Zeal": "熱狂の連祷",
+  "Blessed Chainsword": "祝福されしチェーンソード",
+  "Heavy Lascannon": "ヘヴィ・ラスキャノン",
+  "Blessed Plate": "祝福されし鎧",
+  "Righteous Wrath": "正義の憤怒",
+  "Armour of Martyrs": "殉教者の鎧",
+  "Litany of Castigation": "懲罰の連祷",
+  "Condemning Shot": "断罪の一射",
+  "Melta Charge": "メルタチャージ",
+  "Mistress: Power Maul and Bolt Pistol": "ミストレス：パワーモール/ボルトピストル",
+  "Mistress: Power Sword and Bolt Pistol": "ミストレス：パワーソード/ボルトピストル",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "スーペリア：パワーモール/ボルトピストル",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "スーペリア：パワーソード/ボルトピストル",
+  "Sister Superior: Chainsword and Inferno Pistol": "スーペリア：チェーンソード/インフェルノピストル",
+  "Heavy Inferno Cannon": "ヘヴィ・インフェルノキャノン",
+  "Blessed Vestments": "祝福されし祭服",
+  "Jump Pack": "ジャンプパック",
+  "Blessed Angel Sword": "祝福されし天使の剣",
+  "Sister Superior: Power Sword and Hand Flamer": "スーペリア：パワーソード/ハンドフレイマー",
+  "Flamers": "フレイマー",
+  "Melta Cannons": "メルタキャノン",
+  "Spirit of the Martyr": "殉教者の魂",
+  "Reinforcement Beacon": "増援ビーコン",
+  "Heavy Flamers": "ヘヴィフレイマー",
+  "Reinforced Emplacements I": "砲座の強化 I",
+  "Reinforced Emplacements II": "砲座の強化 II",
+  "Fortified Listening Posts I": "監視哨の強化 I",
+  "Fortified Listening Posts II": "監視哨の強化 II",
+  "Fortified Listening Posts III": "監視哨の強化 III",
+  "Heavy Plasma Cannon": "ヘヴィ・プラズマキャノン",
+  "Ardent Blade": "熱誠の刃",
+  "Heavy Bolter Retributors Reinforcements": "ヘヴィボルター・レトリビューター増援部隊",
+  "Descent of the Legatines": "レガティン降臨",
+  "Redeemed as Seraphim": "セラフィムへの贖い",
+  "Grenade Launcher": "グレネードランチャー",
+  "Multi-meltas": "マルチメルタ",
+  "Wrath of the Saint: Stun": "聖人の憤怒：気絶",
+  "Listening Post Defences": "監視哨の防備",
+  "Listening Post Heavy Defences": "監視哨の重防備",
+  "Fortified Chapels": "礼拝堂の要塞化",
+  "Sororitas Power Armour I": "ソロリタス・パワーアーマー I",
+  "Sororitas Power Armour II": "ソロリタス・パワーアーマー II",
+  "Sororitas Power Armour III": "ソロリタス・パワーアーマー III",
+  "Arco-flagellant Stimulants": "アルコフラジェラント興奮剤",
+  "Holy Edict": "聖なる布告",
+  "Rallying Cry": "激励の叫び",
+  "Sanctified Wargear": "聖別されしウォーギア",
+  "Sanctified Wargear II": "聖別されしウォーギア II",
+  "Sanctified Wargear III": "聖別されしウォーギア III",
+  "Reliquary Blessings": "聖遺物庫の祝福",
+  "Convent Muster": "修道院召集",
+  "Blessed Ceramite": "祝福されしセラマイト",
+  "Fire of Faith": "信仰の炎",
+  "Divine Wrath": "神罰",
+  "Aura of Faith": "信仰のオーラ",
+  "Vigilance": "警戒",
+  "Arco-flagellants Reinforcements": "アルコフラジェラント増援部隊",
+  "Burning Angel Sword": "燃え盛る天使の剣",
+  "Convent Expansion": "修道院の拡張",
+  "Mechanised Bay Expansion": "機械化整備場の拡張",
+  "Reliquary Expansion": "聖遺物庫の拡張",
+  "Shrine Capacity": "祭殿の容量",
+  "Lightning Strike": "ライトニング空爆",
+  "Divine Guidance": "神の導き",
+  "Zealous Charge": "熱狂の突撃",
+  "Blessed Heavy Bolters": "祝福されしヘヴィボルター",
+  "Exorcist": "エクソシスト",
+  "Shield of Faith": "信仰の盾",
+  "Veteran Sisters": "ベテラン・シスター",
+  "Penitent Fervour": "贖罪の熱情",
+  "Immolator": "イモレイター",
+  "Wrath of the Saint": "聖人の憤怒",
+  "Blessed Hull Plating I": "祝福されし車体装甲 I",
+  "Blessed Hull Plating II": "祝福されし車体装甲 II",
+  "Acts of Faith": "信仰の御業",
+  "Righteous Advance": "正義の前進",
+  "Icons of Protection": "加護のイコン",
+  "Reinforced Engines I": "機関の強化 I",
+  "Reinforced Engines II": "機関の強化 II",
+  "Dominion's Resolve": "ドミニオンの決意",
+  "Penitent Engine": "ペニテントエンジン",
+  "Generator Output I": "発電機の出力 I",
+  "Generator Output II": "発電機の出力 II",
+  "Generator Output III": "発電機の出力 III",
+  "Reserve Capacity": "予備戦力の容量",
+  "Sisters Repentia": "シスター・レペンティア",
+  "Seraphim Squad": "セラフィム・スカッド",
+  "Sanctuary": "聖域",
+  "Plasma Generator": "プラズマ発電機",
+  "Hymn of Battle": "戦の聖歌",
+  "Sister Hospitaller": "シスター・ホスピタラー",
+  "Zealous Advance": "熱狂の前進",
+  "Zealous Advance II": "熱狂の前進 II",
+  "Power Tithe I": "電力の貢納 I",
+  "Power Tithe II": "電力の貢納 II",
+  "Power Tithe III": "電力の貢納 III",
+  "Swift Reserves": "迅速なる予備戦力",
+  "Incarcerator": "インカーセレイター",
+  "Listening Post": "監視哨",
+  "Battle Sister Squad": "バトルシスター・スカッド",
+  "Shrine of the Saint": "聖人の祭殿",
+  "Celestian Squad": "セレスチャン・スカッド",
+  "Heavy Bolter Retributors": "ヘヴィボルター・レトリビューター",
+  "Legatines": "レガティン",
+  "Sororitas Convent": "ソロリタス修道院",
+  "Mechanised Bay": "機械化整備場",
+  "Holy Reliquary": "聖遺物庫",
+  "Inferno Turret": "インフェルノ・タレット",
+  "Heavy Flamer Emplacement": "ヘヴィフレイマー砲座",
+  "Crusader's Charge": "聖戦士の突撃",
+  "Dominion Squad": "ドミニオン・スカッド",
+  "Flamer Sisters": "フレイマー・シスター",
+  "Arco-flagellants": "アルコフラジェラント",
+  "Vanguard Penitent Engine": "ヴァンガード・ペニテントエンジン",
+  "Power Node": "電力ノード",
+  "Sisters Superior": "シスター・スーペリア",
+  "Melta Retributors": "メルタ・レトリビューター",
+  "Ecclesiarchal Chapel": "国教会礼拝堂",
+  "Sacred Rose": "聖なる薔薇",
+  "Ardent Flame": "熱烈なる炎",
+  "Argent Shroud": "白銀の帳",
+  "Bloody Rose": "血染めの薔薇",
+  "Ebon Chalice": "漆黒の聖杯",
+  "Fervent Heart": "熱誠の心臓",
+  "Our Martyred Lady": "殉教の聖女",
+  "Valorous Heart": "勇猛なる心臓",
+  "Battle Sister": "バトルシスター",
+  "Flamer Sister": "フレイマー・シスター",
+  "Retributor": "レトリビューター",
+  "Melta Retributor": "レトリビューター（メルタ）",
+  "Multimelta Retributor": "レトリビューター（マルチメルタ）",
+  "Superior Chainsword": "スーペリア（チェーンソード）",
+  "Superior": "スーペリア",
+  "Dominion": "ドミニオン",
+  "Celestian": "セレスチャン",
+  "Repentia": "レペンティア",
+  "Mistress": "ミストレス",
+  "Seraphim": "セラフィム",
+  "Seraphim Superior Chainsword": "セラフィム・スーペリア（チェーンソード）",
+  "Seraphim Superior": "セラフィム・スーペリア",
+  "Legatine": "レガティン",
+  "Arcoflagellant": "アルコフラジェラント",
+  "Canoness Plasma": "カノネス（プラズマ）",
+  "Palatine Chainsword": "パラティン（チェーンソード）",
+  "Arch Angel": "大天使",
+  "Headquarters": "本拠地",
+  "Convent": "修道院",
+  "Reliquary": "聖遺物庫",
+  "Shrine": "祭殿",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Generator": "発電機",
+  "Turret Small": "タレット（小）",
+  "Turret Large": "タレット（大）"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "国教会礼拝堂"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・インフェルノキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ヘヴィ・インフェルノキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "ソロリタス修道院"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "ソロリタス修道院"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "機械化整備場"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "機械化整備場"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "聖遺物庫"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "聖遺物庫"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "聖人の祭殿"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "聖域"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "ヘヴィフレイマー砲座"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "ヘヴィフレイマー砲座"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "インフェルノ・タレット"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "インフェルノ・タレット"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "アップグレード済みの以下の建造物が必要：聖遺物庫"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "ソロリタス修道院を建設する"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "機械化整備場を建設する"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "聖遺物庫を建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "建設して修道会の精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "聖人の祭殿を建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "聖域を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "研究が利用可能：ソロリタス修道院"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "研究が利用可能：ソロリタス修道院"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "研究が利用可能：機械化整備場"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "研究が利用可能：機械化整備場"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "研究が利用可能：聖遺物庫"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "研究が利用可能：聖遺物庫"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "研究が利用可能：聖域"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "アップグレードが利用可能：ソロリタス修道院"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "アップグレードが利用可能：機械化整備場"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "アップグレードが利用可能：聖遺物庫"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "聖遺物庫が生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "アルコフラジェラントの近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "レガティンの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "聖遺物庫が生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "修道会の英雄たち"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "ソロリタス修道院が生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "聖人の祭殿の最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "予備戦力と聖人の祭殿から出るユニットの配置時間が短縮される\n\n国教会礼拝堂の範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>ドミニオン・スカッド</indent>\n• <indent=3%>バトルシスター・スカッド</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>ペニテントエンジン</indent>\n• <indent=3%>イモレイターとエクソシスト</indent>\n• <indent=3%>インカーセレイター</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ドミニオン・スカッド</indent>\n• <indent=3%>ヘヴィボルター・レトリビューター</indent>\n• <indent=3%>ヴァンガード・ペニテントエンジン</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "監視哨とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "ソロリタス修道院と聖遺物庫が生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>ペニテントエンジン</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "機械化整備場が生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ヴァンガード・ペニテントエンジン</indent>\n• <indent=3%>ペニテントエンジン</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "ジャンプパック"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "聖人の憤怒"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "信仰の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "ドミニオン・スカッド通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "シスター・オヴ・バトルの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "信仰の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "プラズマピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "プラズマピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "断罪の一射"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "ライトニング戦闘機が指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "指定位置にレガティンを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nシスター・オヴ・バトルのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "シスター・オヴ・バトルのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "シスター・レペンティア"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "シスター・レペンティア"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "セレスチャン・スカッド"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "コンフェッサー"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "生ける聖人"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "ペニテントエンジン"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "ペニテントエンジン"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "ヘヴィボルター・レトリビューター"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "ヘヴィボルター・レトリビューター"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "メルタ・レトリビューター"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "イモレイター"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "エクソシスト"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "ドミニオン・スカッド"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "バトルシスター・スカッド"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "バトルシスター・スカッド"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "ヴァンガード・ペニテントエンジン"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "ヴァンガード・ペニテントエンジン"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "アルコフラジェラント"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "カノネス"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "インカーセレイター"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "インカーセレイター"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "パラティン"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "パラティン"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "パラティン"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "レガティン"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>ユニットの装備がアップグレードされる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ジャンプパック</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "聖人の憤怒"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "アビリティ「<b>聖人の憤怒</b>」が「<b>聖人の憤怒：稲妻</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>旋回する鋸刃</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "信仰の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "ドミニオン・スカッド通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "信仰の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>断罪の一射</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマピストル：オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "ヘヴィボルター・レトリビューター、ヴァンガード・ペニテントエンジン、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "イモレイター、インカーセレイター、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "レガティン、ペニテントエンジン、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋回する鋸刃"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ]
+ }
+}

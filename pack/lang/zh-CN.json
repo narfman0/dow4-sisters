@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "战斗修女",
+  "Canoness": "大修女",
+  "Commander of the order.": "修会的指挥官。",
+  "Confessor": "告解神父",
+  "Preacher who drives the faithful on.": "激励信众前进的传道者。",
+  "Living Saint": "活圣人",
+  "Miracle of the battlefield.": "战场上的奇迹。",
+  "Palatine": "帕拉廷修女",
+  "Veteran field commander.": "久经沙场的战地指挥官。",
+  "Archangel": "大天使",
+  "An angel of the Emperor, come down to fight beside the faithful.": "帝皇的天使，降临凡间与信众并肩作战。",
+  "Faith": "信仰",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "殉道与虔诚：每有一名修女牺牲、每守住一座圣祠，信仰便会增长。",
+  "Rhino": "犀牛运输车",
+  "Transport": "运输单位",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>可搭载两个小队</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>武装较轻</indent>",
+  "Storm Bolter": "风暴爆矢枪",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>对装甲单位效果不佳</indent>",
+  "Flamer Infantry": "喷火步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>对步兵效果佳</indent>",
+  "Frag Grenades": "爆裂手雷",
+  "Marked for Judgement": "审判标记",
+  "Redeployment Time": "重新部署时间",
+  "Commander": "指挥官",
+  "Steadfast Faith": "坚定信仰",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Final Penance": "最终忏悔",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "一段时间内提升造成的伤害与移动速度，但受到的伤害增加。",
+  "Sacred Guardians": "神圣护卫",
+  "Sisters nearby take less damage. Several squads with it count once.": "降低附近修女受到的伤害。多个小队拥有此能力时效果不叠加。",
+  "Suppressing Fire": "压制射击",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Purging Heat": "净化热浪",
+  "Deals more damage and pierces armour better for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Angel's Fury": "天使之怒",
+  "Moves much faster and deals more damage for a duration.": "一段时间内大幅提升移动速度，并提升造成的伤害。",
+  "Hunt the Heretic": "猎杀异端",
+  "Deals more damage to retreating enemies.": "对撤退中的敌人造成更多伤害。",
+  "Penitent Rush": "忏悔突进",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Smoke Launchers": "烟雾发射器",
+  "Missile Salvo": "导弹齐射",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Angelic Presence": "天使威仪",
+  "Sisters nearby deal more damage and take less damage.": "附近的修女造成的伤害提升，受到的伤害降低。",
+  "Whirling Saws": "旋转锯刃",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "在目标敌人四周猛力挥击，造成范围伤害并击倒敌人。",
+  "Agony Unleashed": "释放苦痛",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一段时间内大幅提升攻击速度，但受到的伤害增加。",
+  "Captive's Scream": "囚徒尖叫",
+  "Enemies in range deal less damage for a duration.": "一段时间内降低范围内敌人造成的伤害。",
+  "Storm of Retribution": "惩戒风暴",
+  "Units in range attack faster for a duration.": "一段时间内提升范围内单位的攻击速度。",
+  "Miraculous Intervention": "神迹介入",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "指挥官不会倒下，而是免疫伤害并恢复生命值直至痊愈。期间无法行动。会先与单位分离。",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近战中锐不可当</indent>\n• <indent=3%>可强化附近的修女</indent>\n• <indent=3%>耐力极高</indent>",
+  "Increases damage dealt by units in range for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>热熔冲击</b></indent>",
+  "Rites of Mending": "治愈仪式",
+  "Simulacrum Imperialis": "帝皇圣像",
+  "Wrath of the Saint: Lightning": "圣人之怒：闪电",
+  "Strike target enemy with holy light, dealing damage.": "以圣光打击目标敌人，造成伤害。",
+  "Call holy light down on target location, dealing area damage.": "召唤圣光降临目标位置，造成范围伤害。",
+  "Call a great burst of holy light down on target location, dealing area damage.": "召唤强烈圣光爆发于目标位置，造成范围伤害。",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "指挥官变得无法移动，并创造一道护盾，一段时间内为自身与附编单位抵销来袭的远程攻击。",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>可驾驭圣光</indent>\n• <indent=3%>近战效果佳</indent>\n• <indent=3%>增强友方单位</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>高伤害射手</indent>\n• <indent=3%>远程效果佳</indent>\n• <indent=3%>可强化远程小队</indent>",
+  "Fire Support Infantry": "火力支援步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>长射程效果佳</indent>\n• <indent=3%>可减速并削弱敌人</indent>\n• <indent=3%>移动时无法发射</indent>",
+  "Elite Melee Infantry": "精英近战步兵",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>耐力极高</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可冲锋</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对载具效果佳</indent>\n• <indent=3%>可冲锋</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>对所有目标效果极佳</indent>\n• <indent=3%>可削弱敌人</indent>\n• <indent=3%>耐力极高</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可守护附近的修女</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>对撤退中的敌人极为致命</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可赎罪成为炽天使</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>将单位转为炽天使小队</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>跳跃背包</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对步兵效果极佳</indent>\n• <indent=3%>打击威力大幅提升</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果极佳</indent>\n• <indent=3%>打击威力提升</indent>",
+  "Legatine Muster": "使节修女集结",
+  "Melta Blast": "热熔冲击",
+  "War of Faith": "信仰之战",
+  "Searing Shot": "灼热射击",
+  "Canoness's Retinue": "大修女扈从",
+  "Plasma Overcharge": "等离子过充",
+  "Rocket Pod": "火箭弹舱",
+  "Palatine's Guard": "帕拉廷修女护卫",
+  "Guard: Unbroken": "护卫：不可击破",
+  "Relic Inferno Pistol": "圣物炼狱手枪",
+  "Mistress: Chainsword and Plasma Pistol": "忏悔女主管：链锯剑与等离子手枪",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "高阶炽天使：链锯剑与等离子手枪",
+  "Condemnor Boltgun": "谴责者爆矢枪",
+  "Condemning Shot: Honed": "谴责射击：精研",
+  "Plasma Pistol: Overcharge": "等离子手枪：过充",
+  "Litany of Martyrdom": "殉道祷文",
+  "Blessed Lance": "受祝骑枪",
+  "Saint's Protection: Zeal": "圣人庇佑：狂热",
+  "Confessor's Flock": "告解神父的信众",
+  "Fear of Judgement": "审判之惧",
+  "Marksman Bolters": "神射爆矢枪",
+  "Relic Bolt Pistol": "圣物爆矢手枪",
+  "Saint's Protection": "圣人庇佑",
+  "Emergency Withdrawal": "紧急撤离",
+  "Hospitaller": "医护修女",
+  "Blessed Mace": "受祝钉头锤",
+  "Relic Plasma Pistol": "圣物等离子手枪",
+  "Condemnor Bolt Pistol": "谴责者爆矢手枪",
+  "Litany of Protection": "庇护祷文",
+  "Fiery Sermon": "炽烈布道",
+  "Rosarius": "玫瑰念珠",
+  "Mistress: Barbed Whips": "忏悔女主管：倒刺鞭",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "高阶炽天使：链锯剑与炼狱手枪",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "高阶炽天使：能量剑与等离子手枪",
+  "Blessed Blade": "受祝之刃",
+  "Blessed Promethium": "受祝钷素",
+  "Holy Dread": "神圣恐惧",
+  "Mistress: Searing Whips": "忏悔女主管：灼热之鞭",
+  "Seraphim Superior: Power Sword and Hand Flamer": "高阶炽天使：能量剑与火焰手枪",
+  "Rapid-fire Bolters": "速射爆矢枪",
+  "Litany of Zeal": "狂热祷文",
+  "Blessed Chainsword": "受祝链锯剑",
+  "Heavy Lascannon": "重型激光炮",
+  "Blessed Plate": "受祝战甲",
+  "Righteous Wrath": "正义之怒",
+  "Armour of Martyrs": "殉道者护甲",
+  "Litany of Castigation": "惩戒祷文",
+  "Condemning Shot": "谴责射击",
+  "Melta Charge": "热熔炸药",
+  "Mistress: Power Maul and Bolt Pistol": "忏悔女主管：能量槌与爆矢手枪",
+  "Mistress: Power Sword and Bolt Pistol": "忏悔女主管：能量剑与爆矢手枪",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "高阶炽天使：能量槌与爆矢手枪",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "高阶炽天使：能量剑与爆矢手枪",
+  "Sister Superior: Chainsword and Inferno Pistol": "高阶修女：链锯剑与炼狱手枪",
+  "Heavy Inferno Cannon": "重型炼狱炮",
+  "Blessed Vestments": "受祝圣衣",
+  "Jump Pack": "跳跃背包",
+  "Blessed Angel Sword": "受祝天使之剑",
+  "Sister Superior: Power Sword and Hand Flamer": "高阶修女：能量剑与火焰手枪",
+  "Flamers": "火焰喷射器",
+  "Melta Cannons": "热熔炮",
+  "Spirit of the Martyr": "殉道者之魂",
+  "Reinforcement Beacon": "增援信标",
+  "Heavy Flamers": "重型火焰喷射器",
+  "Reinforced Emplacements I": "强化炮位 I",
+  "Reinforced Emplacements II": "强化炮位 II",
+  "Fortified Listening Posts I": "加固监听哨 I",
+  "Fortified Listening Posts II": "加固监听哨 II",
+  "Fortified Listening Posts III": "加固监听哨 III",
+  "Heavy Plasma Cannon": "重型等离子炮",
+  "Ardent Blade": "炽热之刃",
+  "Heavy Bolter Retributors Reinforcements": "重型爆矢枪惩戒修女援军",
+  "Descent of the Legatines": "使节修女降临",
+  "Redeemed as Seraphim": "赎罪成为炽天使",
+  "Grenade Launcher": "榴弹发射器",
+  "Multi-meltas": "多管热熔枪",
+  "Wrath of the Saint: Stun": "圣人之怒：击晕",
+  "Listening Post Defences": "监听哨防御",
+  "Listening Post Heavy Defences": "监听哨重型防御",
+  "Fortified Chapels": "加固礼拜堂",
+  "Sororitas Power Armour I": "修女会动力护甲 I",
+  "Sororitas Power Armour II": "修女会动力护甲 II",
+  "Sororitas Power Armour III": "修女会动力护甲 III",
+  "Arco-flagellant Stimulants": "电弧鞭笞者兴奋剂",
+  "Holy Edict": "神圣法令",
+  "Rallying Cry": "集结呐喊",
+  "Sanctified Wargear": "圣洁战甲",
+  "Sanctified Wargear II": "圣洁战甲 II",
+  "Sanctified Wargear III": "圣洁战甲 III",
+  "Reliquary Blessings": "遗物库祝福",
+  "Convent Muster": "女修院集结",
+  "Blessed Ceramite": "受祝陶钢",
+  "Fire of Faith": "信仰之火",
+  "Divine Wrath": "神圣之怒",
+  "Aura of Faith": "信仰气场",
+  "Vigilance": "警戒",
+  "Arco-flagellants Reinforcements": "电弧鞭笞者援军",
+  "Burning Angel Sword": "燃烧天使之剑",
+  "Convent Expansion": "扩建女修院",
+  "Mechanised Bay Expansion": "扩建机械化车间",
+  "Reliquary Expansion": "扩建遗物库",
+  "Shrine Capacity": "圣祠容量",
+  "Lightning Strike": "闪电战斗机空袭",
+  "Divine Guidance": "神圣指引",
+  "Zealous Charge": "狂热冲锋",
+  "Blessed Heavy Bolters": "受祝重型爆矢枪",
+  "Exorcist": "驱魔者坦克",
+  "Shield of Faith": "信仰之盾",
+  "Veteran Sisters": "老兵修女",
+  "Penitent Fervour": "忏悔热忱",
+  "Immolator": "焚献者战车",
+  "Wrath of the Saint": "圣人之怒",
+  "Blessed Hull Plating I": "受祝车体装甲 I",
+  "Blessed Hull Plating II": "受祝车体装甲 II",
+  "Acts of Faith": "信仰之举",
+  "Righteous Advance": "正义推进",
+  "Icons of Protection": "庇护圣像",
+  "Reinforced Engines I": "强化引擎 I",
+  "Reinforced Engines II": "强化引擎 II",
+  "Dominion's Resolve": "主宰修女的决心",
+  "Penitent Engine": "忏悔机甲",
+  "Generator Output I": "发电机产能 I",
+  "Generator Output II": "发电机产能 II",
+  "Generator Output III": "发电机产能 III",
+  "Reserve Capacity": "预备军容量",
+  "Sisters Repentia": "忏悔修女",
+  "Seraphim Squad": "炽天使小队",
+  "Sanctuary": "圣所",
+  "Plasma Generator": "等离子发电机",
+  "Hymn of Battle": "战斗圣咏",
+  "Sister Hospitaller": "医护修女",
+  "Zealous Advance": "狂热推进",
+  "Zealous Advance II": "狂热推进 II",
+  "Power Tithe I": "电力贡赋 I",
+  "Power Tithe II": "电力贡赋 II",
+  "Power Tithe III": "电力贡赋 III",
+  "Swift Reserves": "迅捷预备军",
+  "Incarcerator": "禁锢者战车",
+  "Listening Post": "监听哨",
+  "Battle Sister Squad": "战斗修女小队",
+  "Shrine of the Saint": "圣人圣祠",
+  "Celestian Squad": "天选修女小队",
+  "Heavy Bolter Retributors": "重型爆矢枪惩戒修女",
+  "Legatines": "使节修女",
+  "Sororitas Convent": "修女会女修院",
+  "Mechanised Bay": "机械化车间",
+  "Holy Reliquary": "神圣遗物库",
+  "Inferno Turret": "炼狱炮台",
+  "Heavy Flamer Emplacement": "重型火焰喷射器炮位",
+  "Crusader's Charge": "十字军冲锋",
+  "Dominion Squad": "主宰修女小队",
+  "Flamer Sisters": "喷火修女",
+  "Arco-flagellants": "电弧鞭笞者",
+  "Vanguard Penitent Engine": "先锋忏悔机甲",
+  "Power Node": "电力节点",
+  "Sisters Superior": "高阶修女",
+  "Melta Retributors": "热熔惩戒修女",
+  "Ecclesiarchal Chapel": "国教礼拜堂",
+  "Sacred Rose": "神圣玫瑰",
+  "Ardent Flame": "炽热烈焰",
+  "Argent Shroud": "银色裹尸布",
+  "Bloody Rose": "血腥玫瑰",
+  "Ebon Chalice": "乌木圣杯",
+  "Fervent Heart": "热忱之心",
+  "Our Martyred Lady": "殉道圣女",
+  "Valorous Heart": "英勇之心",
+  "Battle Sister": "战斗修女",
+  "Flamer Sister": "喷火修女",
+  "Retributor": "惩戒修女",
+  "Melta Retributor": "热熔惩戒修女",
+  "Multimelta Retributor": "多管热熔惩戒修女",
+  "Superior Chainsword": "高阶修女(链锯剑)",
+  "Superior": "高阶修女",
+  "Dominion": "主宰修女",
+  "Celestian": "天选修女",
+  "Repentia": "忏悔修女",
+  "Mistress": "忏悔女主管",
+  "Seraphim": "炽天使",
+  "Seraphim Superior Chainsword": "高阶炽天使(链锯剑)",
+  "Seraphim Superior": "高阶炽天使",
+  "Legatine": "使节修女",
+  "Arcoflagellant": "电弧鞭笞者",
+  "Canoness Plasma": "大修女(等离子)",
+  "Palatine Chainsword": "帕拉廷修女(链锯剑)",
+  "Arch Angel": "大天使",
+  "Headquarters": "总部",
+  "Convent": "女修院",
+  "Reliquary": "遗物库",
+  "Shrine": "圣祠",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Generator": "发电机",
+  "Turret Small": "小型炮台",
+  "Turret Large": "大型炮台"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "国教礼拜堂"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联炼狱炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备重型炼狱炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "修女会女修院"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "修女会女修院"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "机械化车间"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "机械化车间"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "神圣遗物库"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "神圣遗物库"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "圣人圣祠"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "圣所"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "重型火焰喷射器炮位"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "重型火焰喷射器炮位"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "炼狱炮台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "炼狱炮台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "需要已升级的建筑：神圣遗物库"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "建造修女会女修院"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "建造机械化车间"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "建造神圣遗物库"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "建造以生产修会精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "建造圣人圣祠"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "建造圣所"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "可进行研究：修女会女修院"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "可进行研究：修女会女修院"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "可进行研究：机械化车间"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "可进行研究：机械化车间"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "可进行研究：神圣遗物库"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "可进行研究：神圣遗物库"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "可进行研究：圣所"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "可升级：修女会女修院"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "可升级：机械化车间"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "可升级：神圣遗物库"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "提升神圣遗物库单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "提升电弧鞭笞者造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "大幅缩短使节修女的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "提升神圣遗物库单位的经验值获得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "修会英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "缩短修女会女修院单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "提升圣人圣祠的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "缩短预备军与圣人圣祠单位的部署时间。\n\n移除国教礼拜堂范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "提升下列单位的护甲：\n• <indent=3%>主宰修女小队</indent>\n• <indent=3%>战斗修女小队</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>忏悔机甲</indent>\n• <indent=3%>焚献者战车与驱魔者坦克</indent>\n• <indent=3%>禁锢者战车</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "提升下列单位的最大生命值：\n• <indent=3%>主宰修女小队</indent>\n• <indent=3%>重型爆矢枪惩戒修女</indent>\n• <indent=3%>先锋忏悔机甲</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加监听哨与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "修女会女修院与神圣遗物库生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>忏悔机甲</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "机械化车间生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "提升下列单位的最大生命值：\n• <indent=3%>先锋忏悔机甲</indent>\n• <indent=3%>忏悔机甲</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "跳跃背包"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "圣人之怒"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "提升信仰获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "主宰修女小队通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "提升所有战斗修女单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "提升信仰获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "等离子手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "等离子手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "谴责射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "一架闪电战斗机轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "将使节修女部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升战斗修女单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "战斗修女老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "忏悔修女"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "忏悔修女"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "天选修女小队"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "告解神父"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "活圣人"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "忏悔机甲"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "忏悔机甲"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "重型爆矢枪惩戒修女"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "重型爆矢枪惩戒修女"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "热熔惩戒修女"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "焚献者战车"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "驱魔者坦克"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "主宰修女小队"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "战斗修女小队"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "战斗修女小队"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "先锋忏悔机甲"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "先锋忏悔机甲"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "电弧鞭笞者"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "大修女"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "禁锢者战车"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "禁锢者战车"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "帕拉廷修女"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "帕拉廷修女"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "帕拉廷修女"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "使节修女"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>升级单位装备</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>跳跃背包</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "圣人之怒"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "将<b>圣人之怒</b>能力升级为<b>圣人之怒：闪电</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>旋转锯刃</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "提升信仰获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "主宰修女小队通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "提升信仰获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>谴责射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>等离子手枪：过充</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "解锁重型爆矢枪惩戒修女、先锋忏悔机甲和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "解锁焚献者战车、禁锢者战车和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "解锁使节修女、忏悔机甲和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "旋转锯刃"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "等离子过充"
+  ]
+ }
+}

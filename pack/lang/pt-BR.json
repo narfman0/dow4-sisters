@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into pt-BR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "Irmãs de Batalha",
+  "Canoness": "Canonisa",
+  "Commander of the order.": "Comandante da ordem.",
+  "Confessor": "Confessor",
+  "Preacher who drives the faithful on.": "Pregador que impele os fiéis.",
+  "Living Saint": "Santa Viva",
+  "Miracle of the battlefield.": "Milagre do campo de batalha.",
+  "Palatine": "Palatina",
+  "Veteran field commander.": "Comandante de campo veterana.",
+  "Archangel": "Arcanjo",
+  "An angel of the Emperor, come down to fight beside the faithful.": "Um anjo do Imperador que desceu para lutar ao lado dos fiéis.",
+  "Faith": "Fé",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "Martírio e devoção: cresce a cada Irmã que tomba e a cada santuário que você mantém.",
+  "Rhino": "Rhino",
+  "Transport": "Transporte",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Leva dois esquadrões</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Armamento leve</indent>",
+  "Storm Bolter": "Baloteador-tempesta",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Alta cadência de disparo</indent>\n• <indent=3%>Ineficaz contra armadura</indent>",
+  "Flamer Infantry": "Infantaria com Lança-chamas",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Eficaz contra infantaria</indent>",
+  "Frag Grenades": "Granadas Frag",
+  "Marked for Judgement": "Marcado para o Julgamento",
+  "Redeployment Time": "Tempo de Remobilização",
+  "Commander": "Comandante",
+  "Steadfast Faith": "Fé Inabalável",
+  "Takes less damage for a duration.": "Sofre menos dano por um tempo.",
+  "Final Penance": "Penitência Final",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "Causa mais dano e move-se mais rápido por um tempo. Sofre mais dano enquanto isso.",
+  "Sacred Guardians": "Guardiãs Sagradas",
+  "Sisters nearby take less damage. Several squads with it count once.": "Irmãs próximas sofrem menos dano. Vários esquadrões com esta habilidade contam como um só.",
+  "Suppressing Fire": "Fogo de Supressão",
+  "Enemies in range move slower and deal less damage for a duration.": "Inimigos ao alcance ficam mais lentos e causam menos dano por um tempo.",
+  "Purging Heat": "Calor Purgador",
+  "Deals more damage and pierces armour better for a duration.": "Causa mais dano e perfura melhor a armadura por um tempo.",
+  "Angel's Fury": "Fúria do Anjo",
+  "Moves much faster and deals more damage for a duration.": "Move-se muito mais rápido e causa mais dano por um tempo.",
+  "Hunt the Heretic": "Caçar o Herege",
+  "Deals more damage to retreating enemies.": "Causa mais dano a inimigos que recuam.",
+  "Penitent Rush": "Ímpeto Penitente",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Investe contra o local designado, causando dano aos inimigos atingidos e derrubando-os.",
+  "Smoke Launchers": "Lança-fumígenos",
+  "Missile Salvo": "Salva de Mísseis",
+  "Increases attack speed for a duration.": "Aumenta a velocidade de ataque por um tempo.",
+  "Angelic Presence": "Presença Angelical",
+  "Sisters nearby deal more damage and take less damage.": "Irmãs próximas causam mais dano e sofrem menos dano.",
+  "Whirling Saws": "Serras Giratórias",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "Golpeia tudo ao redor do inimigo designado, causando dano em área e derrubando inimigos.",
+  "Agony Unleashed": "Agonia Desencadeada",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Aumenta muito a velocidade de ataque por um tempo. Sofre mais dano enquanto isso.",
+  "Captive's Scream": "Grito do Cativo",
+  "Enemies in range deal less damage for a duration.": "Inimigos ao alcance causam menos dano por um tempo.",
+  "Storm of Retribution": "Tempestade da Retribuição",
+  "Units in range attack faster for a duration.": "Unidades ao alcance atacam mais rápido por um tempo.",
+  "Miraculous Intervention": "Intervenção Milagrosa",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Em vez de tombar, a Comandante não pode ser ferida e recupera PV até se restabelecer. Ela não pode agir enquanto isso. Antes, desanexa-se da unidade.",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparável em combate corpo a corpo</indent>\n• <indent=3%>Fortalece Irmãs próximas</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "Increases damage dealt by units in range for a duration.": "Aumenta o dano causado por unidades ao alcance por um tempo.",
+  "Increases damage dealt by the Commander.": "Aumenta o dano causado pelo Comandante.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Explosão Esmelta</b></indent>",
+  "Rites of Mending": "Ritos de Cura",
+  "Simulacrum Imperialis": "Simulacrum Imperialis",
+  "Wrath of the Saint: Lightning": "Ira da Santa: Relâmpago",
+  "Strike target enemy with holy light, dealing damage.": "Atinge o inimigo designado com luz sagrada, causando dano.",
+  "Call holy light down on target location, dealing area damage.": "Invoca luz sagrada sobre o local designado, causando dano em área.",
+  "Call a great burst of holy light down on target location, dealing area damage.": "Invoca uma grande explosão de luz sagrada sobre o local designado, causando dano em área.",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "A Comandante fica imóvel e cria um escudo que nega ataques à distância sofridos por ela e pela unidade anexada por um tempo.",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Empunha luz sagrada</indent>\n• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Empodera unidades aliadas</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Atirador de dano elevado</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Fortalece esquadrões à distância</indent>",
+  "Fire Support Infantry": "Infantaria de Apoio de Fogo",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Retarda e enfraquece inimigos</indent>\n• <indent=3%>Não é possível atirar em movimento</indent>",
+  "Elite Melee Infantry": "Infantaria Corpo a Corpo de Elite",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Pode fazer investidas</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Eficaz a qualquer distância</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Pode fazer investidas</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Muito eficaz contra todos os alvos</indent>\n• <indent=3%>Enfraquece inimigos</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Protege Irmãs próximas</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Letal contra inimigos em retirada</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Podem ser redimidas como Serafins</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Transforma a unidade em Serafins</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Propulsor de Salto</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Muito eficaz contra infantaria</indent>\n• <indent=3%>Golpeia com muito mais força</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Muito eficaz contra armadura pesada</indent>\n• <indent=3%>Golpeia com mais força</indent>",
+  "Legatine Muster": "Convocação das Legatinas",
+  "Melta Blast": "Explosão Esmelta",
+  "War of Faith": "Guerra da Fé",
+  "Searing Shot": "Tiro Abrasador",
+  "Canoness's Retinue": "Séquito da Canonisa",
+  "Plasma Overcharge": "Sobrecarga de Plasma",
+  "Rocket Pod": "Casulo de Foguetes",
+  "Palatine's Guard": "Guarda da Palatina",
+  "Guard: Unbroken": "Guarda: Inquebrantável",
+  "Relic Inferno Pistol": "Pistola Inferno Relíquia",
+  "Mistress: Chainsword and Plasma Pistol": "Mestra: Espada-serra/Pistola de Plasma",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "Superiora: Espada-serra/Pistola de Plasma",
+  "Condemnor Boltgun": "Baloteador Condenador",
+  "Condemning Shot: Honed": "Tiro Condenador: Aprimorado",
+  "Plasma Pistol: Overcharge": "Pistola de Plasma: Sobrecarga",
+  "Litany of Martyrdom": "Litania do Martírio",
+  "Blessed Lance": "Lança Abençoada",
+  "Saint's Protection: Zeal": "Proteção da Santa: Zelo",
+  "Confessor's Flock": "Rebanho do Confessor",
+  "Fear of Judgement": "Medo do Julgamento",
+  "Marksman Bolters": "Baloteadores de Precisão",
+  "Relic Bolt Pistol": "Pistola Baloteadora Relíquia",
+  "Saint's Protection": "Proteção da Santa",
+  "Emergency Withdrawal": "Retirada de Emergência",
+  "Hospitaller": "Hospitalária",
+  "Blessed Mace": "Maça Abençoada",
+  "Relic Plasma Pistol": "Pistola de Plasma Relíquia",
+  "Condemnor Bolt Pistol": "Pistola Baloteadora Condenadora",
+  "Litany of Protection": "Litania da Proteção",
+  "Fiery Sermon": "Sermão Inflamado",
+  "Rosarius": "Rosarius",
+  "Mistress: Barbed Whips": "Mestra: Chicotes Farpados",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "Superiora: Espada-serra/Pistola Inferno",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "Superiora: Espada de Energia/Pistola de Plasma",
+  "Blessed Blade": "Lâmina Abençoada",
+  "Blessed Promethium": "Promethium Abençoado",
+  "Holy Dread": "Temor Sagrado",
+  "Mistress: Searing Whips": "Mestra: Chicotes Abrasadores",
+  "Seraphim Superior: Power Sword and Hand Flamer": "Superiora: Espada de Energia/Lança-chamas de Mão",
+  "Rapid-fire Bolters": "Baloteadores de Tiro Rápido",
+  "Litany of Zeal": "Litania do Zelo",
+  "Blessed Chainsword": "Espada-serra Abençoada",
+  "Heavy Lascannon": "Lascanhão Pesado",
+  "Blessed Plate": "Couraça Abençoada",
+  "Righteous Wrath": "Ira Justa",
+  "Armour of Martyrs": "Armadura dos Mártires",
+  "Litany of Castigation": "Litania do Castigo",
+  "Condemning Shot": "Tiro Condenador",
+  "Melta Charge": "Carga Esmelta",
+  "Mistress: Power Maul and Bolt Pistol": "Mestra: Maça de Energia/Pistola Baloteadora",
+  "Mistress: Power Sword and Bolt Pistol": "Mestra: Espada de Energia/Pistola Baloteadora",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "Superiora: Maça de Energia/Pistola Baloteadora",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "Superiora: Espada de Energia/Pistola Baloteadora",
+  "Sister Superior: Chainsword and Inferno Pistol": "Superiora: Espada-serra/Pistola Inferno",
+  "Heavy Inferno Cannon": "Canhão Inferno Pesado",
+  "Blessed Vestments": "Vestes Abençoadas",
+  "Jump Pack": "Propulsor de Salto",
+  "Blessed Angel Sword": "Espada Angelical Abençoada",
+  "Sister Superior: Power Sword and Hand Flamer": "Superiora: Espada de Energia/Lança-chamas de Mão",
+  "Flamers": "Lança-chamas",
+  "Melta Cannons": "Canhões Esmelta",
+  "Spirit of the Martyr": "Espírito da Mártir",
+  "Reinforcement Beacon": "Farol de Reforços",
+  "Heavy Flamers": "Lança-chamas Pesados",
+  "Reinforced Emplacements I": "Posições Reforçadas I",
+  "Reinforced Emplacements II": "Posições Reforçadas II",
+  "Fortified Listening Posts I": "Postos de Escuta Fortificados I",
+  "Fortified Listening Posts II": "Postos de Escuta Fortificados II",
+  "Fortified Listening Posts III": "Postos de Escuta Fortificados III",
+  "Heavy Plasma Cannon": "Canhão de Plasma Pesado",
+  "Ardent Blade": "Lâmina Ardente",
+  "Heavy Bolter Retributors Reinforcements": "Reforços de Retributoras com Baloteador Pesado",
+  "Descent of the Legatines": "Descida das Legatinas",
+  "Redeemed as Seraphim": "Redimidas como Serafins",
+  "Grenade Launcher": "Lança-granadas",
+  "Multi-meltas": "Multiesmeltas",
+  "Wrath of the Saint: Stun": "Ira da Santa: Atordoamento",
+  "Listening Post Defences": "Defesas do Posto de Escuta",
+  "Listening Post Heavy Defences": "Defesas Pesadas do Posto de Escuta",
+  "Fortified Chapels": "Capelas Fortificadas",
+  "Sororitas Power Armour I": "Armadura Energizada Sororitas I",
+  "Sororitas Power Armour II": "Armadura Energizada Sororitas II",
+  "Sororitas Power Armour III": "Armadura Energizada Sororitas III",
+  "Arco-flagellant Stimulants": "Estimulantes de Arcoflagelantes",
+  "Holy Edict": "Edito Sagrado",
+  "Rallying Cry": "Brado de União",
+  "Sanctified Wargear": "Equipamento Bélico Santificado",
+  "Sanctified Wargear II": "Equipamento Bélico Santificado II",
+  "Sanctified Wargear III": "Equipamento Bélico Santificado III",
+  "Reliquary Blessings": "Bênçãos do Relicário",
+  "Convent Muster": "Convocação do Convento",
+  "Blessed Ceramite": "Ceramita Abençoada",
+  "Fire of Faith": "Fogo da Fé",
+  "Divine Wrath": "Ira Divina",
+  "Aura of Faith": "Aura da Fé",
+  "Vigilance": "Vigilância",
+  "Arco-flagellants Reinforcements": "Reforços de Arcoflagelantes",
+  "Burning Angel Sword": "Espada Angelical Ardente",
+  "Convent Expansion": "Expansão do Convento",
+  "Mechanised Bay Expansion": "Expansão da Baia Mecanizada",
+  "Reliquary Expansion": "Expansão do Relicário",
+  "Shrine Capacity": "Capacidade dos Santuários",
+  "Lightning Strike": "Ataque de Caça Lightning",
+  "Divine Guidance": "Orientação Divina",
+  "Zealous Charge": "Investida Zelosa",
+  "Blessed Heavy Bolters": "Baloteadores Pesados Abençoados",
+  "Exorcist": "Exorcista",
+  "Shield of Faith": "Escudo da Fé",
+  "Veteran Sisters": "Irmãs Veteranas",
+  "Penitent Fervour": "Fervor Penitente",
+  "Immolator": "Imolador",
+  "Wrath of the Saint": "Ira da Santa",
+  "Blessed Hull Plating I": "Blindagem de Casco Abençoada I",
+  "Blessed Hull Plating II": "Blindagem de Casco Abençoada II",
+  "Acts of Faith": "Atos de Fé",
+  "Righteous Advance": "Avanço Justo",
+  "Icons of Protection": "Ícones de Proteção",
+  "Reinforced Engines I": "Motores Reforçados I",
+  "Reinforced Engines II": "Motores Reforçados II",
+  "Dominion's Resolve": "Determinação das Dominions",
+  "Penitent Engine": "Máquina Penitente",
+  "Generator Output I": "Produção do Gerador I",
+  "Generator Output II": "Produção do Gerador II",
+  "Generator Output III": "Produção do Gerador III",
+  "Reserve Capacity": "Capacidade da Reserva",
+  "Sisters Repentia": "Irmãs Repentia",
+  "Seraphim Squad": "Esquadrão Serafim",
+  "Sanctuary": "Santuário",
+  "Plasma Generator": "Gerador de Plasma",
+  "Hymn of Battle": "Hino de Batalha",
+  "Sister Hospitaller": "Irmã Hospitalária",
+  "Zealous Advance": "Avanço Zeloso",
+  "Zealous Advance II": "Avanço Zeloso II",
+  "Power Tithe I": "Dízimo de Energia I",
+  "Power Tithe II": "Dízimo de Energia II",
+  "Power Tithe III": "Dízimo de Energia III",
+  "Swift Reserves": "Reservas Velozes",
+  "Incarcerator": "Encarcerador",
+  "Listening Post": "Posto de Escuta",
+  "Battle Sister Squad": "Esquadrão de Irmãs de Batalha",
+  "Shrine of the Saint": "Santuário da Santa",
+  "Celestian Squad": "Esquadrão Celestiano",
+  "Heavy Bolter Retributors": "Retributoras com Baloteador Pesado",
+  "Legatines": "Legatinas",
+  "Sororitas Convent": "Convento Sororitas",
+  "Mechanised Bay": "Baia Mecanizada",
+  "Holy Reliquary": "Relicário Sagrado",
+  "Inferno Turret": "Torreta Inferno",
+  "Heavy Flamer Emplacement": "Posição de Lança-chamas Pesado",
+  "Crusader's Charge": "Investida da Cruzada",
+  "Dominion Squad": "Esquadrão Dominion",
+  "Flamer Sisters": "Irmãs com Lança-chamas",
+  "Arco-flagellants": "Arcoflagelantes",
+  "Vanguard Penitent Engine": "Máquina Penitente de Vanguarda",
+  "Power Node": "Nodo Elétrico",
+  "Sisters Superior": "Irmãs Superioras",
+  "Melta Retributors": "Retributoras com Esmeltadora",
+  "Ecclesiarchal Chapel": "Capela Eclesiárquica",
+  "Sacred Rose": "Rosa Sagrada",
+  "Ardent Flame": "Chama Ardente",
+  "Argent Shroud": "Mortalha Argêntea",
+  "Bloody Rose": "Rosa Sangrenta",
+  "Ebon Chalice": "Cálice de Ébano",
+  "Fervent Heart": "Coração Fervoroso",
+  "Our Martyred Lady": "Nossa Senhora Martirizada",
+  "Valorous Heart": "Coração Valoroso",
+  "Battle Sister": "Irmã de Batalha",
+  "Flamer Sister": "Irmã com Lança-chamas",
+  "Retributor": "Retributora",
+  "Melta Retributor": "Retributora com Esmeltadora",
+  "Multimelta Retributor": "Retributora com Multiesmelta",
+  "Superior Chainsword": "Superiora com Espada-serra",
+  "Superior": "Superiora",
+  "Dominion": "Dominion",
+  "Celestian": "Celestiana",
+  "Repentia": "Repentia",
+  "Mistress": "Mestra",
+  "Seraphim": "Serafim",
+  "Seraphim Superior Chainsword": "Serafim Superiora com Espada-serra",
+  "Seraphim Superior": "Serafim Superiora",
+  "Legatine": "Legatina",
+  "Arcoflagellant": "Arcoflagelante",
+  "Canoness Plasma": "Canonisa com Plasma",
+  "Palatine Chainsword": "Palatina com Espada-serra",
+  "Arch Angel": "Arcanjo",
+  "Headquarters": "Quartel-general",
+  "Convent": "Convento",
+  "Reliquary": "Relicário",
+  "Shrine": "Santuário",
+  "Listening Post 2": "Posto de Escuta 2",
+  "Listening Post 3": "Posto de Escuta 3",
+  "Generator": "Gerador",
+  "Turret Small": "Torreta Pequena",
+  "Turret Large": "Torreta Grande"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "Capela Eclesiárquica"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posto de Escuta I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Canhão Inferno Duplo</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posto de Escuta II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Canhão Inferno Pesado</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posto de Escuta III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "Convento Sororitas"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "Convento Sororitas"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "Baia Mecanizada"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "Baia Mecanizada"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "Relicário Sagrado"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "Relicário Sagrado"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "Santuário da Santa"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "Santuário"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "Posição de Lança-chamas Pesado"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "Posição de Lança-chamas Pesado"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "Torreta Inferno"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "Torreta Inferno"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "Requer estrutura melhorada: Relicário Sagrado"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "Construa um Convento Sororitas"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "Construa uma Baia Mecanizada"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "Construa um Relicário Sagrado"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "Construa para produzir a elite da Ordem"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "Construa um Santuário da Santa"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "Construa um Santuário"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "Pesquisa disponível: Convento Sororitas"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "Pesquisa disponível: Convento Sororitas"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "Pesquisa disponível: Baia Mecanizada"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "Pesquisa disponível: Baia Mecanizada"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "Pesquisa disponível: Relicário Sagrado"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "Pesquisa disponível: Relicário Sagrado"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "Pesquisa disponível: Santuário"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "Melhoria disponível: Convento Sororitas"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "Melhoria disponível: Baia Mecanizada"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "Melhoria disponível: Relicário Sagrado"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "Aumenta o dano causado por unidades dos Relicários Sagrados."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "Aumenta o dano corpo a corpo causado por Arcoflagelantes."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "Reduz consideravelmente o tempo de produção e de produção na Reserva das Legatinas."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "Aumenta o ganho de EXP de unidades dos Relicários Sagrados."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "Heroínas da Ordem"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "Reduz o tempo de produção das unidades dos Conventos Sororitas."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "Aumenta a capacidade máxima dos Santuários da Santa."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "Reduz o tempo de mobilização de unidades da Reserva e dos Santuários da Santa.\n\nRemove o tempo de mobilização adicional de estruturas fora do alcance de uma Capela Eclesiárquica."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Esquadrão Dominion</indent>\n• <indent=3%>Esquadrão de Irmãs de Batalha</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "Aumenta a Guarda Invulnerável das seguintes unidades:\n• <indent=3%>Máquina Penitente</indent>\n• <indent=3%>Imolador e Exorcista</indent>\n• <indent=3%>Encarcerador</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Esquadrão Dominion</indent>\n• <indent=3%>Retributoras com Baloteador Pesado</indent>\n• <indent=3%>Máquina Penitente de Vanguarda</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Aumenta os PV máximos de Postos de Escuta e veículos."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "Todas as unidades produzidas em Conventos Sororitas e Relicários Sagrados começam com Nível de Veteranice 1.\n\nNão se aplica a:\n• <indent=3%>Máquina Penitente</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "Todas as unidades produzidas em Baias Mecanizadas começam com Nível de Veteranice 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Máquina Penitente de Vanguarda</indent>\n• <indent=3%>Máquina Penitente</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "Propulsor de Salto"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tiro Abrasador"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Tiro Abrasador"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "Ira da Santa"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Sobrecarga de Plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "Aumenta o ganho de Fé."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "Sistema de Comunicação do Esquadrão Dominion"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tiro Abrasador"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "Aumenta o dano causado e reduz o dano sofrido por todas as unidades das Irmãs de Batalha."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "Aumenta o ganho de Fé e todo o dano causado por todas as unidades."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Pistola de Plasma: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Pistola de Plasma: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "Tiro Condenador"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Sobrecarga de Plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "Um caça Lightning bombardeia o local designado, causando dano a tudo dentro do alcance."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "Mobiliza Legatinas no local designado."
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "Unidades ganham EXP em combate. A Veteranice é obtida ao atingir certos limites de EXP.\n\nCada Nível de Veteranice aumenta os PV máximos da unidade.\n\nUnidades das Irmãs de Batalha também causam mais dano a cada Nível de Veteranice."
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "Veteranice - Irmãs de Batalha"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "Irmãs Repentia"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "Irmãs Repentia"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "Esquadrão Celestiano"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "Confessor"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "Santa Viva"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "Máquina Penitente"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "Máquina Penitente"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "Retributoras com Baloteador Pesado"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "Retributoras com Baloteador Pesado"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "Retributoras com Esmeltadora"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "Imolador"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "Exorcista"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "Esquadrão Dominion"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "Esquadrão de Irmãs de Batalha"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "Esquadrão de Irmãs de Batalha"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "Máquina Penitente de Vanguarda"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "Máquina Penitente de Vanguarda"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "Arcoflagelantes"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "Canonisa"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "Encarcerador"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "Encarcerador"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "Palatina"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "Palatina"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "Palatina"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "Legatinas"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>Melhora o equipamento da unidade</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Propulsor de Salto</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "Ira da Santa"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "Melhora a habilidade <b>Ira da Santa</b> para <b>Ira da Santa: Relâmpago</b>. Aumenta a área de efeito."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Serras Giratórias</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "Aumenta o ganho de Fé."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "Sistema de Comunicação do Esquadrão Dominion"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posto de Escuta I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posto de Escuta II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posto de Escuta III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "Aumenta o ganho de Fé e todo o dano causado por todas as unidades."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Condenador</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Aumenta a velocidade de movimento</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Pistola de Plasma: Sobrecarga</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "Desbloqueia Retributoras com Baloteador Pesado, Máquinas Penitentes de Vanguarda e mais pesquisas."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "Desbloqueia Imoladores, Encarceradores e mais pesquisas."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "Desbloqueia Legatinas, Máquinas Penitentes e mais pesquisas."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Serras Giratórias"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Eficaz contra armadura</indent>\n• <indent=3%>Causa dano em área</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Sobrecarga de Plasma"
+  ]
+ }
+}

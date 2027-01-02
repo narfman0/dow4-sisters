@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "Сестры Битвы",
+  "Canoness": "Канонисса",
+  "Commander of the order.": "Командир ордена.",
+  "Confessor": "Исповедник",
+  "Preacher who drives the faithful on.": "Проповедник, ведущий верующих вперед.",
+  "Living Saint": "Живая святая",
+  "Miracle of the battlefield.": "Чудо на поле боя.",
+  "Palatine": "Палатина",
+  "Veteran field commander.": "Бывалый полевой командир.",
+  "Archangel": "Архангел",
+  "An angel of the Emperor, come down to fight beside the faithful.": "Ангел Императора, сошедший сражаться рядом с верующими.",
+  "Faith": "Вера",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "Мученичество и преданность: она растет с каждой павшей сестрой и с каждым удержанным святилищем.",
+  "Rhino": "«Носорог»",
+  "Transport": "Транспорт",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Перевозит два отделения.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
+  "Storm Bolter": "Штормовой болтер",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
+  "Flamer Infantry": "Огнемётная пехота",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "Frag Grenades": "Осколочные гранаты",
+  "Marked for Judgement": "Отмечен для суда",
+  "Redeployment Time": "Время повторного развертывания",
+  "Commander": "Командир",
+  "Steadfast Faith": "Стойкая вера",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Final Penance": "Последнее покаяние",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "На время увеличивает наносимый урон и скорость передвижения. При этом увеличивает получаемый урон.",
+  "Sacred Guardians": "Священные хранители",
+  "Sisters nearby take less damage. Several squads with it count once.": "Сестры поблизости получают меньше урона. Эффект нескольких таких отделений не складывается.",
+  "Suppressing Fire": "Огонь на подавление",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Purging Heat": "Очищающий жар",
+  "Deals more damage and pierces armour better for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Angel's Fury": "Ярость ангела",
+  "Moves much faster and deals more damage for a duration.": "На время значительно увеличивает скорость передвижения и увеличивает наносимый урон.",
+  "Hunt the Heretic": "Охота на еретика",
+  "Deals more damage to retreating enemies.": "Увеличивает урон, наносимый отступающим врагам.",
+  "Penitent Rush": "Порыв кающихся",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Smoke Launchers": "Дымовые гранатометы",
+  "Missile Salvo": "Ракетный залп",
+  "Increases attack speed for a duration.": "На время увеличивает скорость атаки.",
+  "Angelic Presence": "Ангельское присутствие",
+  "Sisters nearby deal more damage and take less damage.": "Сестры поблизости наносят больше урона и получают меньше урона.",
+  "Whirling Saws": "Вихрь пил",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "Поражает всех вокруг указанного врага, нанося урон по области и сбивая врагов с ног.",
+  "Agony Unleashed": "Высвобожденная агония",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "На время значительно увеличивает скорость атаки. При этом увеличивает получаемый урон.",
+  "Captive's Scream": "Крик пленника",
+  "Enemies in range deal less damage for a duration.": "Враги в области действия на время наносят меньше урона.",
+  "Storm of Retribution": "Буря возмездия",
+  "Units in range attack faster for a duration.": "Боевые единицы в области действия на время атакуют быстрее.",
+  "Miraculous Intervention": "Чудесное вмешательство",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Вместо гибели командир становится неуязвимой и восстанавливает здоровье до полного. При этом она не может действовать. Сначала отсоединяется от боевой единицы.",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Неудержим в ближнем бою.</indent>\n• <indent=3%>Усиливает сестер поблизости.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Мельта-взрыв</b></indent>",
+  "Rites of Mending": "Обряды исцеления",
+  "Simulacrum Imperialis": "Симулякр Империалис",
+  "Wrath of the Saint: Lightning": "Гнев святой: Молния",
+  "Strike target enemy with holy light, dealing damage.": "Поражает указанного врага священным светом, нанося урон.",
+  "Call holy light down on target location, dealing area damage.": "Обрушивает на указанное место священный свет, нанося урон по области.",
+  "Call a great burst of holy light down on target location, dealing area damage.": "Обрушивает на указанное место мощную вспышку священного света, нанося урон по области.",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "Командир замирает и создает щит, который на время отражает входящие стрелковые атаки по ней и прикрепленной боевой единице.",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Повелевает священным светом.</indent>\n• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Снайпер с высоким уроном.</indent>\n• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Усиливает стрелковые отделения.</indent>",
+  "Fire Support Infantry": "Пехота огневой поддержки",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Замедляет и ослабляет врагов.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
+  "Elite Melee Infantry": "Элитная пехота ближнего боя",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Может совершать рывок.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Может совершать рывок.</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Очень эффективен против всех целей.</indent>\n• <indent=3%>Ослабляет врагов.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Оберегает сестер поблизости.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Смертельно опасны для отступающих врагов.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Могут искупить вину и стать серафимами.</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Превращает боевую единицу в серафимов.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжковый ранец</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Очень эффективен против пехоты.</indent>\n• <indent=3%>Бьет гораздо сильнее.</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Очень эффективна против тяжелой брони.</indent>\n• <indent=3%>Бьет сильнее.</indent>",
+  "Legatine Muster": "Сбор легатин",
+  "Melta Blast": "Мельта-взрыв",
+  "War of Faith": "Война за веру",
+  "Searing Shot": "Опаляющий выстрел",
+  "Canoness's Retinue": "Свита канониссы",
+  "Plasma Overcharge": "Перегрузка плазмы",
+  "Rocket Pod": "Ракетный блок",
+  "Palatine's Guard": "Стража палатины",
+  "Guard: Unbroken": "Стража: Несломленная",
+  "Relic Inferno Pistol": "Реликтовый пистолет «Инферно»",
+  "Mistress: Chainsword and Plasma Pistol": "Госпожа: Цепной меч и плазменный пистолет",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "Старшая серафимов: Цепной меч и плазменный пистолет",
+  "Condemnor Boltgun": "Болтер осуждения",
+  "Condemning Shot: Honed": "Осуждающий выстрел: Отточенный",
+  "Plasma Pistol: Overcharge": "Плазменный пистолет: Перегрузка",
+  "Litany of Martyrdom": "Литания мученичества",
+  "Blessed Lance": "Благословенное копье",
+  "Saint's Protection: Zeal": "Защита святой: Рвение",
+  "Confessor's Flock": "Паства исповедника",
+  "Fear of Judgement": "Страх перед судом",
+  "Marksman Bolters": "Болтеры меткого стрелка",
+  "Relic Bolt Pistol": "Реликтовый болт-пистолет",
+  "Saint's Protection": "Защита святой",
+  "Emergency Withdrawal": "Экстренный отход",
+  "Hospitaller": "Госпитальерка",
+  "Blessed Mace": "Благословенная булава",
+  "Relic Plasma Pistol": "Реликтовый плазменный пистолет",
+  "Condemnor Bolt Pistol": "Болт-пистолет осуждения",
+  "Litany of Protection": "Литания защиты",
+  "Fiery Sermon": "Пламенная проповедь",
+  "Rosarius": "Розариус",
+  "Mistress: Barbed Whips": "Госпожа: Шипастые хлысты",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "Старшая серафимов: Цепной меч и пистолет «Инферно»",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "Старшая серафимов: Силовой меч и плазменный пистолет",
+  "Blessed Blade": "Благословенный клинок",
+  "Blessed Promethium": "Благословенный прометий",
+  "Holy Dread": "Священный ужас",
+  "Mistress: Searing Whips": "Госпожа: Опаляющие хлысты",
+  "Seraphim Superior: Power Sword and Hand Flamer": "Старшая серафимов: Силовой меч и ручной огнемёт",
+  "Rapid-fire Bolters": "Скорострельные болтеры",
+  "Litany of Zeal": "Литания рвения",
+  "Blessed Chainsword": "Благословенный цепной меч",
+  "Heavy Lascannon": "Тяжелая лазпушка",
+  "Blessed Plate": "Благословенные доспехи",
+  "Righteous Wrath": "Праведный гнев",
+  "Armour of Martyrs": "Броня мучеников",
+  "Litany of Castigation": "Литания кары",
+  "Condemning Shot": "Осуждающий выстрел",
+  "Melta Charge": "Мельта-заряд",
+  "Mistress: Power Maul and Bolt Pistol": "Госпожа: Силовая булава и болт-пистолет",
+  "Mistress: Power Sword and Bolt Pistol": "Госпожа: Силовой меч и болт-пистолет",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "Старшая серафимов: Силовая булава и болт-пистолет",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "Старшая серафимов: Силовой меч и болт-пистолет",
+  "Sister Superior: Chainsword and Inferno Pistol": "Старшая сестра: Цепной меч и пистолет «Инферно»",
+  "Heavy Inferno Cannon": "Тяжелая пушка «Инферно»",
+  "Blessed Vestments": "Благословенные облачения",
+  "Jump Pack": "Прыжковый ранец",
+  "Blessed Angel Sword": "Благословенный меч ангела",
+  "Sister Superior: Power Sword and Hand Flamer": "Старшая сестра: Силовой меч и ручной огнемёт",
+  "Flamers": "Огнемёты",
+  "Melta Cannons": "Мельта-пушки",
+  "Spirit of the Martyr": "Дух мученицы",
+  "Reinforcement Beacon": "Маяк подкреплений",
+  "Heavy Flamers": "Тяжелые огнемёты",
+  "Reinforced Emplacements I": "Усиленные огневые точки I",
+  "Reinforced Emplacements II": "Усиленные огневые точки II",
+  "Fortified Listening Posts I": "Укрепленные посты прослушивания I",
+  "Fortified Listening Posts II": "Укрепленные посты прослушивания II",
+  "Fortified Listening Posts III": "Укрепленные посты прослушивания III",
+  "Heavy Plasma Cannon": "Тяжелая плазменная пушка",
+  "Ardent Blade": "Пылкий клинок",
+  "Heavy Bolter Retributors Reinforcements": "Подкрепление: воздаятельницы",
+  "Descent of the Legatines": "Сошествие легатин",
+  "Redeemed as Seraphim": "Искупление в рядах серафимов",
+  "Grenade Launcher": "Гранатомет",
+  "Multi-meltas": "Мультимельты",
+  "Wrath of the Saint: Stun": "Гнев святой: Оглушение",
+  "Listening Post Defences": "Оборона поста прослушивания",
+  "Listening Post Heavy Defences": "Тяжелая оборона поста прослушивания",
+  "Fortified Chapels": "Укрепленные часовни",
+  "Sororitas Power Armour I": "Силовая броня Сороритас I",
+  "Sororitas Power Armour II": "Силовая броня Сороритас II",
+  "Sororitas Power Armour III": "Силовая броня Сороритас III",
+  "Arco-flagellant Stimulants": "Стимуляторы арко-флагеллантов",
+  "Holy Edict": "Священный эдикт",
+  "Rallying Cry": "Воодушевляющий клич",
+  "Sanctified Wargear": "Освященное снаряжение",
+  "Sanctified Wargear II": "Освященное снаряжение II",
+  "Sanctified Wargear III": "Освященное снаряжение III",
+  "Reliquary Blessings": "Благословения реликвария",
+  "Convent Muster": "Сбор монастыря",
+  "Blessed Ceramite": "Благословенный керамит",
+  "Fire of Faith": "Пламя веры",
+  "Divine Wrath": "Божественный гнев",
+  "Aura of Faith": "Аура веры",
+  "Vigilance": "Бдительность",
+  "Arco-flagellants Reinforcements": "Подкрепление: арко-флагелланты",
+  "Burning Angel Sword": "Пылающий меч ангела",
+  "Convent Expansion": "Расширение монастыря",
+  "Mechanised Bay Expansion": "Расширение механизированного ангара",
+  "Reliquary Expansion": "Расширение реликвария",
+  "Shrine Capacity": "Вместимость святилища",
+  "Lightning Strike": "Удар «Молнии»",
+  "Divine Guidance": "Божественное наставление",
+  "Zealous Charge": "Рьяный натиск",
+  "Blessed Heavy Bolters": "Благословенные тяжелые болтеры",
+  "Exorcist": "«Экзорцист»",
+  "Shield of Faith": "Щит веры",
+  "Veteran Sisters": "Сестры-ветераны",
+  "Penitent Fervour": "Рвение кающихся",
+  "Immolator": "«Иммолятор»",
+  "Wrath of the Saint": "Гнев святой",
+  "Blessed Hull Plating I": "Благословенная обшивка корпуса I",
+  "Blessed Hull Plating II": "Благословенная обшивка корпуса II",
+  "Acts of Faith": "Деяния веры",
+  "Righteous Advance": "Праведное наступление",
+  "Icons of Protection": "Иконы защиты",
+  "Reinforced Engines I": "Усиленные машины I",
+  "Reinforced Engines II": "Усиленные машины II",
+  "Dominion's Resolve": "Решимость доминионок",
+  "Penitent Engine": "Машина покаяния",
+  "Generator Output I": "Мощность генератора I",
+  "Generator Output II": "Мощность генератора II",
+  "Generator Output III": "Мощность генератора III",
+  "Reserve Capacity": "Вместимость резерва",
+  "Sisters Repentia": "Сестры Репентии",
+  "Seraphim Squad": "Отделение серафимов",
+  "Sanctuary": "Убежище",
+  "Plasma Generator": "Плазменный генератор",
+  "Hymn of Battle": "Боевой гимн",
+  "Sister Hospitaller": "Сестра-госпитальерка",
+  "Zealous Advance": "Рьяное наступление",
+  "Zealous Advance II": "Рьяное наступление II",
+  "Power Tithe I": "Энергетическая десятина I",
+  "Power Tithe II": "Энергетическая десятина II",
+  "Power Tithe III": "Энергетическая десятина III",
+  "Swift Reserves": "Быстрые резервы",
+  "Incarcerator": "«Инкарцератор»",
+  "Listening Post": "Пост прослушивания",
+  "Battle Sister Squad": "Отделение сестер битвы",
+  "Shrine of the Saint": "Святилище Святой",
+  "Celestian Squad": "Отделение целестинок",
+  "Heavy Bolter Retributors": "Воздаятельницы с тяжелыми болтерами",
+  "Legatines": "Легатины",
+  "Sororitas Convent": "Монастырь Сороритас",
+  "Mechanised Bay": "Механизированный ангар",
+  "Holy Reliquary": "Священный реликварий",
+  "Inferno Turret": "Турель «Инферно»",
+  "Heavy Flamer Emplacement": "Огневая точка с тяжелым огнемётом",
+  "Crusader's Charge": "Натиск крестоносца",
+  "Dominion Squad": "Отделение доминионок",
+  "Flamer Sisters": "Сестры с огнемётами",
+  "Arco-flagellants": "Арко-флагелланты",
+  "Vanguard Penitent Engine": "Авангардная машина покаяния",
+  "Power Node": "Энергетический узел",
+  "Sisters Superior": "Старшие сестры",
+  "Melta Retributors": "Воздаятельницы с мельтами",
+  "Ecclesiarchal Chapel": "Часовня Экклезиархии",
+  "Sacred Rose": "Священная Роза",
+  "Ardent Flame": "Пылкое Пламя",
+  "Argent Shroud": "Серебряный Саван",
+  "Bloody Rose": "Кровавая Роза",
+  "Ebon Chalice": "Эбеновая Чаша",
+  "Fervent Heart": "Пламенное Сердце",
+  "Our Martyred Lady": "Наша Мученица",
+  "Valorous Heart": "Доблестное Сердце",
+  "Battle Sister": "Сестра битвы",
+  "Flamer Sister": "Сестра с огнемётом",
+  "Retributor": "Воздаятельница",
+  "Melta Retributor": "Воздаятельница с мельтой",
+  "Multimelta Retributor": "Воздаятельница с мультимельтой",
+  "Superior Chainsword": "Старшая сестра с цепным мечом",
+  "Superior": "Старшая сестра",
+  "Dominion": "Доминионка",
+  "Celestian": "Целестинка",
+  "Repentia": "Репентия",
+  "Mistress": "Госпожа",
+  "Seraphim": "Серафим",
+  "Seraphim Superior Chainsword": "Старшая серафимов с цепным мечом",
+  "Seraphim Superior": "Старшая серафимов",
+  "Legatine": "Легатина",
+  "Arcoflagellant": "Арко-флагеллант",
+  "Canoness Plasma": "Канонисса с плазменным пистолетом",
+  "Palatine Chainsword": "Палатина с цепным мечом",
+  "Arch Angel": "Архангел",
+  "Headquarters": "Штаб",
+  "Convent": "Монастырь",
+  "Reliquary": "Реликварий",
+  "Shrine": "Святилище",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Generator": "Генератор",
+  "Turret Small": "Малая турель",
+  "Turret Large": "Большая турель"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "Часовня Экклезиархии"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренную пушку «Инферно».</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет тяжелую пушку «Инферно».</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "Монастырь Сороритас"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "Монастырь Сороритас"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "Механизированный ангар"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "Механизированный ангар"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "Священный реликварий"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "Священный реликварий"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "Святилище Святой"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "Убежище"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "Огневая точка с тяжелым огнемётом"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "Огневая точка с тяжелым огнемётом"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "Турель «Инферно»"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "Турель «Инферно»"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "Требуется улучшенное строение: Священный реликварий"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "Постройте монастырь Сороритас"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "Постройте механизированный ангар"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "Постройте священный реликварий"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "Здесь можно производить элиту ордена"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "Постройте святилище Святой"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "Постройте убежище"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "Доступно исследование: Монастырь Сороритас"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "Доступно исследование: Монастырь Сороритас"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "Доступно исследование: Механизированный ангар"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "Доступно исследование: Механизированный ангар"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "Доступно исследование: Священный реликварий"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "Доступно исследование: Священный реликварий"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "Доступно исследование: Убежище"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "Доступно улучшение: Монастырь Сороритас"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "Доступно улучшение: Механизированный ангар"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "Доступно улучшение: Священный реликварий"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "Увеличивает урон, наносимый боевыми единицами из священных реликвариев."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "Увеличивает урон, наносимый арко-флагеллантами в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "Значительно сокращает время производства легатин, в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "Увеличивает количество опыта, получаемого боевыми единицами из священных реликвариев."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "Герои ордена"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "Сокращает время производства боевых единиц из монастыря Сороритас."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "Увеличивает максимальную вместимость святилищ Святой."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "Сокращает время развертывания боевых единиц из резерва и святилища Святой.\n\nОтменяет дополнительное время развертывания строений за пределами области действия часовни Экклезиархии."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Отделение доминионок</indent>\n• <indent=3%>Отделение сестер битвы</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Машина покаяния</indent>\n• <indent=3%>«Иммолятор» и «Экзорцист»</indent>\n• <indent=3%>«Инкарцератор»</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Отделение доминионок</indent>\n• <indent=3%>Воздаятельницы с тяжелыми болтерами</indent>\n• <indent=3%>Авангардная машина покаяния</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Увеличивает максимальное здоровье постов прослушивания и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "Все боевые единицы из монастыря Сороритас и священных реликвариев начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Машина покаяния</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "Все боевые единицы из механизированных ангаров начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Авангардная машина покаяния</indent>\n• <indent=3%>Машина покаяния</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "Прыжковый ранец"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "Гнев святой"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "Увеличивает поступление веры."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "Комплекс связи отделения доминионок"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц Сестер Битвы."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "Увеличивает поступление веры и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Плазменный пистолет: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Плазменный пистолет: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "Осуждающий выстрел"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "Истребитель «Молния» бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "Разворачивает в указанном месте легатин."
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами Сестер Битвы."
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "Ветеранство Сестер Битвы"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "Сестры Репентии"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "Сестры Репентии"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "Отделение целестинок"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "Исповедник"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "Живая святая"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "Машина покаяния"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "Машина покаяния"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "Воздаятельницы с тяжелыми болтерами"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "Воздаятельницы с тяжелыми болтерами"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "Воздаятельницы с мельтами"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "«Иммолятор»"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "«Экзорцист»"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "Отделение доминионок"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "Отделение сестер битвы"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "Отделение сестер битвы"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "Авангардная машина покаяния"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "Авангардная машина покаяния"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "Арко-флагелланты"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "Канонисса"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "«Инкарцератор»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "«Инкарцератор»"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "Палатина"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "Палатина"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "Палатина"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "Легатины"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>Улучшает экипировку боевой единицы.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Прыжковый ранец</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "Гнев святой"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "Улучшает способность <b>«Гнев святой»</b> до <b>«Гнев святой: Молния»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Вихрь пил</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "Увеличивает поступление веры."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "Комплекс связи отделения доминионок"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "Увеличивает поступление веры и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Осуждающий выстрел</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменный пистолет: Перегрузка</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "Открывает воздаятельниц с тяжелыми болтерами, авангардные машины покаяния и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "Открывает «Иммоляторы», «Инкарцераторы» и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "Открывает легатин, машины покаяния и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Вихрь пил"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ]
+ }
+}

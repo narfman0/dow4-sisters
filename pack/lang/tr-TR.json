@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "Savaş Rahibeleri",
+  "Canoness": "Başrahibe",
+  "Commander of the order.": "Tarikatın komutanı.",
+  "Confessor": "Günah Çıkarıcı",
+  "Preacher who drives the faithful on.": "Müminleri coşturan vaiz.",
+  "Living Saint": "Yaşayan Azize",
+  "Miracle of the battlefield.": "Savaş alanının mucizesi.",
+  "Palatine": "Palatin",
+  "Veteran field commander.": "Kıdemli saha komutanı.",
+  "Archangel": "Başmelek",
+  "An angel of the Emperor, come down to fight beside the faithful.": "İmparator'un, müminlerin yanında savaşmaya inen bir meleği.",
+  "Faith": "İnanç",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "Şehadet ve adanmışlık: Düşen her Rahibeyle ve elinde tuttuğun her mabetle büyür.",
+  "Rhino": "Gergedan",
+  "Transport": "Nakliye Aracı",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
+  "Storm Bolter": "Yel Bulonatarı",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
+  "Flamer Infantry": "Alevsaçanlı Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "Frag Grenades": "Parça Tesirli El Bombaları",
+  "Marked for Judgement": "Hüküm Damgası",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Commander": "Komutan",
+  "Steadfast Faith": "Sarsılmaz İnanç",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Final Penance": "Son Kefaret",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "Bir süreliğine daha fazla hasar verir ve daha hızlı hareket eder. Bu sırada daha fazla hasar alır.",
+  "Sacred Guardians": "Kutsal Muhafızlar",
+  "Sisters nearby take less damage. Several squads with it count once.": "Yakındaki Rahibeler daha az hasar alır. Bu kabiliyete sahip birden fazla manga bir kez sayılır.",
+  "Suppressing Fire": "Baskı Ateşi",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Purging Heat": "Arındıran Hararet",
+  "Deals more damage and pierces armour better for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler.",
+  "Angel's Fury": "Meleğin Öfkesi",
+  "Moves much faster and deals more damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha fazla hasar verir.",
+  "Hunt the Heretic": "Sapkını Avla",
+  "Deals more damage to retreating enemies.": "Geri çekilen düşmanlara daha fazla hasar verir.",
+  "Penitent Rush": "Tövbekâr Hücumu",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Smoke Launchers": "Sis Bombası Atarlar",
+  "Missile Salvo": "Füze Salvosu",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Angelic Presence": "Meleksi Varlık",
+  "Sisters nearby deal more damage and take less damage.": "Yakındaki Rahibeler daha fazla hasar verir ve daha az hasar alır.",
+  "Whirling Saws": "Dönen Testereler",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "Hedef düşmanın çevresine vurur, alan hasarı verir ve düşmanları yere serer.",
+  "Agony Unleashed": "Serbest Kalan Istırap",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Bir süreliğine saldırı hızını büyük ölçüde artırır. Bu sırada daha fazla hasar alır.",
+  "Captive's Scream": "Tutsağın Çığlığı",
+  "Enemies in range deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha az hasar verir.",
+  "Storm of Retribution": "Ceza Fırtınası",
+  "Units in range attack faster for a duration.": "Menzildeki birimler bir süreliğine daha hızlı saldırır.",
+  "Miraculous Intervention": "Mucizevi Müdahale",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "Komutan düşmek yerine hasar almaz hâle gelir ve tamamen iyileşene kadar can yeniler. Bu sırada eylem yapamaz. Önce birimden ayrılır.",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki Rahibeleri güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Melta Patlaması</b></indent>",
+  "Rites of Mending": "Onarım Ritüelleri",
+  "Simulacrum Imperialis": "Simulacrum Imperialis",
+  "Wrath of the Saint: Lightning": "Azizenin Gazabı: Yıldırım",
+  "Strike target enemy with holy light, dealing damage.": "Hedef düşmanı kutsal ışıkla vurur ve hasar verir.",
+  "Call holy light down on target location, dealing area damage.": "Hedef konuma alan hasarı veren kutsal bir ışık indirir.",
+  "Call a great burst of holy light down on target location, dealing area damage.": "Hedef konuma alan hasarı veren büyük bir kutsal ışık patlaması indirir.",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "Komutan hareketsizleşir ve bir süreliğine kendisine ve bağlı birime gelen menzilli saldırıları yadsıyan bir kalkan yaratır.",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Kutsal ışığı kullanır</indent>\n• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>Yüksek hasar veren bir nişancıdır</indent>\n• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Menzilli mangaları güçlendirir</indent>",
+  "Fire Support Infantry": "Ateş Destek Piyadesi",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Düşmanları yavaşlatır ve zayıflatır</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
+  "Elite Melee Infantry": "Seçkin Yakın Dövüş Piyadesi",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Tüm hedeflere karşı son derece etkilidir</indent>\n• <indent=3%>Düşmanları zayıflatır</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki Rahibeleri korur</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Geri çekilen düşmanlar için ölümcüldür</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Arınıp Serafim'e dönüşebilir</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>Birimi Serafim'e dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Zıplama Çantası</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Piyadelere karşı son derece etkilidir</indent>\n• <indent=3%>Çok daha sert vurur</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı son derecede etkilidir</indent>\n• <indent=3%>Daha sert vurur</indent>",
+  "Legatine Muster": "Legatin İçtiması",
+  "Melta Blast": "Melta Patlaması",
+  "War of Faith": "İnanç Savaşı",
+  "Searing Shot": "Kavuran Atış",
+  "Canoness's Retinue": "Başrahibenin Maiyeti",
+  "Plasma Overcharge": "Plazma Aşırı Yüklemesi",
+  "Rocket Pod": "Roket Kapsülü",
+  "Palatine's Guard": "Palatinin Muhafızları",
+  "Guard: Unbroken": "Muhafızlar: Yılmaz",
+  "Relic Inferno Pistol": "Yadigâr İnferno Tabancası",
+  "Mistress: Chainsword and Plasma Pistol": "Kefaret Hanımı: Testere Kılıç ve Plazma Tabancası",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "Üst Serafim: Testere Kılıç ve Plazma Tabancası",
+  "Condemnor Boltgun": "Mahkûm Eden Bulonatar",
+  "Condemning Shot: Honed": "Mahkûm Eden Atış: Bilenmiş",
+  "Plasma Pistol: Overcharge": "Plazma Tabancası: Aşırı Yükleme",
+  "Litany of Martyrdom": "Şehadet İlahisi",
+  "Blessed Lance": "Kutsanmış Mızrak",
+  "Saint's Protection: Zeal": "Azizenin Koruması: Gayret",
+  "Confessor's Flock": "Günah Çıkarıcının Cemaati",
+  "Fear of Judgement": "Hüküm Korkusu",
+  "Marksman Bolters": "Nişancı Bulonatarları",
+  "Relic Bolt Pistol": "Yadigâr Bulon Tabancası",
+  "Saint's Protection": "Azizenin Koruması",
+  "Emergency Withdrawal": "Acil Geri Çekilme",
+  "Hospitaller": "Şifacı",
+  "Blessed Mace": "Kutsanmış Gürz",
+  "Relic Plasma Pistol": "Yadigâr Plazma Tabancası",
+  "Condemnor Bolt Pistol": "Mahkûm Eden Bulon Tabancası",
+  "Litany of Protection": "Koruma İlahisi",
+  "Fiery Sermon": "Ateşli Vaaz",
+  "Rosarius": "Rosaryus",
+  "Mistress: Barbed Whips": "Kefaret Hanımı: Dikenli Kırbaçlar",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "Üst Serafim: Testere Kılıç ve İnferno Tabancası",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "Üst Serafim: Güç Kılıcı ve Plazma Tabancası",
+  "Blessed Blade": "Kutsanmış Kılıç",
+  "Blessed Promethium": "Kutsanmış Prometyum",
+  "Holy Dread": "Kutsal Dehşet",
+  "Mistress: Searing Whips": "Kefaret Hanımı: Kavuran Kırbaçlar",
+  "Seraphim Superior: Power Sword and Hand Flamer": "Üst Serafim: Güç Kılıcı ve El Alevsaçanı",
+  "Rapid-fire Bolters": "Seri Atışlı Bulonatarlar",
+  "Litany of Zeal": "Gayret İlahisi",
+  "Blessed Chainsword": "Kutsanmış Testere Kılıç",
+  "Heavy Lascannon": "Ağır Laztop",
+  "Blessed Plate": "Kutsanmış Levha Zırh",
+  "Righteous Wrath": "Haklı Gazap",
+  "Armour of Martyrs": "Şehitlerin Zırhı",
+  "Litany of Castigation": "Tekdir İlahisi",
+  "Condemning Shot": "Mahkûm Eden Atış",
+  "Melta Charge": "Melta Patlayıcısı",
+  "Mistress: Power Maul and Bolt Pistol": "Kefaret Hanımı: Güç Topuzu ve Bulon Tabancası",
+  "Mistress: Power Sword and Bolt Pistol": "Kefaret Hanımı: Güç Kılıcı ve Bulon Tabancası",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "Üst Serafim: Güç Topuzu ve Bulon Tabancası",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "Üst Serafim: Güç Kılıcı ve Bulon Tabancası",
+  "Sister Superior: Chainsword and Inferno Pistol": "Üst Rahibe: Testere Kılıç ve İnferno Tabancası",
+  "Heavy Inferno Cannon": "Ağır İnferno Topu",
+  "Blessed Vestments": "Kutsanmış Cübbeler",
+  "Jump Pack": "Zıplama Çantası",
+  "Blessed Angel Sword": "Kutsanmış Melek Kılıcı",
+  "Sister Superior: Power Sword and Hand Flamer": "Üst Rahibe: Güç Kılıcı ve El Alevsaçanı",
+  "Flamers": "Alevsaçanlar",
+  "Melta Cannons": "Melta Topları",
+  "Spirit of the Martyr": "Şehidin Ruhu",
+  "Reinforcement Beacon": "Takviye Feneri",
+  "Heavy Flamers": "Ağır Alevsaçanlar",
+  "Reinforced Emplacements I": "Güçlendirilmiş Mevziler I",
+  "Reinforced Emplacements II": "Güçlendirilmiş Mevziler II",
+  "Fortified Listening Posts I": "Tahkim Edilmiş Dinleme Karakolları I",
+  "Fortified Listening Posts II": "Tahkim Edilmiş Dinleme Karakolları II",
+  "Fortified Listening Posts III": "Tahkim Edilmiş Dinleme Karakolları III",
+  "Heavy Plasma Cannon": "Ağır Plazma Topu",
+  "Ardent Blade": "Harlı Kılıç",
+  "Heavy Bolter Retributors Reinforcements": "Ağır Bulonatarlı Cezalandırıcı Takviyeleri",
+  "Descent of the Legatines": "Legatinlerin İnişi",
+  "Redeemed as Seraphim": "Serafim'e Yükseliş",
+  "Grenade Launcher": "Bomba Atar",
+  "Multi-meltas": "Çoklu Meltalar",
+  "Wrath of the Saint: Stun": "Azizenin Gazabı: Sersemletme",
+  "Listening Post Defences": "Dinleme Karakolu Savunmaları",
+  "Listening Post Heavy Defences": "Dinleme Karakolu Ağır Savunmaları",
+  "Fortified Chapels": "Tahkim Edilmiş Mabetler",
+  "Sororitas Power Armour I": "Sororitas Güç Zırhı I",
+  "Sororitas Power Armour II": "Sororitas Güç Zırhı II",
+  "Sororitas Power Armour III": "Sororitas Güç Zırhı III",
+  "Arco-flagellant Stimulants": "Elektro Kırbaçlı Uyarıcıları",
+  "Holy Edict": "Kutsal Ferman",
+  "Rallying Cry": "Toparlanma Narası",
+  "Sanctified Wargear": "Kutsanmış Savaş Giysisi",
+  "Sanctified Wargear II": "Kutsanmış Savaş Giysisi II",
+  "Sanctified Wargear III": "Kutsanmış Savaş Giysisi III",
+  "Reliquary Blessings": "Emanethane Kutsamaları",
+  "Convent Muster": "Manastır İçtiması",
+  "Blessed Ceramite": "Kutsanmış Seramit",
+  "Fire of Faith": "İnanç Ateşi",
+  "Divine Wrath": "İlahi Gazap",
+  "Aura of Faith": "İnanç Aurası",
+  "Vigilance": "Teyakkuz",
+  "Arco-flagellants Reinforcements": "Elektro Kırbaçlı Takviyeleri",
+  "Burning Angel Sword": "Yanan Melek Kılıcı",
+  "Convent Expansion": "Manastır Genişletmesi",
+  "Mechanised Bay Expansion": "Mekanize Hangar Genişletmesi",
+  "Reliquary Expansion": "Emanethane Genişletmesi",
+  "Shrine Capacity": "Mabet Kapasitesi",
+  "Lightning Strike": "Yıldırım Saldırısı",
+  "Divine Guidance": "İlahi Rehberlik",
+  "Zealous Charge": "Gayretli Hücum",
+  "Blessed Heavy Bolters": "Kutsanmış Ağır Bulonatarlar",
+  "Exorcist": "Egzorsist",
+  "Shield of Faith": "İnanç Kalkanı",
+  "Veteran Sisters": "Kıdemli Rahibeler",
+  "Penitent Fervour": "Tövbekâr Coşkusu",
+  "Immolator": "İmmolatör",
+  "Wrath of the Saint": "Azizenin Gazabı",
+  "Blessed Hull Plating I": "Kutsanmış Gövde Kaplaması I",
+  "Blessed Hull Plating II": "Kutsanmış Gövde Kaplaması II",
+  "Acts of Faith": "İnanç Eylemleri",
+  "Righteous Advance": "Haklı İlerleyiş",
+  "Icons of Protection": "Koruma İkonları",
+  "Reinforced Engines I": "Güçlendirilmiş Motorlar I",
+  "Reinforced Engines II": "Güçlendirilmiş Motorlar II",
+  "Dominion's Resolve": "Dominyonun Kararlılığı",
+  "Penitent Engine": "Kefaret Makinesi",
+  "Generator Output I": "Jeneratör Verimi I",
+  "Generator Output II": "Jeneratör Verimi II",
+  "Generator Output III": "Jeneratör Verimi III",
+  "Reserve Capacity": "İhtiyat Kuvvetleri Kapasitesi",
+  "Sisters Repentia": "Tövbekâr Rahibeler",
+  "Seraphim Squad": "Serafim Mangası",
+  "Sanctuary": "Kutsal Sığınak",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Hymn of Battle": "Savaş Marşı",
+  "Sister Hospitaller": "Şifacı Rahibe",
+  "Zealous Advance": "Gayretli İlerleyiş",
+  "Zealous Advance II": "Gayretli İlerleyiş II",
+  "Power Tithe I": "Güç Haracı I",
+  "Power Tithe II": "Güç Haracı II",
+  "Power Tithe III": "Güç Haracı III",
+  "Swift Reserves": "Süratli İhtiyat Kuvvetleri",
+  "Incarcerator": "Hapsedici",
+  "Listening Post": "Dinleme Karakolu",
+  "Battle Sister Squad": "Savaş Rahibesi Mangası",
+  "Shrine of the Saint": "Azize Mabedi",
+  "Celestian Squad": "Semavi Mangası",
+  "Heavy Bolter Retributors": "Ağır Bulonatarlı Cezalandırıcılar",
+  "Legatines": "Legatinler",
+  "Sororitas Convent": "Sororitas Manastırı",
+  "Mechanised Bay": "Mekanize Hangar",
+  "Holy Reliquary": "Kutsal Emanethane",
+  "Inferno Turret": "İnferno Tareti",
+  "Heavy Flamer Emplacement": "Ağır Alevsaçan Mevzisi",
+  "Crusader's Charge": "Haçlı Hücumu",
+  "Dominion Squad": "Dominyon Mangası",
+  "Flamer Sisters": "Alevsaçanlı Rahibeler",
+  "Arco-flagellants": "Elektro Kırbaçlılar",
+  "Vanguard Penitent Engine": "Öncü Kefaret Makinesi",
+  "Power Node": "Güç Nodu",
+  "Sisters Superior": "Üst Rahibeler",
+  "Melta Retributors": "Meltalı Cezalandırıcılar",
+  "Ecclesiarchal Chapel": "Ekleziyarşi Mabedi",
+  "Sacred Rose": "Kutsal Gül",
+  "Ardent Flame": "Harlı Alev",
+  "Argent Shroud": "Gümüş Kefen",
+  "Bloody Rose": "Kanlı Gül",
+  "Ebon Chalice": "Abanoz Kadeh",
+  "Fervent Heart": "Ateşli Yürek",
+  "Our Martyred Lady": "Şehit Hanımımız",
+  "Valorous Heart": "Yiğit Yürek",
+  "Battle Sister": "Savaş Rahibesi",
+  "Flamer Sister": "Alevsaçanlı Rahibe",
+  "Retributor": "Cezalandırıcı",
+  "Melta Retributor": "Meltalı Cezalandırıcı",
+  "Multimelta Retributor": "Çoklu Meltalı Cezalandırıcı",
+  "Superior Chainsword": "Testere Kılıçlı Üst Rahibe",
+  "Superior": "Üst Rahibe",
+  "Dominion": "Dominyon",
+  "Celestian": "Semavi",
+  "Repentia": "Tövbekâr",
+  "Mistress": "Kefaret Hanımı",
+  "Seraphim": "Serafim",
+  "Seraphim Superior Chainsword": "Testere Kılıçlı Üst Serafim",
+  "Seraphim Superior": "Üst Serafim",
+  "Legatine": "Legatin",
+  "Arcoflagellant": "Elektro Kırbaçlı",
+  "Canoness Plasma": "Plazmalı Başrahibe",
+  "Palatine Chainsword": "Testere Kılıçlı Palatin",
+  "Arch Angel": "Başmelek",
+  "Headquarters": "Karargâh",
+  "Convent": "Manastır",
+  "Reliquary": "Emanethane",
+  "Shrine": "Mabet",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Generator": "Jeneratör",
+  "Turret Small": "Küçük Taret",
+  "Turret Large": "Büyük Taret"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "Ekleziyarşi Mabedi"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz İnferno Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Ağır İnferno Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "Sororitas Manastırı"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "Sororitas Manastırı"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "Mekanize Hangar"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "Mekanize Hangar"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "Kutsal Emanethane"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "Kutsal Emanethane"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "Azize Mabedi"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "Kutsal Sığınak"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "Ağır Alevsaçan Mevzisi"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "Ağır Alevsaçan Mevzisi"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "İnferno Tareti"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "İnferno Tareti"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "Geliştirilmiş yapı gerektirir: Kutsal Emanethane"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "Sororitas Manastırı İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "Mekanize Hangar İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "Kutsal Emanethane İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "Tarikat seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "Azize Mabedi İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "Kutsal Sığınak İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "Araştırma Mevcut: Sororitas Manastırı"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "Araştırma Mevcut: Sororitas Manastırı"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "Araştırma Mevcut: Mekanize Hangar"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "Araştırma Mevcut: Mekanize Hangar"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "Araştırma Mevcut: Kutsal Emanethane"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "Araştırma Mevcut: Kutsal Emanethane"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "Araştırma Mevcut: Kutsal Sığınak"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "Geliştirme Mevcut: Sororitas Manastırı"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "Geliştirme Mevcut: Mekanize Hangar"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "Geliştirme Mevcut: Kutsal Emanethane"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "Kutsal Emanethanelerde üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "Elektro Kırbaçlıların verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "Legatinlerin üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "Kutsal Emanethanelerde üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "Tarikat Kahramanları"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "Sororitas Manastırında üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "Azize Mabetlerinin maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "İhtiyat Kuvvetleri'nden ve Azize Mabedinden gelen birimlerin konuşlandırma süresini kısaltır.\n\nEkleziyarşi Mabedi menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Dominyon Mangası</indent>\n• <indent=3%>Savaş Rahibesi Mangası</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Kefaret Makinesi</indent>\n• <indent=3%>İmmolatör ve Egzorsist</indent>\n• <indent=3%>Hapsedici</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Dominyon Mangası</indent>\n• <indent=3%>Ağır Bulonatarlı Cezalandırıcılar</indent>\n• <indent=3%>Öncü Kefaret Makinesi</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Dinleme Karakollarının ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "Sororitas Manastırında ve Kutsal Emanethanelerde üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Kefaret Makinesi</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "Mekanize Hangarlarda üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Öncü Kefaret Makinesi</indent>\n• <indent=3%>Kefaret Makinesi</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "Zıplama Çantası"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "Azizenin Gazabı"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "İnanç kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "Dominyon Mangası İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "Tüm Savaş Rahibesi birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "İnanç kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Plazma Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Plazma Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "Mahkûm Eden Atış"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "Bir Yıldırım avcı uçağı, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "Hedef konuma Legatinler konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nSavaş Rahibesi birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "Savaş Rahibesi Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "Tövbekâr Rahibeler"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "Tövbekâr Rahibeler"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "Semavi Mangası"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "Günah Çıkarıcı"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "Yaşayan Azize"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "Kefaret Makinesi"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "Kefaret Makinesi"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "Ağır Bulonatarlı Cezalandırıcılar"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "Ağır Bulonatarlı Cezalandırıcılar"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "Meltalı Cezalandırıcılar"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "İmmolatör"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "Egzorsist"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "Dominyon Mangası"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "Savaş Rahibesi Mangası"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "Savaş Rahibesi Mangası"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "Öncü Kefaret Makinesi"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "Öncü Kefaret Makinesi"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "Elektro Kırbaçlılar"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "Başrahibe"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "Hapsedici"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "Hapsedici"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "Palatin"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "Palatin"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "Palatin"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "Legatinler"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>Birimin ekipmanını geliştirir</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Zıplama Çantası</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "Azizenin Gazabı"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "<b>Azizenin Gazabı</b> kabiliyetini <b>Azizenin Gazabı: Yıldırım</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Dönen Testereler</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "İnanç kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "Dominyon Mangası İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "İnanç kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Mahkûm Eden Atış</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "Ağır Bulonatarlı Cezalandırıcıları, Öncü Kefaret Makinelerini ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "İmmolatörleri, Hapsedicileri ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "Legatinleri, Kefaret Makinelerini ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "Dönen Testereler"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ]
+ }
+}

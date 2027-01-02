@@ -1,0 +1,778 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Sisters of Battle": "시스터 오브 배틀",
+  "Canoness": "카노네스",
+  "Commander of the order.": "수녀회의 지휘관.",
+  "Confessor": "컨페서",
+  "Preacher who drives the faithful on.": "신도들을 몰아붙이는 설교자.",
+  "Living Saint": "살아있는 성녀",
+  "Miracle of the battlefield.": "전장에 내린 기적.",
+  "Palatine": "팔라틴",
+  "Veteran field commander.": "노련한 야전 지휘관.",
+  "Archangel": "대천사",
+  "An angel of the Emperor, come down to fight beside the faithful.": "신도들 곁에서 싸우기 위해 내려온 황제의 천사.",
+  "Faith": "신앙",
+  "Martyrdom and devotion: it grows with every Sister who falls and every shrine you hold.": "순교와 헌신. 쓰러지는 시스터와 지켜 낸 성소마다 자라난다.",
+  "Rhino": "라이노",
+  "Transport": "수송 차량",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>두 개 분대 수송</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>가벼운 무장</indent>",
+  "Storm Bolter": "스톰 볼터",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>장갑을 상대로 비효율적임</indent>",
+  "Flamer Infantry": "플레이머 보병",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>분대 전체를 불태움</indent>\n• <indent=3%>보병을 상대로 좋음</indent>",
+  "Frag Grenades": "파편 수류탄",
+  "Marked for Judgement": "심판의 표식",
+  "Redeployment Time": "재배치 시간",
+  "Commander": "지휘관",
+  "Steadfast Faith": "흔들림 없는 신앙",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Final Penance": "마지막 참회",
+  "Deals more damage and moves faster for a duration. Takes more damage meanwhile.": "일정 시간 동안 주는 피해량과 이동 속도가 증가합니다. 그동안 받는 피해량이 증가합니다.",
+  "Sacred Guardians": "신성한 수호자",
+  "Sisters nearby take less damage. Several squads with it count once.": "주변의 시스터가 받는 피해량이 감소합니다. 같은 능력을 지닌 분대가 여럿이어도 한 번만 적용됩니다.",
+  "Suppressing Fire": "제압 사격",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Purging Heat": "정화의 열기",
+  "Deals more damage and pierces armour better for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Angel's Fury": "천사의 분노",
+  "Moves much faster and deals more damage for a duration.": "일정 시간 동안 이동 속도가 크게 증가하고 주는 피해량이 증가합니다.",
+  "Hunt the Heretic": "이단 사냥",
+  "Deals more damage to retreating enemies.": "후퇴하는 적에게 주는 피해량이 증가합니다.",
+  "Penitent Rush": "참회자의 쇄도",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Smoke Launchers": "연막 발사기",
+  "Missile Salvo": "미사일 일제사격",
+  "Increases attack speed for a duration.": "일정 시간 동안 공격 속도가 증가합니다.",
+  "Angelic Presence": "천사의 존재감",
+  "Sisters nearby deal more damage and take less damage.": "주변의 시스터가 주는 피해량이 증가하고 받는 피해량이 감소합니다.",
+  "Whirling Saws": "소용돌이치는 톱날",
+  "Strike all around target enemy, dealing area damage and knocking enemies down.": "적 대상 주위를 휘둘러 광역 피해를 주고 적을 넘어뜨립니다.",
+  "Agony Unleashed": "해방된 고뇌",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "일정 시간 동안 공격 속도가 크게 증가합니다. 그동안 받는 피해량이 증가합니다.",
+  "Captive's Scream": "갇힌 자의 비명",
+  "Enemies in range deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적이 주는 피해량이 감소합니다.",
+  "Storm of Retribution": "응징의 폭풍",
+  "Units in range attack faster for a duration.": "일정 시간 동안 범위 내에 있는 유닛의 공격 속도가 증가합니다.",
+  "Miraculous Intervention": "기적의 개입",
+  "Instead of falling, the Commander cannot be hurt and regains HP until she is whole. She cannot act meanwhile. Detaches unit first.": "지휘관이 쓰러지는 대신 피해를 받지 않는 상태가 되어 체력을 완전히 회복합니다. 그동안 행동할 수 없습니다. 먼저 유닛을 분리합니다.",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens Sisters nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변의 시스터를 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "Increases damage dealt by units in range for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Increases damage dealt by the Commander.": "지휘관이 주는 피해량이 증가합니다.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Melta Blast</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>멜타 폭발</b></indent>",
+  "Rites of Mending": "치유의 의식",
+  "Simulacrum Imperialis": "시뮬라크룸 임페리알리스",
+  "Wrath of the Saint: Lightning": "성녀의 분노: 번개",
+  "Strike target enemy with holy light, dealing damage.": "적 대상을 성스러운 빛으로 타격하여 피해를 줍니다.",
+  "Call holy light down on target location, dealing area damage.": "대상 지점에 성스러운 빛을 내려 광역 피해를 줍니다.",
+  "Call a great burst of holy light down on target location, dealing area damage.": "대상 지점에 거대한 성스러운 빛을 내려 광역 피해를 줍니다.",
+  "The Commander becomes immobile, creating a shield that negates incoming ranged attacks for her and attached unit for a duration.": "지휘관이 움직일 수 없게 되는 대신 보호막을 생성하여, 일정 시간 동안 자신과 합류한 유닛을 향한 원거리 공격을 무시합니다.",
+  "• <indent=3%>Wields holy light</indent>\n• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>성스러운 빛을 다룸</indent>\n• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Strengthens ranged squads</indent>": "• <indent=3%>높은 피해를 주는 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>원거리 분대를 강화함</indent>",
+  "Fire Support Infantry": "화력 지원 보병",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens enemies</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 만듦</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
+  "Elite Melee Infantry": "정예 근접 보병",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>돌격 가능</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>돌격 가능</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상을 상대로 매우 좋음</indent>\n• <indent=3%>적을 약화시킴</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Guards Sisters nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변의 시스터를 보호함</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>후퇴하는 적에게 치명적임</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be redeemed as Seraphim</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>속죄하여 세라핌이 될 수 있음</indent>",
+  "• <indent=3%>Turns the unit into Seraphim</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Jump Pack</b></indent>": "• <indent=3%>유닛을 세라핌으로 전환함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>점프 팩</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Strikes far harder</indent>": "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>보병을 상대로 매우 좋음</indent>\n• <indent=3%>타격이 훨씬 강해짐</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus heavy armour</indent>\n• <indent=3%>Strikes harder</indent>": "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 매우 좋음</indent>\n• <indent=3%>타격이 강해짐</indent>",
+  "Legatine Muster": "레거타인 소집",
+  "Melta Blast": "멜타 폭발",
+  "War of Faith": "신앙의 전쟁",
+  "Searing Shot": "작열 사격",
+  "Canoness's Retinue": "카노네스의 수행대",
+  "Plasma Overcharge": "플라스마 과충전",
+  "Rocket Pod": "로켓 포드",
+  "Palatine's Guard": "팔라틴의 근위대",
+  "Guard: Unbroken": "근위대: 꺾이지 않음",
+  "Relic Inferno Pistol": "성유물 인페르노 피스톨",
+  "Mistress: Chainsword and Plasma Pistol": "미스트리스: 체인소드/플라스마 피스톨",
+  "Seraphim Superior: Chainsword and Plasma Pistol": "세라핌 슈피리어: 체인소드/플라스마 피스톨",
+  "Condemnor Boltgun": "콘뎀너 볼트건",
+  "Condemning Shot: Honed": "단죄의 사격: 연마됨",
+  "Plasma Pistol: Overcharge": "플라스마 피스톨: 과충전",
+  "Litany of Martyrdom": "순교의 기도",
+  "Blessed Lance": "축복받은 랜스",
+  "Saint's Protection: Zeal": "성녀의 가호: 열성",
+  "Confessor's Flock": "컨페서의 신도 무리",
+  "Fear of Judgement": "심판의 두려움",
+  "Marksman Bolters": "저격수 볼터",
+  "Relic Bolt Pistol": "성유물 볼트 피스톨",
+  "Saint's Protection": "성녀의 가호",
+  "Emergency Withdrawal": "비상 철수",
+  "Hospitaller": "호스피탈러",
+  "Blessed Mace": "축복받은 메이스",
+  "Relic Plasma Pistol": "성유물 플라스마 피스톨",
+  "Condemnor Bolt Pistol": "콘뎀너 볼트 피스톨",
+  "Litany of Protection": "수호의 기도",
+  "Fiery Sermon": "불타는 설교",
+  "Rosarius": "로사리우스",
+  "Mistress: Barbed Whips": "미스트리스: 가시 채찍",
+  "Seraphim Superior: Chainsword and Inferno Pistol": "세라핌 슈피리어: 체인소드/인페르노 피스톨",
+  "Seraphim Superior: Power Sword and Plasma Pistol": "세라핌 슈피리어: 파워 소드/플라스마 피스톨",
+  "Blessed Blade": "축복받은 블레이드",
+  "Blessed Promethium": "축복받은 프로메슘",
+  "Holy Dread": "성스러운 공포",
+  "Mistress: Searing Whips": "미스트리스: 작열하는 채찍",
+  "Seraphim Superior: Power Sword and Hand Flamer": "세라핌 슈피리어: 파워 소드/핸드 플레이머",
+  "Rapid-fire Bolters": "속사 볼터",
+  "Litany of Zeal": "열성의 기도",
+  "Blessed Chainsword": "축복받은 체인소드",
+  "Heavy Lascannon": "헤비 라스캐논",
+  "Blessed Plate": "축복받은 갑옷",
+  "Righteous Wrath": "정의로운 분노",
+  "Armour of Martyrs": "순교자의 갑옷",
+  "Litany of Castigation": "징벌의 기도",
+  "Condemning Shot": "단죄의 사격",
+  "Melta Charge": "멜타 장약",
+  "Mistress: Power Maul and Bolt Pistol": "미스트리스: 파워 마울/볼트 피스톨",
+  "Mistress: Power Sword and Bolt Pistol": "미스트리스: 파워 소드/볼트 피스톨",
+  "Seraphim Superior: Power Maul and Bolt Pistol": "세라핌 슈피리어: 파워 마울/볼트 피스톨",
+  "Seraphim Superior: Power Sword and Bolt Pistol": "세라핌 슈피리어: 파워 소드/볼트 피스톨",
+  "Sister Superior: Chainsword and Inferno Pistol": "시스터 슈피리어: 체인소드/인페르노 피스톨",
+  "Heavy Inferno Cannon": "헤비 인페르노 캐논",
+  "Blessed Vestments": "축복받은 제의",
+  "Jump Pack": "점프 팩",
+  "Blessed Angel Sword": "축복받은 천사의 검",
+  "Sister Superior: Power Sword and Hand Flamer": "시스터 슈피리어: 파워 소드/핸드 플레이머",
+  "Flamers": "플레이머",
+  "Melta Cannons": "멜타 캐논",
+  "Spirit of the Martyr": "순교자의 영혼",
+  "Reinforcement Beacon": "증원 비컨",
+  "Heavy Flamers": "헤비 플레이머",
+  "Reinforced Emplacements I": "포대 보강 I",
+  "Reinforced Emplacements II": "포대 보강 II",
+  "Fortified Listening Posts I": "청음 초소 요새화 I",
+  "Fortified Listening Posts II": "청음 초소 요새화 II",
+  "Fortified Listening Posts III": "청음 초소 요새화 III",
+  "Heavy Plasma Cannon": "헤비 플라스마 캐논",
+  "Ardent Blade": "타오르는 블레이드",
+  "Heavy Bolter Retributors Reinforcements": "헤비 볼터 레트리뷰터 증원",
+  "Descent of the Legatines": "레거타인 강림",
+  "Redeemed as Seraphim": "세라핌으로 거듭남",
+  "Grenade Launcher": "유탄 발사기",
+  "Multi-meltas": "멀티 멜타",
+  "Wrath of the Saint: Stun": "성녀의 분노: 기절",
+  "Listening Post Defences": "청음 초소 방어 무장",
+  "Listening Post Heavy Defences": "청음 초소 중방어 무장",
+  "Fortified Chapels": "채플 요새화",
+  "Sororitas Power Armour I": "소로리타스 파워 아머 I",
+  "Sororitas Power Armour II": "소로리타스 파워 아머 II",
+  "Sororitas Power Armour III": "소로리타스 파워 아머 III",
+  "Arco-flagellant Stimulants": "아르코 플래절런트 흥분제",
+  "Holy Edict": "성스러운 칙령",
+  "Rallying Cry": "집결의 외침",
+  "Sanctified Wargear": "축성받은 워기어",
+  "Sanctified Wargear II": "축성받은 워기어 II",
+  "Sanctified Wargear III": "축성받은 워기어 III",
+  "Reliquary Blessings": "성유물의 축복",
+  "Convent Muster": "수녀원 소집",
+  "Blessed Ceramite": "축복받은 세라마이트",
+  "Fire of Faith": "신앙의 불길",
+  "Divine Wrath": "신성한 분노",
+  "Aura of Faith": "신앙의 오라",
+  "Vigilance": "경계",
+  "Arco-flagellants Reinforcements": "아르코 플래절런트 증원",
+  "Burning Angel Sword": "불타는 천사의 검",
+  "Convent Expansion": "수녀원 확장",
+  "Mechanised Bay Expansion": "기계화 격납고 확장",
+  "Reliquary Expansion": "성유물 보관소 확장",
+  "Shrine Capacity": "성소 수용량",
+  "Lightning Strike": "라이트닝 폭격",
+  "Divine Guidance": "신성한 인도",
+  "Zealous Charge": "열성적인 돌격",
+  "Blessed Heavy Bolters": "축복받은 헤비 볼터",
+  "Exorcist": "엑소시스트",
+  "Shield of Faith": "신앙의 방패",
+  "Veteran Sisters": "베테랑 시스터",
+  "Penitent Fervour": "참회의 열정",
+  "Immolator": "이몰레이터",
+  "Wrath of the Saint": "성녀의 분노",
+  "Blessed Hull Plating I": "축복받은 선체 장갑판 I",
+  "Blessed Hull Plating II": "축복받은 선체 장갑판 II",
+  "Acts of Faith": "신앙의 행위",
+  "Righteous Advance": "정의로운 진군",
+  "Icons of Protection": "수호의 성상",
+  "Reinforced Engines I": "엔진 보강 I",
+  "Reinforced Engines II": "엔진 보강 II",
+  "Dominion's Resolve": "도미니언의 결의",
+  "Penitent Engine": "페니턴트 엔진",
+  "Generator Output I": "발전기 출력 I",
+  "Generator Output II": "발전기 출력 II",
+  "Generator Output III": "발전기 출력 III",
+  "Reserve Capacity": "예비대 수용량",
+  "Sisters Repentia": "시스터 레펜티아",
+  "Seraphim Squad": "세라핌 분대",
+  "Sanctuary": "성역",
+  "Plasma Generator": "플라스마 발전기",
+  "Hymn of Battle": "전투의 성가",
+  "Sister Hospitaller": "시스터 호스피탈러",
+  "Zealous Advance": "열성적인 진군",
+  "Zealous Advance II": "열성적인 진군 II",
+  "Power Tithe I": "전력 공물 I",
+  "Power Tithe II": "전력 공물 II",
+  "Power Tithe III": "전력 공물 III",
+  "Swift Reserves": "신속한 예비대",
+  "Incarcerator": "인카서레이터",
+  "Listening Post": "청음 초소",
+  "Battle Sister Squad": "배틀 시스터 분대",
+  "Shrine of the Saint": "성녀의 성소",
+  "Celestian Squad": "셀레스티안 분대",
+  "Heavy Bolter Retributors": "헤비 볼터 레트리뷰터",
+  "Legatines": "레거타인",
+  "Sororitas Convent": "소로리타스 수녀원",
+  "Mechanised Bay": "기계화 격납고",
+  "Holy Reliquary": "성유물 보관소",
+  "Inferno Turret": "인페르노 터렛",
+  "Heavy Flamer Emplacement": "헤비 플레이머 포대",
+  "Crusader's Charge": "성전사의 돌격",
+  "Dominion Squad": "도미니언 분대",
+  "Flamer Sisters": "플레이머 시스터",
+  "Arco-flagellants": "아르코 플래절런트",
+  "Vanguard Penitent Engine": "뱅가드 페니턴트 엔진",
+  "Power Node": "전력 노드",
+  "Sisters Superior": "시스터 슈피리어",
+  "Melta Retributors": "멜타 레트리뷰터",
+  "Ecclesiarchal Chapel": "국교회 채플",
+  "Sacred Rose": "성스러운 장미",
+  "Ardent Flame": "타오르는 불꽃",
+  "Argent Shroud": "은빛 수의",
+  "Bloody Rose": "핏빛 장미",
+  "Ebon Chalice": "흑단 성배",
+  "Fervent Heart": "열렬한 심장",
+  "Our Martyred Lady": "순교하신 성녀",
+  "Valorous Heart": "용맹한 심장",
+  "Battle Sister": "배틀 시스터",
+  "Flamer Sister": "플레이머 시스터",
+  "Retributor": "레트리뷰터",
+  "Melta Retributor": "멜타 레트리뷰터",
+  "Multimelta Retributor": "멀티 멜타 레트리뷰터",
+  "Superior Chainsword": "슈피리어 체인소드",
+  "Superior": "슈피리어",
+  "Dominion": "도미니언",
+  "Celestian": "셀레스티안",
+  "Repentia": "레펜티아",
+  "Mistress": "미스트리스",
+  "Seraphim": "세라핌",
+  "Seraphim Superior Chainsword": "세라핌 슈피리어 체인소드",
+  "Seraphim Superior": "세라핌 슈피리어",
+  "Legatine": "레거타인",
+  "Arcoflagellant": "아르코 플래절런트",
+  "Canoness Plasma": "카노네스 플라스마",
+  "Palatine Chainsword": "팔라틴 체인소드",
+  "Arch Angel": "대천사",
+  "Headquarters": "본부",
+  "Convent": "수녀원",
+  "Reliquary": "성유물 보관소",
+  "Shrine": "성소",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Generator": "발전기",
+  "Turret Small": "터렛 소형",
+  "Turret Large": "터렛 대형"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "94a55d2e",
+   "국교회 채플"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "a1fe8b1c",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 인페르노 캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "873ddadc",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>헤비 인페르노 캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "6d1738f8",
+   "소로리타스 수녀원"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "6d1738f8",
+   "소로리타스 수녀원"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "6963f6ac",
+   "기계화 격납고"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "6963f6ac",
+   "기계화 격납고"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "cedb1a69",
+   "성유물 보관소"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "cedb1a69",
+   "성유물 보관소"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "58895d15",
+   "성녀의 성소"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "826239c2",
+   "성역"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "c4363cd1",
+   "헤비 플레이머 포대"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "c4363cd1",
+   "헤비 플레이머 포대"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "0f222bab",
+   "인페르노 터렛"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "0f222bab",
+   "인페르노 터렛"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "fca36197",
+   "업그레이드된 건물 필요: 성유물 보관소"
+  ],
+  "rec_spm_build_production1": [
+   "39aef054",
+   "소로리타스 수녀원 건설"
+  ],
+  "rec_spm_build_production2": [
+   "12432277",
+   "기계화 격납고 건설"
+  ],
+  "rec_spm_build_production3": [
+   "5a1b926c",
+   "성유물 보관소 건설"
+  ],
+  "rec_spm_build_production3_plain": [
+   "c24915fb",
+   "건설 시 수녀회 정예병을 생산할 수 있습니다"
+  ],
+  "rec_spm_build_redeployment": [
+   "6e0ffb41",
+   "성녀의 성소 건설"
+  ],
+  "rec_spm_build_researchcenter": [
+   "baee48bd",
+   "성역 건설"
+  ],
+  "rec_spm_research_production1_s1": [
+   "39e031c3",
+   "연구 가능: 소로리타스 수녀원"
+  ],
+  "rec_spm_research_production1_s2": [
+   "39e031c3",
+   "연구 가능: 소로리타스 수녀원"
+  ],
+  "rec_spm_research_production2_s1": [
+   "1784c2ab",
+   "연구 가능: 기계화 격납고"
+  ],
+  "rec_spm_research_production2_s2": [
+   "1784c2ab",
+   "연구 가능: 기계화 격납고"
+  ],
+  "rec_spm_research_production3_s1": [
+   "13be5c28",
+   "연구 가능: 성유물 보관소"
+  ],
+  "rec_spm_research_production3_s2": [
+   "13be5c28",
+   "연구 가능: 성유물 보관소"
+  ],
+  "rec_spm_research_researchcenter": [
+   "ff6a33aa",
+   "연구 가능: 성역"
+  ],
+  "rec_spm_upgrade_production1": [
+   "b434e933",
+   "업그레이드 가능: 소로리타스 수녀원"
+  ],
+  "rec_spm_upgrade_production2": [
+   "39732a02",
+   "업그레이드 가능: 기계화 격납고"
+  ],
+  "rec_spm_upgrade_production3": [
+   "80dfe666",
+   "업그레이드 가능: 성유물 보관소"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "98319a0c",
+   "성유물 보관소에서 생산되는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "c12bff77",
+   "아르코 플래절런트가 주는 근접 피해량이 증가합니다."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "2730a754",
+   "레거타인의 생산 시간과 예비대 생산 시간이 대폭 감소합니다."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "79a198f7",
+   "성유물 보관소에서 생산되는 유닛의 경험치 획득량이 증가합니다."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "97b44b70",
+   "수녀회의 영웅"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "7f98a706",
+   "소로리타스 수녀원에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ada25d5c",
+   "성녀의 성소의 최대 수용 인원이 증가합니다."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "cf672435",
+   "예비대와 성녀의 성소에서 나오는 유닛의 배치 시간이 감소합니다.\n\n국교회 채플의 범위 밖에 있는 구조물의 추가 배치 시간이 사라집니다."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "d5cca420",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>도미니언 분대</indent>\n• <indent=3%>배틀 시스터 분대</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "b1e65868",
+   "다음 유닛의 불침 방호가 증가합니다.\n• <indent=3%>페니턴트 엔진</indent>\n• <indent=3%>이몰레이터와 엑소시스트</indent>\n• <indent=3%>인카서레이터</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "34f4a5b6",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>도미니언 분대</indent>\n• <indent=3%>헤비 볼터 레트리뷰터</indent>\n• <indent=3%>뱅가드 페니턴트 엔진</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "청음 초소와 차량의 최대 체력이 증가합니다."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "00ce8a8c",
+   "소로리타스 수녀원과 성유물 보관소에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>페니턴트 엔진</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "a2b74eed",
+   "기계화 격납고에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "f4fc7352",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>뱅가드 페니턴트 엔진</indent>\n• <indent=3%>페니턴트 엔진</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "8b03d092",
+   "점프 팩"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "dcec6480",
+   "성녀의 분노"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "d4304e34",
+   "신앙 획득량이 증가합니다."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "e0a1ea41",
+   "도미니언 분대 통신기"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "38353c61",
+   "모든 시스터 오브 배틀 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "6765b4e1",
+   "신앙 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "플라스마 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "플라스마 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "3eae3f61",
+   "단죄의 사격"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "59fae8ce",
+   "라이트닝 전투기가 대상 지점을 폭격하여 범위 내에 있는 모든 대상에게 피해를 줍니다."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "d6482916",
+   "대상 지점에 레거타인을 배치합니다."
+  ],
+  "tooltip_vet_spm_content": [
+   "9bca2eb9",
+   "유닛이 전투를 통해 경험치를 획득합니다. 경험치가 일정 수치에 도달하면 숙련도를 얻습니다.\n\n숙련도 레벨이 오를 때마다 유닛의 최대 체력이 증가합니다.\n\n시스터 오브 배틀 유닛은 숙련도 레벨이 오를 때마다 주는 피해량도 증가합니다."
+  ],
+  "tooltip_vet_spm_title": [
+   "b9a89e31",
+   "시스터 오브 배틀 숙련도"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "b298318b",
+   "시스터 레펜티아"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "b298318b",
+   "시스터 레펜티아"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "7bb2c563",
+   "셀레스티안 분대"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "c6cec9bd",
+   "컨페서"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "5d2dd5bd",
+   "살아있는 성녀"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "9d531141",
+   "페니턴트 엔진"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "9d531141",
+   "페니턴트 엔진"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "f9fe65e9",
+   "헤비 볼터 레트리뷰터"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "f9fe65e9",
+   "헤비 볼터 레트리뷰터"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "fb635ea7",
+   "멜타 레트리뷰터"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "ea1ecfd9",
+   "이몰레이터"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "ad69a055",
+   "엑소시스트"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "3d62a4ac",
+   "도미니언 분대"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "3425d8fa",
+   "배틀 시스터 분대"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "3425d8fa",
+   "배틀 시스터 분대"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "d072c172",
+   "뱅가드 페니턴트 엔진"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "d072c172",
+   "뱅가드 페니턴트 엔진"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "dac8ed94",
+   "아르코 플래절런트"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "257c77cf",
+   "카노네스"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0e1d4a78",
+   "인카서레이터"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0e1d4a78",
+   "인카서레이터"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "f621ee61",
+   "팔라틴"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "f621ee61",
+   "팔라틴"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "f621ee61",
+   "팔라틴"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "b18ae28a",
+   "레거타인"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "5308bc97",
+   "• <indent=3%>해당 유닛의 장비를 업그레이드함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>점프 팩</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "dcec6480",
+   "성녀의 분노"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "2fb78c94",
+   "<b>성녀의 분노</b> 능력을 <b>성녀의 분노: 번개</b>로 업그레이드합니다. 효과 범위가 증가합니다."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "978cecba",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>소용돌이치는 톱날</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "d4304e34",
+   "신앙 획득량이 증가합니다."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "e0a1ea41",
+   "도미니언 분대 통신기"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "6765b4e1",
+   "신앙 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ed23adbf",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>긴 사정거리</indent>\n\n능력 부여:\n• <indent=3%><b>단죄의 사격</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>이동 속도가 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 피스톨: 과충전</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "42692a3a",
+   "헤비 볼터 레트리뷰터, 뱅가드 페니턴트 엔진 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "e0e9afb6",
+   "이몰레이터, 인카서레이터 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "9f94bcc5",
+   "레거타인, 페니턴트 엔진 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "dbc65ea2",
+   "소용돌이치는 톱날"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>장갑을 상대로 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ]
+ }
+}
