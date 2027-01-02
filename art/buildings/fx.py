@@ -1,4 +1,4 @@
-"""The Sisters' buildings in the pack (dow4-factions tools/remake/staged_install.py): ids, stages, light and incense. Places: metres, (x, y with the front at -y, z above the ground)."""
+"""The Sisters' buildings in the pack (dow4-factions tools/remake/addstages_install.py): ids, stages, light and incense. Places: metres, (x, y with the front at -y, z above the ground)."""
 INCENSE, STEAM = "4d2f00a6a60954548870237054c90f07", "4aef9b025c3882f49b5894ef8dc2ba56"
 
 

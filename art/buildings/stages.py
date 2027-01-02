@@ -1,5 +1,5 @@
-"""What the Sisters' buildings do (dow4-factions tools/remake/staged.py, docs/building-doors.md). Metres of the game, the front where units walk out is -y."""
-from staged import *
+"""What the Sisters' buildings do (dow4-factions tools/remake/addstages.py, docs/building-doors.md). Metres of the game, the front where units walk out is -y."""
+from addstages import *
 
 GLASS = ("glass", "gem")
 ROUND = rz(180)
