@@ -12,12 +12,12 @@ def inner(S):
 
 def banks(S, x, y, turn=14, size=1.0, z=0.0):
     for s, n in ((-1, "ca"), (1, "cb")):
-        S.candles(T(s * S.m(x), S.m(y), S.K.lo.z + S.m(z)) @ rz(s * turn), name=n, size=size)
+        S.candles(T(s * S.m(x), S.m(y), S.g + S.m(z)) @ rz(s * turn), name=n, size=size)
 
 
 def censers(S, *P, L=2.0):
     for i, p in enumerate(P):
-        S.censer((S.m(p[0]), S.m(p[1]), S.K.lo.z + S.m(p[2])), L=L, name=f"censer{i}")
+        S.censer((S.m(p[0]), S.m(p[1]), S.g + S.m(p[2])), L=L, name=f"censer{i}")
 
 
 def hq(S):
@@ -42,7 +42,7 @@ def bay(S):
     """The engines are taller than the bay: its roof doors open, the gate sinks, a ramp leads down."""
     inner(S)
     S.panes(GLASS)
-    m, g = S.m, S.K.lo.z
+    m, g = S.m, S.g
     S.hatches(m(7.0), m(-5.6), m(5.6), g + m(5.3), g + m(7.4), seconds=.8)
     S.gate(port(7.0, 6.35, 0, .02), -7.4, -7.4, -5.6, 5.6, floor=2.5, seconds=.6, roof=False, top=5.3, ramp=(-7.45, -11.2), ground=False, jamb=-5.9, ribs=4)
     S.ground(m(6.9), g + m(2.52), m(-7.45), m(5.6), m(-11.2), "st_floor")
@@ -69,7 +69,7 @@ def plain(x=0, y=0, h=0, candles=None, turn=False, glass=GLASS, **k):
         if x:
             S.scaffold(x, y, h, gap=k.pop("gap", 3.2))
         if candles:
-            S.candles(T(0, S.m(candles[0]), S.K.lo.z), name="ca", size=candles[1], study=True)
+            S.candles(T(0, S.m(candles[0]), S.g), name="ca", size=candles[1], study=True)
         S.done(**k)
     return fn
 
