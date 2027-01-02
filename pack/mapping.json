@@ -750,115 +750,177 @@
     },
     "bld_hq": {
       "source": "bld_hq",
-      "idle": [
-        "idle"
-      ],
-      "height": 22
+      "idle": ["idle"],
+      "height": 22.0,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.4
+      }
     },
     "bld_convent": {
       "source": "bld_convent",
-      "height": 15
+      "height": 15.0,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.5
+      },
+      "idle": ["idle_1"]
     },
     "bld_mechanised_bay": {
       "source": "bld_mechanised_bay",
-      "height": 10,
-      "_note": "asm_landing_pad left out: both of its materials baked black, and it sits under the closed roof doors"
+      "height": 10.0,
+      "_note": "asm_landing_pad left out: both of its materials baked black, and it sits under the closed roof doors",
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.9
+      },
+      "idle": ["idle_1"]
     },
     "bld_reliquary": {
       "source": "bld_reliquary",
-      "idle": [
-        "idle"
-      ],
-      "height": 15
+      "idle": ["idle"],
+      "height": 15.0,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.4
+      }
     },
     "bld_sanctuary": {
       "source": "bld_sanctuary",
-      "idle": [
-        "idle"
-      ],
-      "height": 12
+      "idle": ["idle"],
+      "height": 12.0,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 2]
+      }
     },
     "bld_shrine": {
       "source": "bld_shrine",
-      "idle": [
-        "idle"
-      ],
-      "height": 12,
-      "_note": "--alpha ignore is a try at the black wings (material sisters_shrine_living_saint_02 baked 100 % black); look at the rebuilt model"
+      "idle": ["idle"],
+      "height": 12.0,
+      "_note": "--alpha ignore is a try at the black wings (material sisters_shrine_living_saint_02 baked 100 % black); look at the rebuilt model",
+      "stages": {
+        "build": "build",
+        "make": "make",
+        "study": "study",
+        "pace": [2, 1]
+      }
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 8
+      "height": 8.0,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      },
+      "idle": ["idle_1"]
     },
     "bld_listening_post_2": {
       "source": "bld_listening_post_2",
-      "idle": [
-        "main_idle"
-      ],
-      "height": 8,
+      "idle": ["main_idle"],
+      "height": 8.0,
       "aim": [
         {
           "yaw": "bone_aim_horiz",
           "front": 180,
-          "pitch": [
-            "bone_aim_vert"
-          ]
+          "pitch": ["bone_aim_vert"]
         }
-      ]
+      ],
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      }
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
-      "idle": [
-        "main_idle"
-      ],
-      "height": 8,
+      "idle": ["main_idle"],
+      "height": 8.0,
       "aim": [
         {
           "yaw": "bone_aim_horiz",
           "front": 180,
-          "pitch": [
-            "bone_aim_vert"
-          ]
+          "pitch": ["bone_aim_vert"]
         }
-      ]
+      ],
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      }
     },
     "bld_generator": {
       "source": "bld_generator",
-      "idle": [
-        "idle"
-      ],
-      "height": 8
+      "idle": ["idle"],
+      "height": 8.0,
+      "stages": {
+        "build": "build",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 0.4]
+      }
     },
     "bld_power_node": {
       "source": "bld_power_node",
-      "idle": [
-        "idle"
-      ],
-      "height": 8
+      "idle": ["idle"],
+      "height": 8.0,
+      "stages": {
+        "build": "build",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 0.4]
+      }
     },
     "bld_turret_small": {
       "source": "bld_turret_small",
-      "idle": [
-        "idle_1"
-      ],
+      "idle": ["idle_1"],
       "height": 2.0,
       "aim": [
         {
           "yaw": "bone_aim_horiz",
           "front": 180,
-          "pitch": [
-            "bone_aim_vert"
-          ]
+          "pitch": ["bone_aim_vert"]
         }
-      ]
+      ],
+      "stages": {
+        "build": "build"
+      }
     },
     "bld_turret_large": {
       "source": "bld_turret_large",
-      "idle": [
-        "idle_01"
-      ],
-      "height": 2.4,
-      "_note": "the carrying handles and gas bottles (tf_poignee_*, tf_bonbonnes) are off in the model's own idle and are left out. Still untextured until the converter skips the model's four faceless meshes (lf_02..lf_05) when baking"
+      "idle": ["idle_01"],
+      "height": 2.48,
+      "_note": "the carrying handles and gas bottles (tf_poignee_*, tf_bonbonnes) are off in the model's own idle and are left out. Still untextured until the converter skips the model's four faceless meshes (lf_02..lf_05) when baking",
+      "stages": {
+        "build": "build",
+        "make": "make",
+        "study": "study"
+      }
     }
   },
   "units": {

@@ -18,5 +18,21 @@
     { "for": ["incarcerator", "immolator", "exorcist"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.3, 0.7, -1.1]] },
     { "for": ["penitent_engine"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
     { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ],
+  "work": [
+    {"for": ["bdg_sob_hq*", "bdg_sob_production1*", "bdg_sob_production2*", "bdg_sob_production3*", "bdg_sob_researchcenter*", "bdg_sob_redeployment*"], "when": "build", "at": "set", "count": 3, "effect": "1590c8aaef1cd134dbca0e3c184d8d79", "form": "light=0", "size": 1.6},
+    {"for": ["bdg_sob_listeningpost_s1*", "bdg_sob_listeningpost_s2*", "bdg_sob_listeningpost_s3*", "bdg_sob_powergenerator*", "bdg_sob_powernode*", "bdg_sob_turretsmall*", "bdg_sob_turretlarge*"], "when": "build", "at": "set", "count": 2, "effect": "1590c8aaef1cd134dbca0e3c184d8d79", "form": "light=0", "size": 1},
+    {"for": ["bdg_sob_hq*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#e6cf9c greys=0.55", "size": 1.2, "at": [[-10.9, 0.7455, 10.9], [10.9, 0.7455, 10.9]]},
+    {"for": ["bdg_sob_hq*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "form": "light=0", "colour": "#e6cf9c greys=0.4", "size": 2, "at": [[-4.4, 0.0136, 14.6], [4.4, 0.0136, 14.6]]},
+    {"for": ["bdg_sob_hq*"], "when": "door", "seconds": 60, "lamp": {"colour": "#ffb060", "power": 60000, "range": 24}, "at": [[0, 0.2045, 16.8]]},
+    {"for": ["bdg_sob_production1*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#e6cf9c greys=0.55", "size": 0.8, "at": [[-2.9, 0.8133, 5.2], [2.9, 0.8133, 5.2]]},
+    {"for": ["bdg_sob_production1*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "form": "light=0", "colour": "#e6cf9c greys=0.4", "size": 1.6, "at": [[-3.4, 0.02, 8.3], [3.4, 0.02, 8.3]]},
+    {"for": ["bdg_sob_production1*"], "when": "door", "seconds": 60, "lamp": {"colour": "#ffb060", "power": 40000, "range": 18}, "at": [[0, 0.3, 10.5]]},
+    {"for": ["bdg_sob_production2*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#e6cf9c greys=0.55", "size": 1.2, "at": [[-5.9, 0.9, -5.2], [5.9, 0.9, -5.2]]},
+    {"for": ["bdg_sob_production2*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "form": "light=0", "colour": "#e6cf9c greys=0.4", "size": 2.2, "at": [[-4.3, 0.03, 9.2], [4.3, 0.03, 9.2]]},
+    {"for": ["bdg_sob_production2*"], "when": "door", "seconds": 60, "lamp": {"colour": "#ffb060", "power": 60000, "range": 22}, "at": [[0, 0.45, 11.4]]},
+    {"for": ["bdg_sob_production3*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#e6cf9c greys=0.55", "size": 0.8, "at": [[-3.1, 0.9467, 7.0], [3.1, 0.9467, 7.0]]},
+    {"for": ["bdg_sob_production3*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "form": "light=0", "colour": "#e6cf9c greys=0.4", "size": 1.6, "at": [[-3.6, 0.02, 10.4], [3.6, 0.02, 10.4]]},
+    {"for": ["bdg_sob_production3*"], "when": "door", "seconds": 60, "lamp": {"colour": "#ffb060", "power": 40000, "range": 18}, "at": [[0, 0.3, 12.6]]}
   ]
 }
